@@ -39,14 +39,16 @@ struct CrosswordGridView: View {
                     ForEach(0..<vm.grid.width, id: \.self) { c in
                         cellView(Pos(r: r, c: c), size: s)
                             .frame(width: s, height: s)
-                            .overlay(Rectangle().stroke(Theme.ink.opacity(0.85), lineWidth: 0.5))
+                            .overlay(Rectangle().stroke(Theme.rule.opacity(0.9), lineWidth: 0.6))
                             .id(Pos(r: r, c: c).key)
                     }
                 }
             }
         }
         .overlay(ArrowLayer(vm: vm, cell: s).allowsHitTesting(false))
-        .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1.6))
+        .overlay(Rectangle().stroke(Theme.ink, lineWidth: 2.2))
+        .padding(3)
+        .overlay(Rectangle().stroke(Theme.ink, lineWidth: 0.8))
         .modifier(ShakeEffect(animatableData: CGFloat(vm.shake)))
         .animation(.linear(duration: 0.35), value: vm.shake)
     }
@@ -61,7 +63,7 @@ struct CrosswordGridView: View {
         case .clue(let list):
             VStack(spacing: 0) {
                 ForEach(Array(list.enumerated()), id: \.element) { offset, index in
-                    if offset > 0 { Rectangle().fill(Theme.ink.opacity(0.6)).frame(height: 0.5) }
+                    if offset > 0 { Rectangle().fill(Theme.rule.opacity(0.8)).frame(height: 0.6) }
                     ClueCell(word: vm.words[index],
                              selected: index == vm.selected && !vm.readOnly,
                              solved: vm.solved.contains(index),
@@ -72,6 +74,7 @@ struct CrosswordGridView: View {
                         .onTapGesture { vm.tapClue(index) }
                 }
             }
+            .background(Halftone(opacity: 0.13, spacing: max(2.6, s * 0.065), dot: max(0.9, s * 0.022)))
             .background(Theme.clue)
         case .block:
             BlockCell()
@@ -89,10 +92,12 @@ private struct LetterCell: View {
         ZStack {
             background
             if let letter {
+                // Oyuncunun harfleri kalemle yazılmış, açılan harfler matbaada basılmış gibi
                 Text(String(letter))
-                    .font(Theme.serif(size * 0.56, .bold))
+                    .font(revealed ? Theme.serif(size * 0.54, .bold) : Theme.pen(size * 0.52))
                     .foregroundStyle(ink)
                     .minimumScaleFactor(0.5)
+                    .offset(y: revealed ? 0 : size * 0.03)
             }
         }
     }
@@ -111,8 +116,8 @@ private struct LetterCell: View {
     private var ink: Color {
         switch style {
         case .solved: return revealed ? Theme.reveal : Theme.solvedInk
-        case .wrong: return Theme.wrongInk
-        default: return revealed ? Theme.reveal : Theme.ink
+        case .wrong, .wrongWord: return Theme.wrongInk
+        default: return revealed ? Theme.reveal : Theme.pen
         }
     }
 }
@@ -127,7 +132,7 @@ private struct ClueCell: View {
 
     var body: some View {
         ZStack {
-            if selected { Theme.yellowSoft }
+            if selected { Theme.select.opacity(0.9) }
             if let emoji = word.emoji {
                 Text(emoji)
                     .font(.system(size: size * (compact ? 0.34 : 0.56)))
@@ -141,32 +146,26 @@ private struct ClueCell: View {
                     }
             } else {
                 Text(word.clue)
-                    .font(.system(size: size * (compact ? 0.15 : 0.165) * textScale, weight: .medium))
+                    .font(Theme.condensed(size * (compact ? 0.165 : 0.18) * textScale))
                     .multilineTextAlignment(.center)
                     .lineLimit(compact ? 3 : 5)
                     .minimumScaleFactor(0.45)
+                    .lineSpacing(-1)
                     .foregroundStyle(Theme.ink)
-                    .padding(.horizontal, 1.5)
+                    .padding(.horizontal, 2)
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .opacity(solved ? 0.42 : 1)
+        .opacity(solved ? 0.5 : 1)
     }
 }
 
 private struct BlockCell: View {
     var body: some View {
-        Canvas { ctx, size in
-            ctx.fill(Path(CGRect(origin: .zero, size: size)), with: .color(Theme.block))
-            var path = Path()
-            let step: CGFloat = 5
-            var x: CGFloat = -size.height
-            while x < size.width {
-                path.move(to: CGPoint(x: x, y: size.height))
-                path.addLine(to: CGPoint(x: x + size.height, y: 0))
-                x += step
-            }
-            ctx.stroke(path, with: .color(Theme.ink.opacity(0.13)), lineWidth: 0.6)
+        // Gazete çengelindeki siyah kare; hafif mürekkep dokusu
+        ZStack {
+            Theme.block
+            Halftone(color: Theme.paper, opacity: 0.05, spacing: 3, dot: 0.9)
         }
     }
 }
@@ -182,7 +181,7 @@ private struct ArrowLayer: View {
                 let origin = CGPoint(x: CGFloat(word.col) * cell, y: CGFloat(word.row) * cell)
                 let slot = slotFraction(for: index, word: word)
                 let path = arrowPath(word.arrow, origin: origin, slot: slot)
-                let color = index == vm.selected && !vm.readOnly ? Theme.stamp : Theme.ink
+                let color = index == vm.selected && !vm.readOnly ? Theme.red : Theme.ink
                 ctx.fill(path.head, with: .color(color))
                 if let shaft = path.shaft {
                     ctx.stroke(shaft, with: .color(color), lineWidth: max(1, cell * 0.028))

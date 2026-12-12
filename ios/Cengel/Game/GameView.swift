@@ -16,7 +16,7 @@ struct GameView: View {
         VStack(spacing: 0) {
             header
             if vm.readOnly {
-                YellowBand(title: "ÇÖZÜM", trailing: "\(vm.words.count) soru")
+                SectionBand(title: "ÇÖZÜM", trailing: "\(vm.words.count) soru")
                     .padding(.horizontal, 10)
                     .padding(.top, 6)
             } else {
@@ -69,58 +69,75 @@ struct GameView: View {
     // MARK: Başlık
 
     private var header: some View {
-        HStack(spacing: 10) {
-            Button { dismiss() } label: {
-                Image(systemName: "chevron.left").font(.system(size: 17, weight: .bold))
-                    .frame(width: 34, height: 34)
-            }
-            .accessibilityLabel("Geri")
+        VStack(spacing: 0) {
+            HStack(spacing: 8) {
+                Button { dismiss() } label: {
+                    Image(systemName: "chevron.left").font(.system(size: 16, weight: .bold))
+                        .frame(width: 32, height: 34)
+                }
+                .accessibilityLabel("Geri")
 
-            VStack(alignment: .leading, spacing: 0) {
-                Text(levels.title(for: vm.ref).uppercased())
-                    .font(Theme.serif(16, .black))
-                    .lineLimit(1)
-                    .minimumScaleFactor(0.7)
-                if let n = vm.ref.levelNumber {
-                    Text(levels.tierName(for: n))
-                        .font(Theme.serif(12).italic())
-                        .foregroundStyle(Theme.inkSoft)
+                VStack(alignment: .leading, spacing: 1) {
+                    Text(levels.title(for: vm.ref))
+                        .font(Theme.headline(23))
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.6)
+                    if let n = vm.ref.levelNumber {
+                        Text(levels.tierName(for: n).uppercased())
+                            .font(Theme.condensed(11, bold: true))
+                            .tracking(1.4)
+                            .foregroundStyle(Theme.red)
+                    } else {
+                        Text("GÜNÜN BULMACASI")
+                            .font(Theme.condensed(11, bold: true))
+                            .tracking(1.4)
+                            .foregroundStyle(Theme.red)
+                    }
+                }
+                Spacer(minLength: 4)
+                if !vm.readOnly {
+                    VStack(alignment: .trailing, spacing: 1) {
+                        Text(formatDuration(vm.elapsed))
+                            .font(Theme.typewriter(17, bold: true))
+                            .monospacedDigit()
+                        Text("\(vm.solvedCount)/\(vm.words.count) ÇÖZÜLDÜ")
+                            .font(Theme.condensed(11, bold: true))
+                            .tracking(0.6)
+                            .foregroundStyle(Theme.inkSoft)
+                            .monospacedDigit()
+                    }
+                    Button { vm.isPaused = true } label: {
+                        Image(systemName: "pause.fill").font(.system(size: 14, weight: .bold))
+                            .foregroundStyle(Theme.ivory)
+                            .frame(width: 34, height: 34)
+                            .background(Theme.ink)
+                    }
+                    .accessibilityLabel("Duraklat")
                 }
             }
-            Spacer()
-            if !vm.readOnly {
-                Text("\(vm.solvedCount)/\(vm.words.count)")
-                    .font(Theme.serif(14, .bold))
-                    .monospacedDigit()
-                Label(formatDuration(vm.elapsed), systemImage: "clock")
-                    .font(Theme.typewriter(14))
-                    .monospacedDigit()
-                Button { vm.isPaused = true } label: {
-                    Image(systemName: "pause.fill").font(.system(size: 15, weight: .bold))
-                        .frame(width: 34, height: 34)
-                        .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1))
-                }
-                .accessibilityLabel("Duraklat")
-            }
+            .padding(.horizontal, 8)
+            .padding(.top, 2)
+            .padding(.bottom, 5)
+            DoubleRule()
+                .padding(.horizontal, 8)
         }
         .foregroundStyle(Theme.ink)
-        .padding(.horizontal, 10)
-        .padding(.vertical, 6)
-        .background(Theme.yellow)
-        .overlay(alignment: .bottom) { Rectangle().fill(Theme.ink).frame(height: 1.2) }
     }
 
     // MARK: Duraklatma
 
     private var pauseOverlay: some View {
         ZStack {
-            Theme.paper.opacity(0.75).ignoresSafeArea()
-            VStack(spacing: 16) {
-                Text("DURAKLATILDI")
-                    .font(Theme.masthead(30))
-                DoubleRule().frame(width: 200)
-                Text("Süre: \(formatDuration(vm.elapsed))")
+            Theme.ink.opacity(0.35).ignoresSafeArea()
+            VStack(spacing: 14) {
+                RedTag(text: "ARA VERİLDİ")
+                Text("Bulmaca bekliyor")
+                    .font(Theme.masthead(32))
+                    .multilineTextAlignment(.center)
+                DoubleRule()
+                Text("Geçen süre: \(formatDuration(vm.elapsed))")
                     .font(Theme.typewriter(16))
+                    .padding(.bottom, 4)
                 Button("Devam Et") { vm.isPaused = false }
                     .buttonStyle(PaperButtonStyle(prominent: true))
                 Button("Bölümü Yeniden Başlat") { confirmRestart = true }
@@ -131,10 +148,11 @@ struct GameView: View {
                 }
                 .buttonStyle(PaperButtonStyle())
             }
-            .padding(28)
+            .padding(26)
             .frame(maxWidth: 340)
             .background(Theme.ivory)
-            .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1.5))
+            .clipShape(ClippingShape())
+            .shadow(color: Theme.ink.opacity(0.3), radius: 6, x: 2, y: 4)
             .padding(24)
         }
         .foregroundStyle(Theme.ink)
@@ -146,6 +164,14 @@ struct GameView: View {
         let args = ProcessInfo.processInfo.arguments
         guard let i = args.firstIndex(of: "-senaryo"), i + 1 < args.count, !vm.readOnly else { return }
         vm.restart()
+        if args[i + 1] == "bitir" {
+            for index in vm.words.indices where !vm.solved.contains(index) {
+                vm.tapClue(index)
+                let letters = Array(vm.words[index].answer)
+                for (p, ch) in zip(vm.grid.wordCells[index], letters) where !vm.isLocked(p) { vm.type(ch) }
+            }
+            return
+        }
         for ch in vm.currentWord.answer { vm.type(ch) }
         if args[i + 1] == "dogru-birharf" {
             var letters = Array(vm.currentWord.answer)

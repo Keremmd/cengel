@@ -12,22 +12,31 @@ struct CompletionView: View {
 
     var body: some View {
         ZStack {
-            Theme.ink.opacity(0.35).ignoresSafeArea()
-            VStack(spacing: 14) {
-                Text("Tebrikler!")
-                    .font(Theme.masthead(40))
-                Text(subtitle)
-                    .font(Theme.serif(17, .semibold).italic())
-                    .foregroundStyle(Theme.inkSoft)
+            Theme.ink.opacity(0.4).ignoresSafeArea()
+            VStack(spacing: 12) {
+                HStack {
+                    Text("ÇENGEL GAZETESİ").font(Theme.condensed(11, bold: true)).tracking(2)
+                    Spacer()
+                    Text("ÖZEL HABER").font(Theme.typewriter(10))
+                }
+                .foregroundStyle(Theme.inkSoft)
                 DoubleRule()
+                RedTag(text: "SON DAKİKA")
+                Text("Tebrikler!")
+                    .font(Theme.masthead(50))
+                Text(subtitle)
+                    .font(Theme.serifItalic(17))
+                    .foregroundStyle(Theme.inkSoft)
+                    .multilineTextAlignment(.center)
+                ThinRule()
                 VStack(spacing: 8) {
-                    row("Doğru çözülen soru", "\(vm.solvedCount)/\(vm.words.count)")
+                    row("Çözülen soru", "\(vm.solvedCount)/\(vm.words.count)")
                     row("Süre", formatDuration(vm.elapsed))
                     row("Kullanılan ipucu", "\(vm.hintsUsed)/\(GameViewModel.maxHints)")
                     row("Açılan harf", "\(vm.lettersUsed)/\(GameViewModel.maxLetters)")
                 }
                 .padding(.vertical, 4)
-                DoubleRule()
+                ThinRule()
                 if hasNext {
                     Button(action: onNext) {
                         Label("Sonraki Bölüm", systemImage: "arrow.right")
@@ -41,18 +50,21 @@ struct CompletionView: View {
             .padding(24)
             .frame(maxWidth: 360)
             .background(Theme.ivory)
-            .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1.5))
+            .clipShape(ClippingShape(tooth: 4))
+            .shadow(color: Theme.ink.opacity(0.35), radius: 8, x: 2, y: 5)
             .overlay(alignment: .topTrailing) {
                 Text("ÇÖZÜLDÜ")
-                    .font(Theme.serif(22, .black))
+                    .font(Theme.condensed(24, bold: true))
+                    .tracking(2)
                     .foregroundStyle(Theme.stamp)
                     .padding(.horizontal, 10)
-                    .padding(.vertical, 4)
+                    .padding(.vertical, 3)
                     .overlay(RoundedRectangle(cornerRadius: 4).stroke(Theme.stamp, lineWidth: 3))
+                    .overlay(RoundedRectangle(cornerRadius: 2).stroke(Theme.stamp.opacity(0.7), lineWidth: 1).padding(4))
                     .rotationEffect(.degrees(-14))
                     .opacity(stamped ? 0.85 : 0)
                     .scaleEffect(stamped ? 1 : 2.2)
-                    .offset(x: 14, y: -18)
+                    .offset(x: 10, y: 40)
             }
             .rotationEffect(.degrees(appeared ? -0.8 : 3))
             .scaleEffect(appeared ? 1 : 0.9)
@@ -76,7 +88,7 @@ struct CompletionView: View {
         HStack(alignment: .lastTextBaseline, spacing: 4) {
             Text(title).font(Theme.serif(16))
             DottedLeader()
-            Text(value).font(Theme.serif(16, .bold)).monospacedDigit()
+            Text(value).font(Theme.typewriter(16, bold: true)).monospacedDigit()
         }
     }
 }

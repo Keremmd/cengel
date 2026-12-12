@@ -52,6 +52,8 @@ struct RootView: View {
                 case "bolumler": router.open(.levels)
                 case "istatistik": router.open(.stats)
                 case "rehber": showTutorial = true
+                case "ayarlar": router.open(.settings)
+                case "arsiv": router.open(.archive)
                 default: break
                 }
                 return

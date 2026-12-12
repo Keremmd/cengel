@@ -20,14 +20,14 @@ struct LevelSelectView: View {
                     LazyVStack(alignment: .leading, spacing: 14, pinnedViews: [.sectionHeaders]) {
                         ForEach(levels.pack.tiers, id: \.from) { tier in
                             Section {
-                                LazyVGrid(columns: columns, spacing: 8) {
+                                LazyVGrid(columns: columns, spacing: 10) {
                                     ForEach(tier.from...min(tier.to, levels.levelCount), id: \.self) { n in
                                         levelTile(n, current: current).id(n)
                                     }
                                 }
                                 .padding(.horizontal, 14)
                             } header: {
-                                YellowBand(title: "\(tier.name.uppercased())",
+                                SectionBand(title: "\(tier.name.uppercased())",
                                            trailing: "\(tier.from)–\(tier.to) · \(doneCount(tier))/\(tier.to - tier.from + 1)")
                                     .padding(.horizontal, 10)
                             }
@@ -67,6 +67,7 @@ struct LevelSelectView: View {
         let done = progress.isCompleted(n)
         let unlocked = progress.isUnlocked(n)
         let inProgress = progress.state(for: .level(n)) != nil
+        let isCurrent = n == current && !done
         return Button {
             if done {
                 completedChoice = n
@@ -76,52 +77,94 @@ struct LevelSelectView: View {
                 lockedNotice = true
             }
         } label: {
-            ZStack(alignment: .topTrailing) {
-                Text("\(n)")
-                    .font(Theme.serif(17, .bold))
-                    .monospacedDigit()
-                    .frame(maxWidth: .infinity)
-                    .frame(height: 50)
-                    .background(done ? Theme.solved : (n == current || inProgress) ? Theme.yellowSoft : unlocked ? Theme.ivory : Theme.block)
-                    .foregroundStyle(unlocked ? Theme.ink : Theme.inkSoft.opacity(0.6))
-                    .overlay(Rectangle().stroke(Theme.ink.opacity(unlocked ? 0.9 : 0.4), lineWidth: n == current ? 2 : 0.8))
-                Group {
-                    if done {
-                        Image(systemName: "checkmark").foregroundStyle(Theme.solvedInk)
-                    } else if !unlocked {
-                        Image(systemName: "lock.fill").foregroundStyle(Theme.inkSoft.opacity(0.6))
-                    } else if inProgress {
-                        Image(systemName: "pencil").foregroundStyle(Theme.inkSoft)
-                    }
+            ZStack {
+                if unlocked {
+                    Theme.ivory
+                } else {
+                    Theme.clue
+                    Halftone(opacity: 0.12, spacing: 3, dot: 0.9)
                 }
-                .font(.system(size: 9, weight: .bold))
-                .padding(4)
+                Text("\(n)")
+                    .font(Theme.headline(19))
+                    .monospacedDigit()
+                    .foregroundStyle(unlocked ? Theme.ink : Theme.inkSoft.opacity(0.55))
+                if done {
+                    // Kalemle atılmış onay işareti
+                    Text("✓")
+                        .font(Theme.pen(26))
+                        .foregroundStyle(Theme.pen.opacity(0.85))
+                        .offset(x: 12, y: -6)
+                } else if !unlocked {
+                    Image(systemName: "lock.fill")
+                        .font(.system(size: 8, weight: .bold))
+                        .foregroundStyle(Theme.inkSoft.opacity(0.6))
+                        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topTrailing)
+                        .padding(4)
+                } else if inProgress && !isCurrent {
+                    Image(systemName: "pencil")
+                        .font(.system(size: 9, weight: .bold))
+                        .foregroundStyle(Theme.pen)
+                        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topTrailing)
+                        .padding(4)
+                }
+            }
+            .frame(height: 50)
+            .overlay(Rectangle().stroke(isCurrent ? Theme.red : Theme.ink.opacity(unlocked ? 0.9 : 0.35),
+                                        lineWidth: isCurrent ? 2.4 : 0.8))
+            .overlay(alignment: .bottom) {
+                if isCurrent {
+                    Text("SIRADA")
+                        .font(Theme.condensed(8, bold: true)).tracking(0.8)
+                        .foregroundStyle(Theme.ivory)
+                        .padding(.horizontal, 3)
+                        .background(Theme.red)
+                        .offset(y: 5)
+                }
             }
         }
-        .buttonStyle(.plain)
+        .buttonStyle(PressDimStyle())
         .accessibilityLabel("Bölüm \(n)\(done ? ", çözüldü" : unlocked ? "" : ", kilitli")")
     }
 }
 
-/// Alt ekranlar için sarı başlık şeridi.
+/// Alt ekranlar için gazete başlığı: geri düğmesi, Bodoni başlık ve çift çizgi.
 struct ScreenHeader: View {
     let title: String
     let onBack: () -> Void
 
     var body: some View {
-        HStack {
-            Button(action: onBack) {
-                Image(systemName: "chevron.left").font(.system(size: 17, weight: .bold))
-                    .frame(width: 34, height: 34)
+        VStack(spacing: 0) {
+            HStack(spacing: 6) {
+                Button(action: onBack) {
+                    Image(systemName: "chevron.left").font(.system(size: 16, weight: .bold))
+                        .frame(width: 32, height: 34)
+                }
+                .accessibilityLabel("Geri")
+                Text(title.capitalizedTR)
+                    .font(Theme.headline(26))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
+                Spacer()
+                Text("ÇENGEL")
+                    .font(Theme.condensed(11, bold: true))
+                    .tracking(2)
+                    .foregroundStyle(Theme.red)
             }
-            .accessibilityLabel("Geri")
-            Text(title).font(Theme.serif(18, .black)).tracking(0.8)
-            Spacer()
+            .padding(.horizontal, 8)
+            .padding(.vertical, 4)
+            DoubleRule().padding(.horizontal, 8)
         }
         .foregroundStyle(Theme.ink)
-        .padding(.horizontal, 10)
-        .padding(.vertical, 6)
-        .background(Theme.yellow)
-        .overlay(alignment: .bottom) { Rectangle().fill(Theme.ink).frame(height: 1.2) }
+    }
+}
+
+extension String {
+    /// "BÖLÜM SEÇ" → "Bölüm Seç" (Türkçe büyük/küçük harf kurallarıyla).
+    var capitalizedTR: String {
+        let tr = Locale(identifier: "tr_TR")
+        return split(separator: " ").map { w -> String in
+            let lower = w.lowercased(with: tr)
+            return lower.prefix(1).uppercased(with: tr) + lower.dropFirst()
+        }.joined(separator: " ")
     }
 }

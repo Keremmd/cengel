@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Eski bir bulmaca gazetesinin ilk sayfası gibi tasarlanmış ana menü.
+/// Ana menü: eski bir gazetenin birinci sayfası. Künye, manşet ve sütunlar.
 struct MainMenuView: View {
     @EnvironmentObject private var levels: LevelStore
     @EnvironmentObject private var progress: ProgressStore
@@ -10,55 +10,253 @@ struct MainMenuView: View {
     var body: some View {
         let _ = progress.revision
         ScrollView {
-            VStack(spacing: 18) {
+            VStack(spacing: 14) {
                 masthead
-                miniGrid
-                menu
+                leadStory
+                columns
+                classifieds
                 footer
             }
-            .padding(.horizontal, 22)
-            .padding(.vertical, 18)
+            .padding(.horizontal, 18)
+            .padding(.top, 6)
+            .padding(.bottom, 24)
         }
         .background(PaperBackground())
         .toolbar(.hidden, for: .navigationBar)
     }
 
+    // MARK: Künye
+
     private var masthead: some View {
-        VStack(spacing: 6) {
+        VStack(spacing: 5) {
             HStack {
                 Text("SAYI \(progress.completedCount + 1)")
                 Spacer()
-                Text("FİYATI: ÜCRETSİZ")
-            }
-            .font(Theme.serif(10, .bold))
-            .foregroundStyle(Theme.inkSoft)
-            DoubleRule()
-            Text("ÇENGEL")
-                .font(Theme.masthead(64))
-                .tracking(2)
-                .minimumScaleFactor(0.6)
-                .lineLimit(1)
-            Text("BULMACA GAZETESİ")
-                .font(Theme.serif(14, .black))
-                .tracking(5)
-            DoubleRule()
-            HStack {
-                Text(DailyCalendar.longFormatter.string(from: Date()))
+                Text(DailyCalendar.longFormatter.string(from: Date()).uppercased(with: Locale(identifier: "tr_TR")))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
                 Spacer()
-                Text("Reklamsız · İnternetsiz")
+                Text("FİYATI: 0 KR.")
             }
-            .font(Theme.serif(11).italic())
+            .font(Theme.typewriter(10))
             .foregroundStyle(Theme.inkSoft)
+            DoubleRule()
+            Text("Çengel")
+                .font(Theme.masthead(76))
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
+                .padding(.vertical, -6)
+            HStack(spacing: 8) {
+                Rectangle().fill(Theme.red).frame(height: 1.5)
+                Text("BULMACA GAZETESİ")
+                    .font(Theme.condensed(14, bold: true))
+                    .tracking(4)
+                    .foregroundStyle(Theme.red)
+                    .fixedSize()
+                Rectangle().fill(Theme.red).frame(height: 1.5)
+            }
+            HStack {
+                Text("Reklamsız")
+                Spacer()
+                Text("·")
+                Spacer()
+                Text("İnternetsiz")
+                Spacer()
+                Text("·")
+                Spacer()
+                Text("Ücretsiz")
+            }
+            .font(Theme.serifItalic(12))
+            .foregroundStyle(Theme.inkSoft)
+            .padding(.horizontal, 20)
+            DoubleRule()
         }
         .foregroundStyle(Theme.ink)
     }
 
-    /// Süs amaçlı küçük çengel bulmaca kesiti.
+    // MARK: Manşet
+
+    private var leadStory: some View {
+        let next = progress.nextLevel(total: levels.levelCount)
+        let resume = progress.resumable
+        let target: PuzzleRef = resume ?? .level(next)
+        let title: String
+        let detail: String
+        if let resume {
+            title = "\(levels.title(for: resume)) yarım kaldı"
+            detail = "Kaldığınız yerden devam edin. Harfleriniz ve süreniz saklandı."
+        } else if progress.completedCount == 0 {
+            title = "Bulmacanın başına geçin"
+            detail = "\(levels.levelCount) bölüm sizi bekliyor. İlk bulmaca \(levels.tierName(for: 1).lowercased(with: Locale(identifier: "tr_TR"))) kademesinden."
+        } else {
+            title = "Bölüm \(next) baskıda"
+            detail = "\(levels.tierName(for: next)) kademesinde yeni bir çengel. Kalem elinizde mi?"
+        }
+        return VStack(alignment: .leading, spacing: 8) {
+            HStack {
+                RedTag(text: resume != nil ? "SON DAKİKA" : "MANŞET")
+                Spacer()
+                Text("\(progress.completedCount)/\(levels.levelCount) ÇÖZÜLDÜ")
+                    .font(Theme.typewriter(11))
+                    .foregroundStyle(Theme.inkSoft)
+            }
+            Text(title)
+                .font(Theme.headline(32))
+                .lineLimit(2)
+                .minimumScaleFactor(0.7)
+                .fixedSize(horizontal: false, vertical: true)
+            Text(detail)
+                .font(Theme.serif(15))
+                .foregroundStyle(Theme.inkSoft)
+                .fixedSize(horizontal: false, vertical: true)
+            Button { router.open(.game(target, review: false)) } label: {
+                HStack(spacing: 8) {
+                    Text(resume != nil ? "Devam Et" : progress.completedCount == 0 ? "Oyuna Başla" : "Sıradaki Bulmaca")
+                    Image(systemName: "arrow.right").font(.system(size: 15, weight: .bold))
+                }
+            }
+            .buttonStyle(PaperButtonStyle(prominent: true))
+            .padding(.top, 4)
+            if resume != nil, case .level(let n) = target, n != next {
+                Button { router.open(.game(.level(next), review: false)) } label: {
+                    Text("ya da Bölüm \(next)'e geç →").font(Theme.serifItalic(14)).underline()
+                }
+                .buttonStyle(.plain)
+            }
+        }
+        .foregroundStyle(Theme.ink)
+    }
+
+    // MARK: Sütunlar
+
+    private var columns: some View {
+        let todayKey = DailyCalendar.key()
+        let dailyDone = progress.record(for: .daily(todayKey)) != nil
+        let day = Calendar.current.component(.day, from: Date())
+        let month = DailyCalendar.monthName(Date())
+        return VStack(spacing: 0) {
+            ThinRule()
+            HStack(alignment: .top, spacing: 0) {
+                Button { router.open(.game(.daily(todayKey), review: dailyDone)) } label: {
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text("GÜNÜN BULMACASI")
+                            .font(Theme.condensed(12, bold: true)).tracking(1.2)
+                            .foregroundStyle(Theme.red)
+                        HStack(alignment: .firstTextBaseline, spacing: 6) {
+                            Text("\(day)").font(Theme.masthead(46))
+                            Text(month).font(Theme.headlineBook(18))
+                        }
+                        Text(dailyDone ? "Bugünkü çözüldü ✓" : "Her gün yeni bir bulmaca")
+                            .font(Theme.serifItalic(13))
+                            .foregroundStyle(Theme.inkSoft)
+                        Text(dailyDone ? "Çözümü gör →" : "Çöz →")
+                            .font(Theme.serif(14, .bold))
+                            .padding(.top, 2)
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.vertical, 12)
+                    .padding(.trailing, 10)
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+
+                Rectangle().fill(Theme.rule).frame(width: 0.8).padding(.vertical, 10)
+
+                Button { router.open(.levels) } label: {
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text("BÖLÜMLER")
+                            .font(Theme.condensed(12, bold: true)).tracking(1.2)
+                            .foregroundStyle(Theme.red)
+                        HStack(alignment: .firstTextBaseline, spacing: 4) {
+                            Text("\(progress.completedCount)").font(Theme.masthead(46))
+                            Text("/ \(levels.levelCount)").font(Theme.headlineBook(18))
+                        }
+                        GeometryReader { geo in
+                            ZStack(alignment: .leading) {
+                                Rectangle().fill(Theme.ivory)
+                                Rectangle().fill(Theme.ink)
+                                    .frame(width: geo.size.width * CGFloat(progress.completedCount) / CGFloat(max(levels.levelCount, 1)))
+                            }
+                            .overlay(Rectangle().stroke(Theme.ink, lineWidth: 0.8))
+                        }
+                        .frame(height: 7)
+                        .padding(.vertical, 3)
+                        Text("Bölüm seç →")
+                            .font(Theme.serif(14, .bold))
+                            .padding(.top, 2)
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.vertical, 12)
+                    .padding(.leading, 12)
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+            }
+            ThinRule()
+        }
+        .foregroundStyle(Theme.ink)
+    }
+
+    // MARK: İlanlar
+
+    private var classifieds: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            SectionBand(title: "KÜÇÜK İLANLAR")
+            LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)], spacing: 10) {
+                adBox("İstatistik", "Süreleriniz, serileriniz", icon: "chart.bar") { router.open(.stats) }
+                adBox("Arşiv", "Çözülen bulmacalar", icon: "books.vertical") { router.open(.archive) }
+                adBox("Ayarlar", "Ses, titreşim, yazı", icon: "gearshape") { router.open(.settings) }
+                adBox("Nasıl Oynanır?", "Kısa rehber", icon: "questionmark.circle") { showTutorial = true }
+            }
+        }
+    }
+
+    private func adBox(_ title: String, _ detail: String, icon: String, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            VStack(alignment: .leading, spacing: 3) {
+                HStack(spacing: 6) {
+                    Image(systemName: icon).font(.system(size: 13, weight: .semibold))
+                    Text(title).font(Theme.headline(18)).lineLimit(1).minimumScaleFactor(0.7)
+                }
+                Text(detail)
+                    .font(Theme.serifItalic(12))
+                    .foregroundStyle(Theme.inkSoft)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.8)
+            }
+            .foregroundStyle(Theme.ink)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(.horizontal, 10)
+            .padding(.vertical, 10)
+            .background(Theme.ivory.opacity(0.7))
+            .overlay(Rectangle().stroke(Theme.rule, lineWidth: 0.6).padding(3))
+            .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1.2))
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(PressDimStyle())
+    }
+
+    // MARK: Alt bilgi
+
+    private var footer: some View {
+        VStack(spacing: 8) {
+            miniGrid.frame(width: 190)
+            DoubleRule()
+            Text("\(levels.levelCount) bölüm · Her bölümde 3 ipucu ve 3 harf hakkı")
+            Text("Reklam yok, satın alma yok, internet gerekmez.")
+        }
+        .font(Theme.serifItalic(11))
+        .foregroundStyle(Theme.inkSoft)
+        .multilineTextAlignment(.center)
+        .padding(.top, 6)
+    }
+
+    /// Süs amaçlı küçük çengel kesiti: siyah kareler ve tramlı soru kutuları.
     private var miniGrid: some View {
         let cells: [[String?]] = [
             ["→", "Ç", "E", "N", "G", "E", "L"],
-            [nil, "A", "→", "E", "K", nil, nil],
-            ["→", "Y", "A", "Z", "I", nil, nil],
+            [nil, "A", "→", "E", "K", nil, "↓"],
+            ["→", "Y", "A", "Z", "I", nil, "A"],
         ]
         return VStack(spacing: 0) {
             ForEach(0..<cells.count, id: \.self) { r in
@@ -66,87 +264,36 @@ struct MainMenuView: View {
                     ForEach(0..<cells[r].count, id: \.self) { c in
                         let v = cells[r][c]
                         let isClue = v == "→" || v == "↓"
-                        Text(v ?? "")
-                            .font(isClue ? .system(size: 11, weight: .bold) : Theme.serif(17, .bold))
-                            .frame(maxWidth: .infinity)
-                            .frame(height: 30)
-                            .background(v == nil ? Theme.block : isClue ? Theme.clue : Theme.ivory)
-                            .overlay(Rectangle().stroke(Theme.ink.opacity(0.8), lineWidth: 0.5))
+                        ZStack {
+                            if v == nil {
+                                Theme.block
+                            } else if isClue {
+                                Theme.clue
+                                Halftone(opacity: 0.14, spacing: 2.4, dot: 0.8)
+                            } else {
+                                Theme.ivory
+                            }
+                            Text(v ?? "")
+                                .font(isClue ? .system(size: 9, weight: .bold) : Theme.pen(15))
+                                .foregroundStyle(isClue ? Theme.ink : Theme.pen)
+                        }
+                        .frame(maxWidth: .infinity)
+                        .frame(height: 26)
+                        .overlay(Rectangle().stroke(Theme.rule, lineWidth: 0.5))
                     }
                 }
             }
         }
         .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1.4))
-        .foregroundStyle(Theme.ink)
         .accessibilityHidden(true)
     }
+}
 
-    private var menu: some View {
-        let next = progress.nextLevel(total: levels.levelCount)
-        let todayKey = DailyCalendar.key()
-        let dailyDone = progress.record(for: .daily(todayKey)) != nil
-        return VStack(spacing: 13) {
-            if let resume = progress.resumable {
-                Button { router.open(.game(resume, review: false)) } label: {
-                    menuLabel("Devam Et", detail: levels.title(for: resume), icon: "play.fill")
-                }
-                .buttonStyle(PaperButtonStyle(prominent: true))
-            }
-            Button { router.open(.game(.level(next), review: false)) } label: {
-                menuLabel(progress.completedCount == 0 ? "Oyuna Başla" : "Sıradaki Bulmaca",
-                          detail: "Bölüm \(next)", icon: "pencil")
-            }
-            .buttonStyle(PaperButtonStyle(prominent: progress.resumable == nil))
-            Button { router.open(.levels) } label: {
-                menuLabel("Bölüm Seç", detail: "\(progress.completedCount)/\(levels.levelCount)", icon: "square.grid.3x3")
-            }
-            .buttonStyle(PaperButtonStyle())
-            Button { router.open(.game(.daily(todayKey), review: dailyDone)) } label: {
-                menuLabel("Günün Bulmacası", detail: dailyDone ? "Çözüldü ✓" : DailyCalendar.shortTitle(todayKey),
-                          icon: "calendar")
-            }
-            .buttonStyle(PaperButtonStyle())
-            HStack(spacing: 13) {
-                Button { router.open(.stats) } label: { smallLabel("İstatistik", icon: "chart.bar") }
-                    .buttonStyle(PaperButtonStyle())
-                Button { router.open(.archive) } label: { smallLabel("Arşiv", icon: "books.vertical") }
-                    .buttonStyle(PaperButtonStyle())
-            }
-            HStack(spacing: 13) {
-                Button { router.open(.settings) } label: { smallLabel("Ayarlar", icon: "gearshape") }
-                    .buttonStyle(PaperButtonStyle())
-                Button { showTutorial = true } label: { smallLabel("Nasıl Oynanır?", icon: "questionmark.circle") }
-                    .buttonStyle(PaperButtonStyle())
-            }
-        }
-    }
-
-    private func menuLabel(_ title: String, detail: String, icon: String) -> some View {
-        HStack(spacing: 10) {
-            Image(systemName: icon).frame(width: 22)
-            Text(title).lineLimit(1).minimumScaleFactor(0.75).layoutPriority(1)
-            DottedLeader().padding(.horizontal, 2)
-            Text(detail).font(Theme.serif(14).italic())
-        }
-        .padding(.horizontal, 14)
-    }
-
-    private func smallLabel(_ title: String, icon: String) -> some View {
-        HStack(spacing: 6) {
-            Image(systemName: icon)
-            Text(title).lineLimit(1).minimumScaleFactor(0.7)
-        }
-        .font(Theme.serif(15, .bold))
-    }
-
-    private var footer: some View {
-        VStack(spacing: 4) {
-            DoubleRule()
-            Text("\(levels.levelCount) bölüm · Her bölümde 3 ipucu ve 3 harf hakkı")
-            Text("Reklam yok, satın alma yok, internet gerekmez.")
-        }
-        .font(Theme.serif(11).italic())
-        .foregroundStyle(Theme.inkSoft)
-        .multilineTextAlignment(.center)
+/// Basılınca hafifçe koyulaşan düz düğme.
+struct PressDimStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .brightness(configuration.isPressed ? -0.06 : 0)
+            .scaleEffect(configuration.isPressed ? 0.98 : 1)
     }
 }

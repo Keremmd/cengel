@@ -72,6 +72,15 @@ enum DailyCalendar {
     static func key(for date: Date = Date()) -> String { keyFormatter.string(from: date) }
     static func date(from key: String) -> Date? { keyFormatter.date(from: key) }
 
+    private static let monthFormatter: DateFormatter = {
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "tr_TR")
+        f.dateFormat = "MMMM"
+        return f
+    }()
+
+    static func monthName(_ date: Date) -> String { monthFormatter.string(from: date) }
+
     static func shortTitle(_ key: String) -> String {
         guard let d = date(from: key) else { return key }
         return titleFormatter.string(from: d)

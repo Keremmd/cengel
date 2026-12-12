@@ -9,22 +9,23 @@ struct QuestionPanel: View {
         let word = vm.currentWord
         let index = vm.selected
         VStack(alignment: .leading, spacing: 7) {
-            HStack(spacing: 6) {
-                Text("SORU \(vm.questionNumber)/\(vm.words.count)")
-                Text("·")
+            HStack(spacing: 7) {
+                RedTag(text: "SORU \(vm.questionNumber)/\(vm.words.count)")
                 Image(systemName: word.isHorizontal ? "arrow.right" : "arrow.down")
-                    .font(.system(size: 10, weight: .bold))
-                Text("\(word.isHorizontal ? "Yatay" : "Dikey") – \(word.length) harf")
+                    .font(.system(size: 10, weight: .heavy))
+                Text("\(word.isHorizontal ? "YATAY" : "DİKEY") · \(word.length) HARF")
+                    .tracking(1)
                 Spacer(minLength: 4)
                 if vm.solved.contains(index) {
-                    Label("Çözüldü", systemImage: "checkmark.seal.fill")
+                    Label("ÇÖZÜLDÜ", systemImage: "checkmark")
                         .foregroundStyle(Theme.solvedInk)
                 } else {
                     Text("\(vm.filledCount(of: index))/\(word.length)")
+                        .font(Theme.typewriter(13))
                         .monospacedDigit()
                 }
             }
-            .font(Theme.serif(12, .bold))
+            .font(Theme.condensed(13, bold: true))
             .foregroundStyle(Theme.inkSoft)
 
             HStack(alignment: .center, spacing: 10) {
@@ -36,13 +37,15 @@ struct QuestionPanel: View {
 
                 if let emoji = word.emoji {
                     Text(emoji)
-                        .font(.system(size: 50))
-                        .frame(width: 74, height: 74)
-                        .background(Theme.ivory)
-                        .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1))
+                        .font(.system(size: 46))
+                        .saturation(0.75)
+                        .frame(width: 70, height: 70)
+                        .background(Theme.paper)
+                        .overlay(Rectangle().stroke(Theme.rule, lineWidth: 0.6).padding(3))
+                        .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1.2))
                 }
                 Text(word.clue)
-                    .font(Theme.serif(21 * textScale, .bold))
+                    .font(Theme.headline(24 * textScale))
                     .foregroundStyle(Theme.ink)
                     .lineLimit(3)
                     .minimumScaleFactor(0.6)
@@ -60,10 +63,13 @@ struct QuestionPanel: View {
             AnswerProgress(vm: vm, index: index)
 
             if vm.hinted.contains(index) && !vm.solved.contains(index) {
-                HStack(alignment: .top, spacing: 6) {
-                    Image(systemName: "lightbulb.fill").foregroundStyle(Theme.yellow)
+                HStack(alignment: .firstTextBaseline, spacing: 6) {
+                    Text("İPUCU")
+                        .font(Theme.condensed(12, bold: true))
+                        .tracking(1)
+                        .foregroundStyle(Theme.red)
                     Text(word.hint)
-                        .font(Theme.serif(14 * textScale).italic())
+                        .font(Theme.serifItalic(15 * textScale))
                         .foregroundStyle(Theme.inkSoft)
                         .fixedSize(horizontal: false, vertical: true)
                 }
@@ -73,8 +79,9 @@ struct QuestionPanel: View {
         .padding(.horizontal, 12)
         .padding(.vertical, 10)
         .frame(maxWidth: .infinity, minHeight: 112, alignment: .topLeading)
-        .background(Theme.ivory.opacity(0.92))
-        .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1))
+        .background(Theme.ivory.opacity(0.75))
+        .overlay(Rectangle().stroke(Theme.rule, lineWidth: 0.6).padding(3))
+        .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1.4))
         .overlay(alignment: .bottomTrailing) {
             if let toast = vm.toast {
                 ToastStamp(toast: toast)
@@ -98,11 +105,11 @@ private struct AnswerProgress: View {
             ForEach(Array(cells.enumerated()), id: \.offset) { _, p in
                 let ch = vm.letters[p].map(String.init) ?? ""
                 Text(ch)
-                    .font(Theme.serif(14, .bold))
+                    .font(vm.revealed.contains(p) ? Theme.serif(14, .bold) : Theme.pen(14))
                     .foregroundStyle(color(for: p))
                     .frame(width: 22, height: 24)
                     .background(p == vm.cursor && !vm.solved.contains(index) ? Theme.cursor : Theme.paper)
-                    .overlay(Rectangle().stroke(Theme.ink.opacity(0.7), lineWidth: 0.75))
+                    .overlay(Rectangle().stroke(Theme.rule.opacity(0.8), lineWidth: 0.75))
             }
         }
     }
@@ -111,7 +118,7 @@ private struct AnswerProgress: View {
         if vm.wrongCells.contains(p) { return Theme.wrongInk }
         if vm.solvedCells.contains(p) { return Theme.solvedInk }
         if vm.revealed.contains(p) { return Theme.reveal }
-        return Theme.ink
+        return Theme.pen
     }
 }
 
@@ -120,22 +127,24 @@ struct ToastStamp: View {
     let toast: Toast
 
     var body: some View {
-        Text(toast.text)
-            .font(Theme.serif(16, .heavy))
-            .textCase(.uppercase)
+        Text(toast.text.uppercased(with: Locale(identifier: "tr_TR")))
+            .font(Theme.condensed(17, bold: true))
+            .tracking(1)
             .foregroundStyle(color)
             .padding(.horizontal, 10)
             .padding(.vertical, 4)
-            .overlay(RoundedRectangle(cornerRadius: 3).stroke(color, lineWidth: 2))
-            .background(Theme.ivory.opacity(0.9))
-            .rotationEffect(.degrees(-4))
+            .overlay(RoundedRectangle(cornerRadius: 3).stroke(color, lineWidth: 2.2).padding(-1))
+            .overlay(RoundedRectangle(cornerRadius: 2).stroke(color.opacity(0.7), lineWidth: 0.8).padding(2))
+            .background(Theme.ivory.opacity(0.92))
+            .opacity(0.92)
+            .rotationEffect(.degrees(-5))
             .accessibilityAddTraits(.updatesFrequently)
     }
 
     private var color: Color {
         switch toast.style {
         case .success: return Theme.solvedInk
-        case .warning: return Color(red: 0.75, green: 0.42, blue: 0.05)
+        case .warning: return Color(red: 0.66, green: 0.40, blue: 0.10)
         case .error: return Theme.stamp
         case .info: return Theme.inkSoft
         }

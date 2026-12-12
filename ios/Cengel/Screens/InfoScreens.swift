@@ -46,14 +46,14 @@ struct StatsView: View {
                             let done = (tier.from...tier.to).filter { progress.isCompleted($0) }.count
                             VStack(alignment: .leading, spacing: 4) {
                                 HStack {
-                                    Text(tier.name).font(Theme.serif(15, .semibold))
+                                    Text(tier.name).font(Theme.headline(17))
                                     Spacer()
                                     Text("\(done)/\(total)").font(Theme.serif(14)).monospacedDigit()
                                 }
                                 GeometryReader { geo in
                                     ZStack(alignment: .leading) {
                                         Rectangle().fill(Theme.ivory)
-                                        Rectangle().fill(Theme.solvedInk.opacity(0.75))
+                                        Rectangle().fill(Theme.ink)
                                             .frame(width: geo.size.width * CGFloat(done) / CGFloat(max(total, 1)))
                                     }
                                     .overlay(Rectangle().stroke(Theme.ink, lineWidth: 0.8))
@@ -136,7 +136,7 @@ struct SettingsView: View {
                 .padding(16)
             }
         }
-        .tint(Theme.solvedInk)
+        .tint(Theme.red)
         .foregroundStyle(Theme.ink)
         .background(PaperBackground())
         .toolbar(.hidden, for: .navigationBar)
@@ -242,16 +242,29 @@ struct TutorialView: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            YellowBand(title: "NASIL OYNANIR?", trailing: "\(page + 1)/\(pages.count)")
+            VStack(spacing: 0) {
+                HStack(alignment: .firstTextBaseline) {
+                    Text("Nasıl Oynanır?").font(Theme.headline(26))
+                    Spacer()
+                    Text("SAYFA \(page + 1)/\(pages.count)")
+                        .font(Theme.condensed(12, bold: true)).tracking(1.2)
+                        .foregroundStyle(Theme.red)
+                }
+                .padding(.horizontal, 16)
+                .padding(.vertical, 6)
+                DoubleRule().padding(.horizontal, 16)
+            }
             TabView(selection: $page) {
                 ForEach(pages.indices, id: \.self) { i in
                     VStack(spacing: 20) {
                         Spacer()
                         Image(systemName: pages[i].icon)
-                            .font(.system(size: 58, weight: .light))
+                            .font(.system(size: 54, weight: .light))
                             .frame(width: 120, height: 120)
                             .background(Theme.ivory)
-                            .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1.2))
+                            .overlay(Rectangle().stroke(Theme.rule, lineWidth: 0.6).padding(4))
+                            .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1.4))
+                        RedTag(text: "DERS \(i + 1)")
                         Text(pages[i].title)
                             .font(Theme.masthead(30))
                             .multilineTextAlignment(.center)
@@ -267,7 +280,11 @@ struct TutorialView: View {
                 }
             }
             .tabViewStyle(.page(indexDisplayMode: .always))
-            .indexViewStyle(.page(backgroundDisplayMode: .always))
+            .indexViewStyle(.page(backgroundDisplayMode: .never))
+            .onAppear {
+                UIPageControl.appearance().currentPageIndicatorTintColor = UIColor(Theme.red)
+                UIPageControl.appearance().pageIndicatorTintColor = UIColor(Theme.inkSoft.opacity(0.35))
+            }
             HStack(spacing: 12) {
                 Button("Geç") { onFinish() }
                     .buttonStyle(PaperButtonStyle())
