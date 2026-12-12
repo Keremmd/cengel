@@ -9,21 +9,23 @@ struct CompletionView: View {
 
     @State private var appeared = false
     @State private var stamped = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         ZStack {
             Theme.ink.opacity(0.4).ignoresSafeArea()
             VStack(spacing: 12) {
                 HStack {
-                    Text("ÇENGEL GAZETESİ").font(Theme.condensed(11, bold: true)).tracking(2)
+                    Text("ÇENGEL · BULMACA EKİ").font(Theme.condensed(13, bold: true)).tracking(1.5)
                     Spacer()
-                    Text("ÖZEL HABER").font(Theme.typewriter(10))
+                    Text(DailyCalendar.shortTitle(DailyCalendar.key())).font(Theme.typewriter(12))
                 }
                 .foregroundStyle(Theme.inkSoft)
                 DoubleRule()
-                RedTag(text: "SON DAKİKA")
-                Text("Tebrikler!")
-                    .font(Theme.masthead(50))
+                Text("TEBRİKLER!")
+                    .font(Theme.masthead(54))
+                    .padding(.top, 4)
+                    .accessibilityAddTraits(.isHeader)
                 Text(subtitle)
                     .font(Theme.serifItalic(17))
                     .foregroundStyle(Theme.inkSoft)
@@ -39,11 +41,14 @@ struct CompletionView: View {
                 ThinRule()
                 if hasNext {
                     Button(action: onNext) {
-                        Label("Sonraki Bölüm", systemImage: "arrow.right")
+                        HStack(spacing: 10) {
+                            Text("SONRAKİ BÖLÜM")
+                            Image(systemName: "arrow.right").font(.system(size: 16, weight: .bold))
+                        }
                     }
                     .buttonStyle(PaperButtonStyle(prominent: true))
                 }
-                Button("Ana Menü", action: onMenu)
+                Button("ANA MENÜ", action: onMenu)
                     .buttonStyle(PaperButtonStyle(prominent: !hasNext))
             }
             .foregroundStyle(Theme.ink)
@@ -62,18 +67,23 @@ struct CompletionView: View {
                     .overlay(RoundedRectangle(cornerRadius: 4).stroke(Theme.stamp, lineWidth: 3))
                     .overlay(RoundedRectangle(cornerRadius: 2).stroke(Theme.stamp.opacity(0.7), lineWidth: 1).padding(4))
                     .rotationEffect(.degrees(-14))
-                    .opacity(stamped ? 0.85 : 0)
-                    .scaleEffect(stamped ? 1 : 2.2)
-                    .offset(x: 10, y: 40)
+                    .opacity(stamped ? 0.88 : 0)
+                    .scaleEffect(stamped || reduceMotion ? 1 : 1.5)
+                    .offset(x: 6, y: 34)
+                    .accessibilityHidden(true)
             }
-            .rotationEffect(.degrees(appeared ? -0.8 : 3))
-            .scaleEffect(appeared ? 1 : 0.9)
+            .rotationEffect(.degrees(appeared || reduceMotion ? -0.8 : 2))
+            .scaleEffect(appeared || reduceMotion ? 1 : 0.95)
             .opacity(appeared ? 1 : 0)
             .padding(24)
         }
         .onAppear {
-            withAnimation(.spring(response: 0.45, dampingFraction: 0.8)) { appeared = true }
-            withAnimation(.easeIn(duration: 0.18).delay(0.45)) { stamped = true }
+            if reduceMotion {
+                withAnimation(.easeOut(duration: 0.2)) { appeared = true; stamped = true }
+            } else {
+                withAnimation(.spring(response: 0.4, dampingFraction: 0.85)) { appeared = true }
+                withAnimation(.spring(response: 0.26, dampingFraction: 0.62).delay(0.4)) { stamped = true }
+            }
         }
     }
 
@@ -88,7 +98,7 @@ struct CompletionView: View {
         HStack(alignment: .lastTextBaseline, spacing: 4) {
             Text(title).font(Theme.serif(16))
             DottedLeader()
-            Text(value).font(Theme.typewriter(16, bold: true)).monospacedDigit()
+            Text(value).font(Theme.typewriter(17, bold: true)).monospacedDigit()
         }
     }
 }
@@ -103,6 +113,7 @@ struct DottedLeader: View {
             }
             .stroke(Theme.ink.opacity(0.5), style: StrokeStyle(lineWidth: 1, dash: [1.5, 3]))
         }
-        .frame(height: 12)
+        .frame(minWidth: 10, maxWidth: .infinity, minHeight: 12, maxHeight: 12)
+        .layoutPriority(-1)   // metinler önce yer alır; noktalar kalan boşluğu doldurur
     }
 }

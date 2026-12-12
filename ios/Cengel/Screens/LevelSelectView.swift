@@ -78,80 +78,76 @@ struct LevelSelectView: View {
             }
         } label: {
             ZStack {
-                if unlocked {
+                if isCurrent {
+                    Theme.spot
+                } else if unlocked {
                     Theme.ivory
                 } else {
-                    Theme.clue
-                    Halftone(opacity: 0.12, spacing: 3, dot: 0.9)
+                    Theme.paperDeep
                 }
                 Text("\(n)")
-                    .font(Theme.headline(19))
+                    .font(Theme.displayFixed(21))
                     .monospacedDigit()
-                    .foregroundStyle(unlocked ? Theme.ink : Theme.inkSoft.opacity(0.55))
+                    .foregroundStyle(isCurrent ? Theme.onSpot : unlocked ? Theme.ink : Theme.inkSoft.opacity(0.5))
                 if done {
                     // Kalemle atılmış onay işareti
                     Text("✓")
-                        .font(Theme.pen(26))
-                        .foregroundStyle(Theme.pen.opacity(0.85))
-                        .offset(x: 12, y: -6)
+                        .font(Theme.penFixed(22))
+                        .foregroundStyle(Theme.pen)
+                        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topTrailing)
+                        .padding(.trailing, 4)
+                        .offset(y: -3)
+                        .accessibilityHidden(true)
                 } else if !unlocked {
                     Image(systemName: "lock.fill")
                         .font(.system(size: 8, weight: .bold))
-                        .foregroundStyle(Theme.inkSoft.opacity(0.6))
+                        .foregroundStyle(Theme.inkSoft.opacity(0.55))
                         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topTrailing)
-                        .padding(4)
+                        .padding(5)
                 } else if inProgress && !isCurrent {
                     Image(systemName: "pencil")
-                        .font(.system(size: 9, weight: .bold))
+                        .font(.system(size: 10, weight: .bold))
                         .foregroundStyle(Theme.pen)
                         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topTrailing)
-                        .padding(4)
+                        .padding(5)
                 }
             }
-            .frame(height: 50)
-            .overlay(Rectangle().stroke(isCurrent ? Theme.red : Theme.ink.opacity(unlocked ? 0.9 : 0.35),
-                                        lineWidth: isCurrent ? 2.4 : 0.8))
-            .overlay(alignment: .bottom) {
-                if isCurrent {
-                    Text("SIRADA")
-                        .font(Theme.condensed(8, bold: true)).tracking(0.8)
-                        .foregroundStyle(Theme.ivory)
-                        .padding(.horizontal, 3)
-                        .background(Theme.red)
-                        .offset(y: 5)
-                }
-            }
+            .frame(height: 52)
+            .overlay(Rectangle().stroke(isCurrent ? Theme.onSpot : Theme.ink.opacity(unlocked ? 0.9 : 0.3),
+                                        lineWidth: isCurrent ? 2.2 : 0.8))
         }
         .buttonStyle(PressDimStyle())
         .accessibilityLabel("Bölüm \(n)\(done ? ", çözüldü" : unlocked ? "" : ", kilitli")")
     }
 }
 
-/// Alt ekranlar için gazete başlığı: geri düğmesi, Bodoni başlık ve çift çizgi.
+/// Alt ekranlar için gazete başlığı: geri düğmesi, manşet harfli başlık ve çift çizgi.
 struct ScreenHeader: View {
     let title: String
     let onBack: () -> Void
 
     var body: some View {
         VStack(spacing: 0) {
-            HStack(spacing: 6) {
+            HStack(spacing: 4) {
                 Button(action: onBack) {
-                    Image(systemName: "chevron.left").font(.system(size: 16, weight: .bold))
-                        .frame(width: 32, height: 34)
+                    Image(systemName: "chevron.left").font(.system(size: 17, weight: .bold))
+                        .frame(width: 44, height: 44)
+                        .contentShape(Rectangle())
                 }
                 .accessibilityLabel("Geri")
-                Text(title.capitalizedTR)
-                    .font(Theme.headline(26))
+                Text(title)
+                    .font(Theme.headline(28))
                     .lineLimit(1)
                     .minimumScaleFactor(0.7)
+                    .accessibilityAddTraits(.isHeader)
                 Spacer()
                 Text("ÇENGEL")
-                    .font(Theme.condensed(11, bold: true))
+                    .font(Theme.condensed(13, bold: true))
                     .tracking(2)
-                    .foregroundStyle(Theme.red)
+                    .foregroundStyle(Theme.inkSoft)
             }
-            .padding(.horizontal, 8)
-            .padding(.vertical, 4)
+            .padding(.leading, 2)
+            .padding(.trailing, 10)
             DoubleRule().padding(.horizontal, 8)
         }
         .foregroundStyle(Theme.ink)

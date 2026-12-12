@@ -6,6 +6,11 @@ struct CengelApp: App {
     @StateObject private var progress = ProgressStore()
     @StateObject private var router = Router()
     @Environment(\.scenePhase) private var scenePhase
+    @AppStorage("appearance") private var appearance = "system"
+
+    init() {
+        Theme.registerFonts()
+    }
 
     var body: some Scene {
         WindowGroup {
@@ -13,7 +18,7 @@ struct CengelApp: App {
                 .environmentObject(levels)
                 .environmentObject(progress)
                 .environmentObject(router)
-                .preferredColorScheme(.light)
+                .preferredColorScheme(appearance == "light" ? .light : appearance == "dark" ? .dark : nil)
                 .tint(Theme.ink)
         }
         .onChange(of: scenePhase) { _, phase in
@@ -47,7 +52,10 @@ struct RootView: View {
             let args = ProcessInfo.processInfo.arguments
             if let i = args.firstIndex(of: "-onizleme"), i + 1 < args.count {
                 switch args[i + 1] {
-                case "oyun": router.open(.game(.level(1), review: false))
+                case "oyun":
+                    // -bolum n: belirli bir bölümü aç (varsayılan 1)
+                    let n = args.firstIndex(of: "-bolum").flatMap { $0 + 1 < args.count ? Int(args[$0 + 1]) : nil } ?? 1
+                    router.open(.game(.level(n), review: false))
                 case "cozum": router.open(.game(.level(1), review: true))
                 case "bolumler": router.open(.levels)
                 case "istatistik": router.open(.stats)
@@ -82,5 +90,17 @@ struct RootView: View {
         case .archive:
             ArchiveView()
         }
+    }
+}
+
+/// Gezinme çubuğu gizli olsa da soldan kaydırarak geri dönme hareketi çalışsın.
+extension UINavigationController: @retroactive UIGestureRecognizerDelegate {
+    override open func viewDidLoad() {
+        super.viewDidLoad()
+        interactivePopGestureRecognizer?.delegate = self
+    }
+
+    public func gestureRecognizerShouldBegin(_ gestureRecognizer: UIGestureRecognizer) -> Bool {
+        viewControllers.count > 1
     }
 }

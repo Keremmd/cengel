@@ -4,8 +4,11 @@ import SwiftUI
 struct CrosswordGridView: View {
     @ObservedObject var vm: GameViewModel
     @AppStorage("textScale") private var textScale = 1.0
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var zoom: CGFloat = 1
     @GestureState private var pinch: CGFloat = 1
+    /// Yeni çözülen kelimenin hücreleri soldan sağa (yukarıdan aşağı) sırayla boyanır.
+    @State private var sweepDelay: [Pos: Double] = [:]
 
     var body: some View {
         GeometryReader { geo in
@@ -21,7 +24,7 @@ struct CrosswordGridView: View {
                         .frame(minWidth: geo.size.width, minHeight: geo.size.height, alignment: .top)
                 }
                 .onChange(of: vm.cursor) { _, p in
-                    withAnimation(.easeInOut(duration: 0.2)) { proxy.scrollTo(p.key) }
+                    withAnimation(.easeOut(duration: 0.2)) { proxy.scrollTo(p.key) }
                 }
             }
             .simultaneousGesture(
@@ -30,6 +33,13 @@ struct CrosswordGridView: View {
                     .onEnded { value in zoom = min(max(zoom * value, 1), 2.4) }
             )
         }
+        .onChange(of: vm.solved) { old, new in
+            var delays: [Pos: Double] = [:]
+            for index in new.subtracting(old) {
+                for (i, p) in vm.grid.wordCells[index].enumerated() { delays[p] = Double(i) * 0.035 }
+            }
+            sweepDelay = delays
+        }
     }
 
     private func grid(cell s: CGFloat) -> some View {
@@ -37,33 +47,37 @@ struct CrosswordGridView: View {
             ForEach(0..<vm.grid.height, id: \.self) { r in
                 HStack(spacing: 0) {
                     ForEach(0..<vm.grid.width, id: \.self) { c in
-                        cellView(Pos(r: r, c: c), size: s)
+                        let p = Pos(r: r, c: c)
+                        cellView(p, size: s)
                             .frame(width: s, height: s)
-                            .overlay(Rectangle().stroke(Theme.rule.opacity(0.9), lineWidth: 0.6))
-                            .id(Pos(r: r, c: c).key)
+                            .overlay(Rectangle().stroke(Theme.rule.opacity(0.85), lineWidth: 0.6))
+                            .id(p.key)
                     }
                 }
             }
         }
         .overlay(ArrowLayer(vm: vm, cell: s).allowsHitTesting(false))
-        .overlay(Rectangle().stroke(Theme.ink, lineWidth: 2.2))
+        .overlay(Rectangle().stroke(Theme.ink, lineWidth: 2.4))
         .padding(3)
         .overlay(Rectangle().stroke(Theme.ink, lineWidth: 0.8))
         .modifier(ShakeEffect(animatableData: CGFloat(vm.shake)))
-        .animation(.linear(duration: 0.35), value: vm.shake)
+        .animation(reduceMotion ? nil : .linear(duration: 0.3), value: vm.shake)
     }
 
     @ViewBuilder
     private func cellView(_ p: Pos, size s: CGFloat) -> some View {
         switch vm.grid.kinds[p.r][p.c] {
         case .letter:
-            LetterCell(letter: vm.letters[p], style: vm.style(at: p), revealed: vm.revealed.contains(p), size: s)
+            let style = vm.style(at: p)
+            LetterCell(letter: vm.letters[p], style: style, revealed: vm.revealed.contains(p), size: s)
+                .animation(reduceMotion ? nil : .easeOut(duration: 0.18).delay(style == .solved ? (sweepDelay[p] ?? 0) : 0),
+                           value: style)
                 .contentShape(Rectangle())
                 .onTapGesture { vm.tapCell(p) }
         case .clue(let list):
             VStack(spacing: 0) {
                 ForEach(Array(list.enumerated()), id: \.element) { offset, index in
-                    if offset > 0 { Rectangle().fill(Theme.rule.opacity(0.8)).frame(height: 0.6) }
+                    if offset > 0 { Rectangle().fill(Theme.rule.opacity(0.85)).frame(height: 0.6) }
                     ClueCell(word: vm.words[index],
                              selected: index == vm.selected && !vm.readOnly,
                              solved: vm.solved.contains(index),
@@ -74,10 +88,8 @@ struct CrosswordGridView: View {
                         .onTapGesture { vm.tapClue(index) }
                 }
             }
-            .background(Halftone(opacity: 0.13, spacing: max(2.6, s * 0.065), dot: max(0.9, s * 0.022)))
-            .background(Theme.clue)
         case .block:
-            BlockCell()
+            Theme.block
         }
     }
 }
@@ -92,12 +104,12 @@ private struct LetterCell: View {
         ZStack {
             background
             if let letter {
-                // Oyuncunun harfleri kalemle yazılmış, açılan harfler matbaada basılmış gibi
+                // Oyuncunun harfleri tükenmezle yazılmış, açılan harfler matbaada basılmış gibi
                 Text(String(letter))
-                    .font(revealed ? Theme.serif(size * 0.54, .bold) : Theme.pen(size * 0.52))
+                    .font(revealed ? Theme.textFixed(size * 0.52, bold: true) : Theme.penFixed(size * 0.6))
                     .foregroundStyle(ink)
                     .minimumScaleFactor(0.5)
-                    .offset(y: revealed ? 0 : size * 0.03)
+                    .offset(y: revealed ? 0 : size * 0.02)
             }
         }
     }
@@ -109,7 +121,7 @@ private struct LetterCell: View {
         case .cursor: return Theme.cursor
         case .solved: return Theme.solved
         case .wrong: return Theme.wrong
-        case .wrongWord: return Theme.wrong.opacity(0.55)
+        case .wrongWord: return Theme.wrong.opacity(0.6)
         }
     }
 
@@ -132,41 +144,26 @@ private struct ClueCell: View {
 
     var body: some View {
         ZStack {
-            if selected { Theme.select.opacity(0.9) }
+            if selected {
+                Theme.spot
+            } else {
+                SpotScreen(coverage: 0.3, spacing: max(3, size * 0.075))
+            }
             if let emoji = word.emoji {
-                Text(emoji)
-                    .font(.system(size: size * (compact ? 0.34 : 0.56)))
-                    .overlay(alignment: .bottomTrailing) {
-                        if !compact {
-                            Image(systemName: "photo")
-                                .font(.system(size: size * 0.13))
-                                .foregroundStyle(Theme.inkSoft)
-                                .offset(x: size * 0.12, y: size * 0.06)
-                        }
-                    }
+                PrintedEmoji(emoji: emoji, size: size * (compact ? 0.36 : 0.62), dot: max(1.5, size * 0.042))
             } else {
                 Text(word.clue)
-                    .font(Theme.condensed(size * (compact ? 0.165 : 0.18) * textScale))
+                    .font(Theme.labelFixed(size * (compact ? 0.17 : 0.19) * textScale))
                     .multilineTextAlignment(.center)
                     .lineLimit(compact ? 3 : 5)
                     .minimumScaleFactor(0.45)
-                    .lineSpacing(-1)
-                    .foregroundStyle(Theme.ink)
+                    .lineSpacing(-1.5)
+                    .foregroundStyle(selected ? Theme.onSpot : Theme.ink)
                     .padding(.horizontal, 2)
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .opacity(solved ? 0.5 : 1)
-    }
-}
-
-private struct BlockCell: View {
-    var body: some View {
-        // Gazete çengelindeki siyah kare; hafif mürekkep dokusu
-        ZStack {
-            Theme.block
-            Halftone(color: Theme.paper, opacity: 0.05, spacing: 3, dot: 0.9)
-        }
+        .opacity(solved ? 0.45 : 1)
     }
 }
 
@@ -181,7 +178,7 @@ private struct ArrowLayer: View {
                 let origin = CGPoint(x: CGFloat(word.col) * cell, y: CGFloat(word.row) * cell)
                 let slot = slotFraction(for: index, word: word)
                 let path = arrowPath(word.arrow, origin: origin, slot: slot)
-                let color = index == vm.selected && !vm.readOnly ? Theme.red : Theme.ink
+                let color = index == vm.selected && !vm.readOnly ? Theme.pen : Theme.ink
                 ctx.fill(path.head, with: .color(color))
                 if let shaft = path.shaft {
                     ctx.stroke(shaft, with: .color(color), lineWidth: max(1, cell * 0.028))

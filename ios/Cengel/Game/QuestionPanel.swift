@@ -10,7 +10,7 @@ struct QuestionPanel: View {
         let index = vm.selected
         VStack(alignment: .leading, spacing: 7) {
             HStack(spacing: 7) {
-                RedTag(text: "SORU \(vm.questionNumber)/\(vm.words.count)")
+                SpotTag(text: "SORU \(vm.questionNumber)/\(vm.words.count)")
                 Image(systemName: word.isHorizontal ? "arrow.right" : "arrow.down")
                     .font(.system(size: 10, weight: .heavy))
                 Text("\(word.isHorizontal ? "YATAY" : "DİKEY") · \(word.length) HARF")
@@ -31,21 +31,19 @@ struct QuestionPanel: View {
             HStack(alignment: .center, spacing: 10) {
                 Button { vm.nextQuestion(-1) } label: {
                     Image(systemName: "chevron.left").font(.system(size: 15, weight: .bold))
-                        .frame(width: 26, height: 44)
+                        .frame(width: 30, height: 44)
+                        .contentShape(Rectangle())
                 }
                 .accessibilityLabel("Önceki soru")
 
                 if let emoji = word.emoji {
-                    Text(emoji)
-                        .font(.system(size: 46))
-                        .saturation(0.75)
-                        .frame(width: 70, height: 70)
-                        .background(Theme.paper)
-                        .overlay(Rectangle().stroke(Theme.rule, lineWidth: 0.6).padding(3))
+                    PrintedEmoji(emoji: emoji, size: 52, dot: 2.2)
+                        .frame(width: 72, height: 72)
+                        .background(Theme.ivory)
                         .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1.2))
                 }
                 Text(word.clue)
-                    .font(Theme.headline(24 * textScale))
+                    .font(Theme.serif(21 * textScale, .bold))
                     .foregroundStyle(Theme.ink)
                     .lineLimit(3)
                     .minimumScaleFactor(0.6)
@@ -54,7 +52,8 @@ struct QuestionPanel: View {
 
                 Button { vm.nextQuestion(1) } label: {
                     Image(systemName: "chevron.right").font(.system(size: 15, weight: .bold))
-                        .frame(width: 26, height: 44)
+                        .frame(width: 30, height: 44)
+                        .contentShape(Rectangle())
                 }
                 .accessibilityLabel("Sonraki soru")
             }
@@ -64,10 +63,10 @@ struct QuestionPanel: View {
 
             if vm.hinted.contains(index) && !vm.solved.contains(index) {
                 HStack(alignment: .firstTextBaseline, spacing: 6) {
-                    Text("İPUCU")
-                        .font(Theme.condensed(12, bold: true))
-                        .tracking(1)
-                        .foregroundStyle(Theme.red)
+                    Image(systemName: "lightbulb.fill")
+                        .font(.system(size: 12))
+                        .foregroundStyle(Theme.spot)
+                        .accessibilityLabel("İpucu")
                     Text(word.hint)
                         .font(Theme.serifItalic(15 * textScale))
                         .foregroundStyle(Theme.inkSoft)
@@ -79,8 +78,7 @@ struct QuestionPanel: View {
         .padding(.horizontal, 12)
         .padding(.vertical, 10)
         .frame(maxWidth: .infinity, minHeight: 112, alignment: .topLeading)
-        .background(Theme.ivory.opacity(0.75))
-        .overlay(Rectangle().stroke(Theme.rule, lineWidth: 0.6).padding(3))
+        .background(Theme.ivory)
         .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1.4))
         .overlay(alignment: .bottomTrailing) {
             if let toast = vm.toast {
@@ -105,7 +103,7 @@ private struct AnswerProgress: View {
             ForEach(Array(cells.enumerated()), id: \.offset) { _, p in
                 let ch = vm.letters[p].map(String.init) ?? ""
                 Text(ch)
-                    .font(vm.revealed.contains(p) ? Theme.serif(14, .bold) : Theme.pen(14))
+                    .font(vm.revealed.contains(p) ? Theme.textFixed(14, bold: true) : Theme.penFixed(17))
                     .foregroundStyle(color(for: p))
                     .frame(width: 22, height: 24)
                     .background(p == vm.cursor && !vm.solved.contains(index) ? Theme.cursor : Theme.paper)
@@ -128,7 +126,7 @@ struct ToastStamp: View {
 
     var body: some View {
         Text(toast.text.uppercased(with: Locale(identifier: "tr_TR")))
-            .font(Theme.condensed(17, bold: true))
+            .font(Theme.condensed(18, bold: true))
             .tracking(1)
             .foregroundStyle(color)
             .padding(.horizontal, 10)

@@ -72,52 +72,53 @@ struct GameView: View {
         VStack(spacing: 0) {
             HStack(spacing: 8) {
                 Button { dismiss() } label: {
-                    Image(systemName: "chevron.left").font(.system(size: 16, weight: .bold))
-                        .frame(width: 32, height: 34)
+                    Image(systemName: "chevron.left").font(.system(size: 17, weight: .bold))
+                        .frame(width: 44, height: 44)
+                        .contentShape(Rectangle())
                 }
                 .accessibilityLabel("Geri")
 
                 VStack(alignment: .leading, spacing: 1) {
-                    Text(levels.title(for: vm.ref))
-                        .font(Theme.headline(23))
+                    Text(levels.title(for: vm.ref).uppercased(with: Locale(identifier: "tr_TR")))
+                        .font(Theme.headline(24))
                         .lineLimit(1)
                         .minimumScaleFactor(0.6)
                     if let n = vm.ref.levelNumber {
-                        Text(levels.tierName(for: n).uppercased())
-                            .font(Theme.condensed(11, bold: true))
-                            .tracking(1.4)
-                            .foregroundStyle(Theme.red)
+                        Text(levels.tierName(for: n))
+                            .font(Theme.serifItalic(13))
+                            .foregroundStyle(Theme.inkSoft)
                     } else {
-                        Text("GÜNÜN BULMACASI")
-                            .font(Theme.condensed(11, bold: true))
-                            .tracking(1.4)
-                            .foregroundStyle(Theme.red)
+                        Text("Günün bulmacası")
+                            .font(Theme.serifItalic(13))
+                            .foregroundStyle(Theme.inkSoft)
                     }
                 }
                 Spacer(minLength: 4)
                 if !vm.readOnly {
                     VStack(alignment: .trailing, spacing: 1) {
                         Text(formatDuration(vm.elapsed))
-                            .font(Theme.typewriter(17, bold: true))
+                            .font(Theme.typewriter(18, bold: true))
                             .monospacedDigit()
-                        Text("\(vm.solvedCount)/\(vm.words.count) ÇÖZÜLDÜ")
-                            .font(Theme.condensed(11, bold: true))
-                            .tracking(0.6)
+                            .accessibilityLabel("Süre \(formatDuration(vm.elapsed))")
+                        Text("\(vm.solvedCount)/\(vm.words.count) çözüldü")
+                            .font(Theme.condensed(14))
                             .foregroundStyle(Theme.inkSoft)
                             .monospacedDigit()
                     }
                     Button { vm.isPaused = true } label: {
                         Image(systemName: "pause.fill").font(.system(size: 14, weight: .bold))
-                            .foregroundStyle(Theme.ivory)
-                            .frame(width: 34, height: 34)
+                            .foregroundStyle(Theme.paper)
+                            .frame(width: 36, height: 36)
                             .background(Theme.ink)
+                            .frame(width: 44, height: 44)
+                            .contentShape(Rectangle())
                     }
                     .accessibilityLabel("Duraklat")
                 }
             }
-            .padding(.horizontal, 8)
-            .padding(.top, 2)
-            .padding(.bottom, 5)
+            .padding(.leading, 2)
+            .padding(.trailing, 6)
+            .padding(.bottom, 3)
             DoubleRule()
                 .padding(.horizontal, 8)
         }
@@ -130,7 +131,6 @@ struct GameView: View {
         ZStack {
             Theme.ink.opacity(0.35).ignoresSafeArea()
             VStack(spacing: 14) {
-                RedTag(text: "ARA VERİLDİ")
                 Text("Bulmaca bekliyor")
                     .font(Theme.masthead(32))
                     .multilineTextAlignment(.center)
