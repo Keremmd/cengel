@@ -19,6 +19,8 @@ enum Theme {
     static let ink = Color(light: 0x1C1B19, dark: 0xECE7DA)
     static let inkSoft = Color(light: 0x56534C, dark: 0xA9A397)
     static let rule = Color(light: 0x2B2925, dark: 0xCDC7B9)
+    /// Soru kutularının düz, açık sarı zemini (tramsız; metin rahat okunsun).
+    static let clueFill = Color(light: 0xF6E7B4, dark: 0x3A3322)
     static let spot = Color(light: 0xF0BE2C, dark: 0xE2B12A)        // spot sarı
     static let onSpot = Color(light: 0x1C1B19, dark: 0x1C1B19)      // sarı üstündeki yazı
 
@@ -191,21 +193,10 @@ struct Halftone: View {
 
 /// Tramlı spot sarı zemin (soru kutuları, etiketler).
 struct SpotScreen: View {
+    // Eski çağrılarla uyum için duruyor; soru kutuları artık düz ve okunaklı.
     var coverage: CGFloat = 0.32
     var spacing: CGFloat = 3.4
-    @Environment(\.colorScheme) private var scheme
-    var body: some View {
-        ZStack {
-            if scheme == .dark {
-                // Gece baskısı: koyu zeminde açık metnin okunması için ton kısılır
-                Color(red: 0.24, green: 0.205, blue: 0.12)
-                Halftone(color: Theme.spot.opacity(0.35), coverage: coverage * 0.55, spacing: spacing)
-            } else {
-                Theme.ivory
-                Halftone(color: Theme.spot, coverage: coverage, spacing: spacing)
-            }
-        }
-    }
+    var body: some View { Theme.clueFill }
 }
 
 // MARK: - Çizgiler

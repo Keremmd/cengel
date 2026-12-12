@@ -8,7 +8,7 @@ tramlı spot sarı. Oyuncunun yazdıkları "kalem katmanı"dır: mavi tükenmez.
 |---|---|---|
 | Kâğıt | `#E6E2D6` | `#1B1A17` |
 | Mürekkep | `#1C1B19` | `#ECE7DA` |
-| Spot sarı (soru kutuları, ana düğme) | `#F0BE2C` | `#E2B12A` |
+| Spot sarı (seçili soru, ana düğme) | `#F0BE2C` | `#E2B12A` |
 | Kalem (oyuncu harfleri, seçim) | `#22408F` | `#9DB4F2` |
 | Kırmızı (yalnızca hata ve damga) | `#BE3128` | `#F08A7F` |
 | Çözüldü | `#D5E0C3` / `#2C5A22` | `#2D3A25` / `#A9D394` |
@@ -23,7 +23,7 @@ Kırmızı süs değildir; yalnızca yanlış harf ve "ÇÖZÜLDÜ" damgasında 
 - **Patrick Hand**: oyuncunun el yazısı harfleri
 
 ## Baskı dili
-- Soru kutuları: fildişi zemin üstünde %30 sarı tram (gece: kısık ton).
+- Soru kutuları: düz, açık sarı zemin (`#F6E7B4`, gece `#3A3322`); okunurluk için tram yok.
 - Resimli sorular: emoji, siyah + sarı iki kalıp tram baskıya çevrilir (`PrintedEmoji`).
 - Çift çizgi (kalın + ince) bölüm ayırıcıdır; kayık gölge, ikon kutusu ızgarası, başlık üstü etiketi yok.
 
