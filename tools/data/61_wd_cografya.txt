@@ -1,0 +1,1738 @@
+# Dünya şehirleri, nehirleri, dağları, gölleri ve adaları
+# Kaynak: Wikidata (CC0) — otomatik üretildi, elle düzenlemeyin
+@kategori Dünya Coğrafyası
+@zorluk 2
+ABİDJAN | Fildişi Sahili'nde bir şehir
+ALMATI | Kazakistan'da bir şehir
+AMMAN | Ürdün'de bir şehir
+BAKÜ | Azerbaycan'da bir şehir
+BAMAKO | Mali'de bir şehir
+BANGALORE | Hindistan'da bir şehir
+BERLİN | Almanya'da bir şehir
+BRİSBANE | Avustralya'da bir şehir
+BUSAN | Güney Kore'de bir şehir
+CARACAS | Venezuela'da bir şehir
+DUBAİ | Birleşik Arap Emirlikleri'nde bir şehir
+HAVANA | Küba'da bir şehir
+HONGKONG | Çin Halk Cumhuriyeti'nde bir şehir
+KABİL | Afganistan'da bir şehir
+KAHİRE | Mısır'da bir şehir
+LAGOS | Nijerya'da bir şehir
+LAHOR | Pakistan'da bir şehir
+LONDRA | Birleşik Krallık'ta bir şehir
+LUANDA | Angola'da bir şehir
+LUSAKA | Zambiya'da bir şehir
+LİMA | Peru'da bir şehir
+MEKSİKO | Meksika'da bir şehir
+MELBOURNE | Avustralya'da bir şehir
+MOGADİŞU | Somali'de bir şehir
+MUMBAİ | Hindistan'da bir şehir
+NAGPUR | Hindistan'da bir şehir
+NANKİN | Çin Halk Cumhuriyeti'nde bir şehir
+PARİS | Fransa'da bir şehir
+PEKİN | Çin Halk Cumhuriyeti'nde bir şehir
+PUNE | Hindistan'da bir şehir
+PYONGYANG | Kuzey Kore'de bir şehir
+RAJKOT | Hindistan'da bir şehir
+ROMA | İtalya'da bir şehir
+SANAA | Yemen'de bir şehir
+SEUL | Güney Kore'de bir şehir
+SHENZHEN | Çin Halk Cumhuriyeti'nde bir şehir
+SURAT | Hindistan'da bir şehir
+SİDNEY | Avustralya'da bir şehir
+TAŞKENT | Özbekistan'da bir şehir
+TORONTO | Kanada'da bir şehir
+TİENTSİN | Çin Halk Cumhuriyeti'nde bir şehir
+VADODARA | Hindistan'da bir şehir
+YAUNDE | Kamerun'da bir şehir
+ÇENGDU | Çin Halk Cumhuriyeti'nde bir şehir
+ŞAM | Suriye'de bir şehir
+ŞİKAGO | Amerika Birleşik Devletleri'nde bir şehir
+@kategori Dünya Coğrafyası
+@zorluk 3
+AARE | İsviçre'de bir nehir
+ABAKAN | Rusya'da bir nehir | Abakan Nehri
+ABANT | Türkiye'de bir göl | Abant Gölü
+ABASHİRİ | Japonya'da bir göl | Abashiri Gölü
+ABRAU | Rusya'da bir göl | Abrau Gölü
+ABUDABİ | Birleşik Arap Emirlikleri'nde bir şehir
+ACHENSEE | Avusturya'da bir göl
+ACHERON | Yunanistan'da bir nehir
+ACHİT | Moğolistan'da bir göl | Achit Gölü
+ACIGÖL | Türkiye'de bir göl
+ADAMS | Amerika Birleşik Devletleri'nde bir dağ | Adams Dağı
+ADDA | İtalya'da bir nehir
+ADELAİDE | Avustralya'da bir şehir
+ADOUR | Fransa'da bir nehir
+ADİGE | İtalya'da bir nehir | Adige Nehri
+AEGİNA | Yunanistan'da bir ada | Aegina Adası
+AGOU | Togo'da bir dağ | Agou Dağı
+AHERU | Estonya'da bir göl | Aheru Gölü
+AJMAN | Birleşik Arap Emirlikleri'nde bir şehir
+AKAN | Japonya'da bir dağ
+AKAN | Japonya'da bir göl | Akan Gölü
+AKARBAKAR | Azerbaycan'da bir dağ
+AKARBAKAR | Ermenistan'da bir dağ
+AKDOĞAN | Türkiye'de bir göl | Akdoğan Gölü
+AKDRİN | Arnavutluk'ta bir nehir
+AKDRİN | Kosova'da bir nehir
+AKHELOOS | Yunanistan'da bir nehir | Akheloos Nehri
+AKRA | Gana'da bir şehir
+AKTAŞ | Gürcistan'da bir göl | Aktaş Gölü
+AKTAŞ | Kuzey Makedonya'da bir dağ | Aktaş Dağı
+AKTAŞ | Türkiye'de bir göl | Aktaş Gölü
+AKTÖBE | Kazakistan'da bir şehir
+AKŞEHİR | Türkiye'de bir göl | Akşehir Gölü
+ALAGÖL | Kazakistan'da bir göl
+ALAGÖL | Kırgızistan'da bir göl
+ALAGÖZ | Ermenistan'da bir dağ | Alagöz Dağı
+ALAOTRA | Madagaskar'da bir göl | Alaotra Gölü
+ALATIR | Rusya'da bir nehir | Alatır Nehri
+ALAZANİ | Azerbaycan'da bir nehir
+ALAZANİ | Gürcistan'da bir nehir
+ALAZEYA | Rusya'da bir nehir
+ALBERT | Kongo Demokratik Cumhuriyeti'nde bir göl | Albert Gölü
+ALBERT | Uganda'da bir göl | Albert Gölü
+ALCATRAZ | Amerika Birleşik Devletleri'nde bir ada | Alcatraz Adası
+ALDAN | Rusya'da bir nehir | Aldan Nehri
+ALLER | Almanya'da bir nehir
+ALORSETAR | Malezya'da bir şehir
+ALPAMAYO | Peru'da bir dağ
+ALPSEE | Almanya'da bir göl
+ALTINGÖL | Rusya'da bir göl
+ALTONA | Almanya'da bir şehir
+ALVAND | İran'da bir dağ
+ALZETTE | Fransa'da bir nehir | Alzette Nehri
+ALZETTE | Lüksemburg'da bir nehir | Alzette Nehri
+ALİAKMON | Yunanistan'da bir nehir
+ALİCANTE | İspanya'da bir şehir
+AMAGER | Danimarka'da bir ada | Amager Adası
+AMAGİ | Japonya'da bir dağ | Amagi Dağı
+AMARA | Romanya'da bir göl | Amara Gölü
+AMAZON | Brezilya'da bir nehir | Amazon Nehri
+AMAZON | Kolombiya'da bir nehir | Amazon Nehri
+AMAZON | Peru'da bir nehir | Amazon Nehri
+AMBON | Endonezya'da bir ada | Ambon Adası
+AMMERSEE | Almanya'da bir göl
+AMPATO | Peru'da bir dağ
+AMSTEL | Hollanda'da bir nehir | Amstel Nehri
+AMSTERDAM | Hollanda'da bir şehir
+AMUR | Rusya'da bir nehir | Amur Nehri
+AMUR | Çin Halk Cumhuriyeti'nde bir nehir | Amur Nehri
+ANABAR | Rusya'da bir nehir | Anabar Nehri
+ANADIR | Rusya'da bir nehir
+ANCOHUMA | Bolivya'da bir dağ
+ANDROS | Yunanistan'da bir ada
+ANETO | İspanya'da bir dağ
+ANGARA | Rusya'da bir nehir | Angara Nehri
+ANGLESEY | Birleşik Krallık'ta bir ada
+ANKOGEL | Avusturya'da bir dağ
+ANTOFALLA | Arjantin'de bir dağ
+ANTSİRABE | Madagaskar'da bir şehir
+ANTİCOSTİ | Kanada'da bir ada | Anticosti Adası
+ANTİGUA | Antigua ve Barbuda'da bir ada
+ANTİSANA | Ekvador'da bir dağ
+APAVATN | İzlanda'da bir göl
+ARA | Ermenistan'da bir dağ | Ara Dağı
+ARACAR | Arjantin'de bir dağ
+ARAFAT | Suudi Arabistan'da bir dağ | Arafat Dağı
+ARAGVİ | Gürcistan'da bir nehir | Aragvi Nehri
+ARAS | Azerbaycan'da bir nehir | Aras Nehri
+ARAS | Ermenistan'da bir nehir | Aras Nehri
+ARAS | Türkiye'de bir akarsu | Aras Nehri
+ARAS | İran'da bir nehir | Aras Nehri
+ARGENTİNO | Arjantin'de bir göl | Argentino Gölü
+ARKANSAS | Amerika Birleşik Devletleri'nde bir nehir | Arkansas Nehri
+ARRAH | Hindistan'da bir şehir
+ARRAN | Birleşik Krallık'ta bir ada | Arran Adası
+ARUA | Uganda'da bir şehir
+ARUSHA | Tanzanya'da bir şehir
+ARVAD | Suriye'de bir ada
+ASILIKUL | Rusya'da bir göl | Asılıkul Gölü
+ASMARA | Eritre'de bir şehir
+ASPİRİNG | Yeni Zelanda'da bir dağ | Aspiring Dağı
+ASVAN | Mısır'da bir şehir
+ASVEJA | Litvanya'da bir göl | Asveja Gölü
+ASYUT | Mısır'da bir şehir
+ASİ | Lübnan'da bir nehir | Asi Nehri
+ASİ | Suriye'de bir nehir | Asi Nehri
+ASİ | Türkiye'de bir akarsu | Asi Nehri
+ATHABASCA | Kanada'da bir göl | Athabasca Gölü
+ATHABASCA | Kanada'da bir nehir | Athabasca Nehri
+ATIRAU | Kazakistan'da bir şehir
+ATLİN | Kanada'da bir göl | Atlin Gölü
+AUBE | Fransa'da bir nehir | Aube Nehri
+AURSUND | Norveç'te bir göl
+AUSANGATE | Peru'da bir dağ
+AVALA | Sırbistan'da bir dağ
+AVAÇA | Rusya'da bir dağ | Avaça Dağı
+AVON | Birleşik Krallık'ta bir nehir | Avon Nehri
+AVRUPA | Fransa'da bir ada | Avrupa Adası
+AVRUPA | Madagaskar'da bir ada | Avrupa Adası
+AYACUCHO | Peru'da bir şehir
+AYDİNG | Çin Halk Cumhuriyeti'nde bir göl | Ayding Gölü
+AYI | Rusya'da bir dağ | Ayı Dağı
+AYI | Ukrayna'da bir dağ | Ayı Dağı
+AYKE | Rusya'da bir göl | Ayke Gölü
+AYNOROZ | Yunanistan'da bir dağ
+AYPETRİ | Rusya'da bir dağ
+AYPETRİ | Ukrayna'da bir dağ
+AYRIBABA | Türkmenistan'da bir dağ | Ayrıbaba Dağı
+AYRIBABA | Özbekistan'da bir dağ | Ayrıbaba Dağı
+AZUFRAL | Kolombiya'da bir dağ
+AĞGÖL | Azerbaycan'da bir göl
+AĞRI | Türkiye'de bir dağ | Ağrı Dağı
+AĞİZEL | Rusya'da bir nehir | Ağizel Nehri
+AİNO | Japonya'da bir dağ | Aino Dağı
+AİRAG | Moğolistan'da bir göl | Airag Gölü
+BABELDAOB | Palau'da bir ada
+BAEKDU | Kuzey Kore'de bir dağ | Baekdu Dağı
+BAEKDU | Çin Halk Cumhuriyeti'nde bir dağ | Baekdu Dağı
+BAFA | Türkiye'de bir göl | Bafa Gölü
+BAFFİN | Kanada'da bir ada | Baffin Adası
+BAHİRDAR | Etiyopya'da bir şehir
+BALALAKE | Birleşik Krallık'ta bir göl
+BALATON | Macaristan'da bir göl | Balaton Gölü
+BALDEGG | İsviçre'de bir göl | Baldegg Gölü
+BALIK | Türkiye'de bir göl | Balık Gölü
+BALKAŞ | Kazakistan'da bir göl | Balkaş Gölü
+BALİ | Endonezya'da bir ada | Bali Adası
+BAM | Burkina Faso'da bir göl | Bam Gölü
+BAMENDA | Kamerun'da bir şehir
+BANABA | Kiribati'de bir ada | Banaba Adası
+BANDAK | Norveç'te bir göl
+BANGUİ | Orta Afrika Cumhuriyeti'nde bir şehir
+BANKS | Kanada'da bir ada | Banks Adası
+BARBUDA | Antigua ve Barbuda'da bir ada
+BARSELONA | İspanya'da bir şehir
+BARİNAS | Venezuela'da bir şehir
+BARİNGO | Kenya'da bir göl | Baringo Gölü
+BATHİNDA | Hindistan'da bir şehir
+BATI | Avustralya'da bir ada | Batı Adası
+BATI | Çin Halk Cumhuriyeti'nde bir göl | Batı Gölü
+BATLAVA | Sırbistan'da bir göl | Batlava Gölü
+BATNAZ | Yunanistan'da bir ada
+BATUM | Gürcistan'da bir şehir
+BAUNT | Rusya'da bir göl | Baunt Gölü
+BAYKAL | Rusya'da bir göl | Baykal Gölü
+BAZALETİ | Gürcistan'da bir göl | Bazaleti Gölü
+BAZARDÜZÜ | Azerbaycan'da bir dağ | Bazardüzü Dağı
+BAZARDÜZÜ | Rusya'da bir dağ | Bazardüzü Dağı
+BEAR | Norveç'te bir ada | Bear Adası
+BEAS | Hindistan'da bir nehir | Beas Nehri
+BELFAST | Birleşik Krallık'ta bir şehir
+BELGRAD | Sırbistan'da bir şehir
+BELLANDUR | Hindistan'da bir göl | Bellandur Gölü
+BELUÇA | Rusya'da bir dağ
+BENNEVİS | Birleşik Krallık'ta bir dağ
+BENUE | Kamerun'da bir nehir
+BENUE | Nijerya'da bir nehir
+BENİ | Bolivya'da bir nehir | Beni Nehri
+BEREZİNA | Belarus'ta bir nehir | Berezina Nehri
+BERGEN | Norveç'te bir şehir
+BERGİSEL | Avusturya'da bir dağ
+BERMEJO | Arjantin'de bir nehir | Bermejo Nehri
+BERMEJO | Bolivya'da bir nehir | Bermejo Nehri
+BERRE | Yunanistan'da bir ada
+BERİNG | Rusya'da bir ada | Bering Adası
+BEYAZGÖL | Rusya'da bir göl
+BEYAZNİL | Güney Sudan'da bir nehir
+BEYAZNİL | Kongo Demokratik Cumhuriyeti'nde bir nehir
+BEYAZNİL | Ruanda'da bir nehir
+BEYAZNİL | Sudan'da bir nehir
+BEYAZNİL | Tanzanya'da bir nehir
+BEYAZNİL | Uganda'da bir nehir
+BEYŞEHİR | Türkiye'de bir göl | Beyşehir Gölü
+BEŞDAĞ | Rusya'da bir dağ
+BEŞİK | Yunanistan'da bir göl | Beşik Gölü
+BLED | Slovenya'da bir göl | Bled Gölü
+BOAVİSTA | Cabo Verde'de bir ada
+BODOM | Finlandiya'da bir göl | Bodom Gölü
+BOGDHAN | Moğolistan'da bir dağ | Bogd Han Dağı
+BOGONG | Avustralya'da bir dağ | Bogong Dağı
+BOGOSLOF | Amerika Birleşik Devletleri'nde bir dağ | Bogoslof Adası
+BOHİNJ | Slovenya'da bir göl | Bohinj Gölü
+BOLMEN | İsveç'te bir göl | Bolmen Gölü
+BOLON | Rusya'da bir göl | Bolon Gölü
+BOLŞEVİK | Rusya'da bir ada | Bolşevik Adası
+BONN | Almanya'da bir şehir
+BORNEO | Brunei'de bir ada
+BORNEO | Endonezya'da bir ada
+BORNEO | Malezya'da bir ada
+BORNHOLM | Danimarka'da bir ada
+BOSNA | Bosna Hersek'te bir nehir
+BOSTEN | Çin Halk Cumhuriyeti'nde bir göl | Bosten Gölü
+BOUVET | Norveç'te bir ada | Bouvet Adası
+BOZCAADA | Türkiye'ye ait bir ada
+BOZDAĞ | Yunanistan'da bir dağ
+BREMEN | Almanya'da bir şehir
+BRENTA | İtalya'da bir nehir
+BROADPEAK | Pakistan'da bir dağ
+BROADPEAK | Çin Halk Cumhuriyeti'nde bir dağ
+BROCKEN | Almanya'da bir dağ | Brocken Dağı
+BROSNO | Rusya'da bir göl | Brosno Gölü
+BRİENZ | İsviçre'de bir göl | Brienz Gölü
+BRİSTOL | Birleşik Krallık'ta bir şehir
+BUCURA | Romanya'da bir göl | Bucura Gölü
+BUDAPEŞTE | Macaristan'da bir şehir
+BUDJBİM | Avustralya'da bir dağ
+BUG | Belarus'ta bir nehir | Bug Nehri
+BUG | Polonya'da bir nehir | Bug Nehri
+BUG | Ukrayna'da bir nehir | Bug Nehri
+BUHARA | Özbekistan'da bir şehir
+BUJUMBURA | Burundi'de bir şehir
+BUKHANSAN | Güney Kore'de bir dağ
+BURANO | İtalya'da bir ada
+BURDUR | Türkiye'de bir göl | Burdur Gölü
+BUSTAH | Rusya'da bir göl | Bustah Gölü
+BUYR | Moğolistan'da bir göl | Buyr Gölü
+BUYR | Çin Halk Cumhuriyeti'nde bir göl | Buyr Gölü
+BYDGOSZCZ | Polonya'da bir şehir
+BYGDİN | Norveç'te bir göl
+BÜST | Afganistan'da bir şehir
+BÜYÜKAYI | Kanada'da bir göl | Büyük Ayı Gölü
+BÜYÜKŞOR | Azerbaycan'da bir göl | Büyük Şor Gölü
+BİCAPUR | Hindistan'da bir şehir
+BİEL | İsviçre'de bir göl | Biel Gölü
+BİNTUMANİ | Sierra Leone'de bir dağ | Bintumani Dağı
+BİOGRAD | Karadağ'da bir göl | Biograd Gölü
+BİOKO | Ekvator Ginesi'nde bir ada
+BİSSAU | Gine-Bissau'da bir şehir
+BİSTRA | Kuzey Makedonya'da bir dağ
+BİY | Rusya'da bir nehir
+CABİMAS | Venezuela'da bir şehir
+CABİNDA | Angola'da bir şehir
+CALGARY | Kanada'da bir şehir
+CANBERRA | Avustralya'da bir şehir
+CANDAR | Azerbaycan'da bir göl | Candar Gölü
+CANDAR | Gürcistan'da bir göl | Candar Gölü
+CAPRİ | İtalya'da bir ada | Capri Adası
+CARNEGİE | Avustralya'da bir göl | Carnegie Gölü
+CARUARU | Brezilya'da bir şehir
+CAVA | Endonezya'da bir ada
+CAYAMBE | Ekvador'da bir dağ
+CEBELŞEMS | Umman'da bir dağ
+CELUM | Hindistan'da bir nehir | Celum Nehri
+CELUM | Pakistan'da bir nehir | Celum Nehri
+CERBE | Tunus'ta bir ada
+CERRORİCO | Bolivya'da bir dağ
+CERROSOLO | Arjantin'de bir dağ
+CERROSOLO | Şili'de bir dağ
+CEYHUN | Afganistan'da bir nehir
+CEYHUN | Tacikistan'da bir nehir
+CEYHUN | Türkmenistan'da bir nehir
+CEYHUN | Özbekistan'da bir nehir
+CHACHANİ | Peru'da bir dağ
+CHAMPLAİN | Amerika Birleşik Devletleri'nde bir göl | Champlain Gölü
+CHAMPLAİN | Kanada'da bir göl | Champlain Gölü
+CHANGTSE | Çin Halk Cumhuriyeti'nde bir dağ
+CHAO | Çin Halk Cumhuriyeti'nde bir göl | Chao Gölü
+CHARİ | Kamerun'da bir nehir | Chari Nehri
+CHARİ | Orta Afrika Cumhuriyeti'nde bir nehir | Chari Nehri
+CHARİ | Çad'da bir nehir | Chari Nehri
+CHER | Fransa'da bir nehir | Cher Nehri
+CHOGOLİSA | Pakistan'da bir dağ
+CHOOYU | Nepal'da bir dağ
+CHOOYU | Çin Halk Cumhuriyeti'nde bir dağ
+CHİEMSEE | Almanya'da bir göl
+CHİMBOTE | Peru'da bir şehir
+CLARK | Amerika Birleşik Devletleri'nde bir göl | Clark Gölü
+CLEVELAND | Amerika Birleşik Devletleri'nde bir dağ | Cleveland Dağı
+CLYDE | Birleşik Krallık'ta bir nehir | Clyde Nehri
+COCOS | Kosta Rika'da bir ada | Cocos Adası
+COGLİANS | Avusturya'da bir dağ
+COGLİANS | İtalya'da bir dağ
+COLORADO | Arjantin'de bir nehir | Colorado Nehri
+COMİNO | Malta'da bir ada
+COOK | Yeni Zelanda'da bir dağ | Cook Dağı
+CORCOVADO | Brezilya'da bir dağ
+CORK | İrlanda'da bir şehir
+COSİGÜİNA | Nikaragua'da bir dağ
+COVENTRY | Birleşik Krallık'ta bir şehir
+COZUMEL | Meksika'da bir ada
+CRES | Hırvatistan'da bir ada
+CRNO | Karadağ'da bir göl | Crno Gölü
+CUBBA | Etiyopya'da bir nehir | Cubba Nehri
+CUBBA | Somali'de bir nehir | Cubba Nehri
+CUDİ | Türkiye'de bir dağ | Cudi Dağı
+CUMERKA | Yunanistan'da bir dağ | Cumerka Dağları
+DAJTİ | Arnavutluk'ta bir dağ | Dajti Dağı
+DALAT | Vietnam'da bir şehir
+DARLİNG | Avustralya'da bir nehir | Darling Nehri
+DAUGAVA | Belarus'ta bir nehir | Daugava Nehri
+DAUGAVA | Letonya'da bir nehir | Daugava Nehri
+DAUGAVA | Rusya'da bir nehir | Daugava Nehri
+DAYAN | Moğolistan'da bir göl | Dayan Gölü
+DELOS | Yunanistan'da bir ada
+DEMAVEND | İran'da bir dağ | Demavend Dağı
+DENALİ | Amerika Birleşik Devletleri'nde bir dağ | Denali Dağı
+DESNA | Rusya'da bir nehir | Desna Nehri
+DESNA | Ukrayna'da bir nehir | Desna Nehri
+DEVON | Kanada'da bir ada | Devon Adası
+DEŞAT | Arnavutluk'ta bir dağ | Deşat Dağı
+DEŞAT | Kuzey Makedonya'da bir dağ | Deşat Dağı
+DON | Rusya'da bir nehir | Don Nehri
+DONETS | Rusya'da bir nehir | Donets Nehri
+DONETS | Ukrayna'da bir nehir | Donets Nehri
+DONGTİNG | Çin Halk Cumhuriyeti'nde bir göl | Dongting Gölü
+DONJUAN | Yeni Zelanda'da bir göl | Don Juan Gölü
+DONUZLAV | Rusya'da bir göl
+DONUZLAV | Ukrayna'da bir göl
+DORDOGNE | Fransa'da bir nehir | Dordogne Nehri
+DOURO | Portekiz'de bir nehir | Douro Nehri
+DOURO | İspanya'da bir nehir | Douro Nehri
+DOYRAN | Kuzey Makedonya'da bir göl | Doyran Gölü
+DOYRAN | Yunanistan'da bir göl | Doyran Gölü
+DRAA | Fas'ta bir nehir | Draa Nehri
+DRAVA | Avusturya'da bir nehir
+DRAVA | Hırvatistan'da bir nehir
+DRAVA | Macaristan'da bir nehir
+DRAVA | Slovenya'da bir nehir
+DRAVA | İtalya'da bir nehir
+DRUKŞİAİ | Belarus'ta bir göl | Drukşiai Gölü
+DRUKŞİAİ | Litvanya'da bir göl | Drukşiai Gölü
+DRİN | Arnavutluk'ta bir nehir
+DRİN | Bosna Hersek'te bir nehir
+DRİN | Sırbistan'da bir nehir
+DUNAJEC | Polonya'da bir nehir | Dunajec Nehri
+DUNAJEC | Slovakya'da bir nehir | Dunajec Nehri
+DURBAN | Güney Afrika'da bir şehir
+DUSYA | Litvanya'da bir göl
+DÖRGÖN | Moğolistan'da bir göl | Dörgön Gölü
+DÜMMER | Almanya'da bir göl | Dümmer Gölü
+DİAN | Çin Halk Cumhuriyeti'nde bir göl | Dian Gölü
+DİCLE | Irak'ta bir nehir | Dicle Nehri
+DİCLE | Suriye'de bir nehir | Dicle Nehri
+DİCLE | Türkiye'de bir akarsu | Dicle Nehri
+DİDİABULİ | Gürcistan'da bir dağ | Didi Abuli Dağı
+DİKDAĞ | Rusya'da bir dağ
+DİKLO | Rusya'da bir dağ | Diklo Dağı
+DİLOLO | Angola'da bir göl | Dilolo Gölü
+DİNYEPER | Belarus'ta bir nehir
+DİNYEPER | Rusya'da bir nehir
+DİNYEPER | Ukrayna'da bir nehir
+DİNYESTER | Moldova'da bir nehir
+DİNYESTER | Transdinyester'de bir nehir
+DİNYESTER | Ukrayna'da bir nehir
+DİVANİYE | Irak'ta bir şehir
+EBRO | İspanya'da bir nehir
+EBİNUR | Çin Halk Cumhuriyeti'nde bir göl | Ebinur Gölü
+EEMMEER | Hollanda'da bir göl
+EGER | Almanya'da bir nehir | Eger Nehri
+EGER | Çekya'da bir nehir | Eger Nehri
+ELALTAR | Ekvador'da bir dağ
+ELALTO | Bolivya'da bir şehir
+ELBA | İtalya'da bir ada | Elba Adası
+ELBE | Almanya'da bir nehir | Elbe Nehri
+ELBE | Çekya'da bir nehir | Elbe Nehri
+ELBRUZ | Rusya'da bir dağ | Elbruz Dağı
+ELGON | Kenya'da bir dağ | Elgon Dağı
+ELGON | Uganda'da bir dağ | Elgon Dağı
+ELLESMERE | Kanada'da bir ada | Ellesmere Adası
+ELLİS | Amerika Birleşik Devletleri'nde bir ada | Ellis Adası
+ELOJO | Arjantin'de bir göl
+EMEİ | Çin Halk Cumhuriyeti'nde bir dağ | Emei Dağı
+EMS | Almanya'da bir nehir
+EMS | Hollanda'da bir nehir
+ENCEMİNE | Çad'da bir şehir
+ENGURİ | Gürcistan'da bir nehir | Enguri Nehri
+ENSENADA | Meksika'da bir şehir
+ERCİYES | Türkiye'de bir dağ | Erciyes Dağı
+ERHAİ | Çin Halk Cumhuriyeti'nde bir göl | Erhai Gölü
+ERMİSTU | Estonya'da bir göl | Ermistu Gölü
+ERREMSE | Ürdün'de bir şehir
+ERZBERG | Avusturya'da bir dağ
+ERÇEK | Türkiye'de bir göl | Erçek Gölü
+ERİE | Amerika Birleşik Devletleri'nde bir göl | Erie Gölü
+ERİE | Kanada'da bir göl | Erie Gölü
+ESNA | Mısır'da bir şehir
+ESRUM | Danimarka'da bir göl | Esrum Gölü
+ETRAK | Türkmenistan'da bir nehir | Etrak Nehri
+ETRAK | İran'da bir nehir | Etrak Nehri
+EVEREST | Nepal'da bir dağ | Everest Dağı
+EVEREST | Çin Halk Cumhuriyeti'nde bir dağ | Everest Dağı
+EYASİ | Tanzanya'da bir göl | Eyasi Gölü
+EYRE | Avustralya'da bir göl | Eyre Gölü
+EYSTUROY | Faroe Adaları'nda bir ada
+EĞRİBOZ | Yunanistan'da bir ada
+EĞİRDİR | Türkiye'de bir göl | Eğirdir Gölü
+EİBSEE | Almanya'da bir göl
+EİDER | Almanya'da bir nehir | Eider Nehri
+EİGER | İsviçre'de bir dağ | Eiger Dağı
+EİSENHUT | Avusturya'da bir dağ
+FAGNANO | Arjantin'de bir göl | Fagnano Gölü
+FAGNANO | Şili'de bir göl | Fagnano Gölü
+FALSTER | Danimarka'da bir ada | Falster Adası
+FANSİPAN | Vietnam'da bir dağ
+FELDBERG | Almanya'da bir dağ
+FEMUND | Norveç'te bir göl
+FERGANA | Özbekistan'da bir şehir
+FIRAT | Irak'ta bir nehir
+FIRAT | Suriye'de bir nehir
+FIRAT | Türkiye'de bir akarsu
+FIŞTE | Rusya'da bir dağ | Fışte Dağı
+FLORES | Endonezya'da bir ada
+FLY | Endonezya'da bir nehir | Fly Nehri
+FLY | Papua Yeni Gine'de bir nehir | Fly Nehri
+FORTH | Birleşik Krallık'ta bir nehir | Forth Nehri
+FRASER | Kanada'da bir nehir | Fraser Nehri
+FUJİ | Japonya'da bir dağ | Fuji Dağı
+FULDA | Almanya'da bir nehir
+FYN | Danimarka'da bir ada
+FİERZA | Arnavutluk'ta bir göl | Fierza Gölü
+FİERZA | Kosova'da bir göl | Fierza Gölü
+FİLFLA | Malta'da bir ada
+FİTRİ | Çad'da bir göl | Fitri Gölü
+GABORONE | Botsvana'da bir şehir
+GALERAS | Kolombiya'da bir dağ
+GALUT | Rusya'da bir göl | Galut Gölü
+GALİÇ | Rusya'da bir göl | Galiç Gölü
+GAMBİYA | Gine'de bir nehir | Gambiya Nehri
+GAMBİYA | Senegal'da bir nehir | Gambiya Nehri
+GANJ | Hindistan'da bir nehir | Ganj Nehri
+GARDA | İtalya'da bir göl | Garda Gölü
+GARONNE | Fransa'da bir nehir | Garonne Nehri
+GARONNE | İspanya'da bir nehir | Garonne Nehri
+GAUJA | Estonya'da bir nehir | Gauja Nehri
+GAUJA | Letonya'da bir nehir | Gauja Nehri
+GAVDA | Yunanistan'da bir ada
+GAVURTAŞI | Kıbrıs'ta bir dağ
+GDYNİA | Polonya'da bir şehir
+GEORGE | Amerika Birleşik Devletleri'nde bir göl | George Gölü
+GERİZİM | Filistin'de bir dağ | Gerizim Dağı
+GJALLİCA | Arnavutluk'ta bir dağ | Gjallica Dağı
+GJENDE | Norveç'te bir göl
+GLOMMA | Norveç'te bir nehir | Glomma Nehri
+GODAVARİ | Hindistan'da bir nehir | Godavari Nehri
+GONGGA | Çin Halk Cumhuriyeti'nde bir dağ | Gongga Dağı
+GOOİMEER | Hollanda'da bir göl
+GOTLAND | İsveç'te bir ada
+GOUGH | Birleşik Krallık'ta bir ada | Gough Adası
+GOZO | Malta'da bir ada
+GRAMOS | Arnavutluk'ta bir dağ | Gramos Dağı
+GRAMOS | Yunanistan'da bir dağ | Gramos Dağı
+GREİFEN | İsviçre'de bir göl | Greifen Gölü
+GRONİNGEN | Hollanda'da bir şehir
+GUADİANA | Portekiz'de bir nehir
+GUADİANA | İspanya'da bir nehir
+GUAM | Amerika Birleşik Devletleri'nde bir ada
+GUAİTA | San Marino'da bir dağ
+GYALAPERİ | Çin Halk Cumhuriyeti'nde bir dağ
+GÖKÇEADA | Türkiye'ye ait bir ada
+GÖYGÖL | Azerbaycan'da bir göl
+GÜNEY | Yeni Zelanda'da bir ada | Güney Adası
+GÜNEYBUG | Ukrayna'da bir nehir | Güney Bug Nehri
+GÜNEŞAY | Tayvan'da bir göl | Güneş Ay Gölü
+GİLA | Amerika Birleşik Devletleri'nde bir nehir | Gila Nehri
+GİRİT | Yunanistan'da bir ada
+HABBANİYE | Irak'ta bir göl | Habbaniye Gölü
+HABUR | Suriye'de bir nehir | Habur Çayı
+HACIKABUL | Azerbaycan'da bir göl | Hacıkabul Gölü
+HALFDOME | Amerika Birleşik Devletleri'nde bir dağ
+HALMAHERA | Endonezya'da bir ada
+HAMANA | Japonya'da bir göl | Hamana Gölü
+HAMAR | Irak'ta bir göl | Hamar Gölü
+HAN | Güney Kore'de bir nehir | Han Nehri
+HAN | Kuzey Kore'de bir nehir | Han Nehri
+HANS | Danimarka'da bir ada | Hans Adası
+HANS | Kanada'da bir ada | Hans Adası
+HANSKOYE | Rusya'da bir göl | Hanskoye Gölü
+HANTAY | Rusya'da bir göl | Hantay Gölü
+HANTENGRİ | Kazakistan'da bir dağ | Han Tengri Dağı
+HANTENGRİ | Kırgızistan'da bir dağ | Han Tengri Dağı
+HANTENGRİ | Çin Halk Cumhuriyeti'nde bir dağ | Han Tengri Dağı
+HARKU | Estonya'da bir göl | Harku Gölü
+HARİ | Afganistan'da bir nehir | Hari Nehri
+HARİ | Türkmenistan'da bir nehir | Hari Nehri
+HARİ | İran'da bir nehir | Hari Nehri
+HASAN | Rusya'da bir göl | Hasan Gölü
+HASANDAĞI | Türkiye'de bir dağ
+HASHİMA | Japonya'da bir ada | Hashima Adası
+HATANGA | Rusya'da bir nehir | Hatanga Nehri
+HAUKİVESİ | Finlandiya'da bir göl
+HAUROKO | Yeni Zelanda'da bir göl | Hauroko Gölü
+HAVEL | Almanya'da bir nehir
+HAİ | Çin Halk Cumhuriyeti'nde bir nehir | Hai Nehri
+HELMEND | Afganistan'da bir nehir | Helmend Nehri
+HELMEND | İran'da bir nehir | Helmend Nehri
+HELVELLYN | Birleşik Krallık'ta bir dağ
+HELİCON | Yunanistan'da bir dağ | Helicon Dağı
+HENDERSON | Birleşik Krallık'ta bir ada | Henderson Adası
+HENG | Çin Halk Cumhuriyeti'nde bir dağ | Heng Dağı
+HERM | Birleşik Krallık'ta bir ada
+HERMON | İsrail işgali altındaki topraklar'da bir dağ | Hermon Dağı
+HOANKİEM | Vietnam'da bir göl | Hoan Kiem Gölü
+HOCHKÖNİG | Avusturya'da bir dağ
+HOKAND | Özbekistan'da bir şehir
+HONGKONG | Çin Halk Cumhuriyeti'nde bir ada | Hong Kong Adası
+HONGZE | Çin Halk Cumhuriyeti'nde bir göl | Hongze Gölü
+HOOD | Amerika Birleşik Devletleri'nde bir dağ | Hood Dağı
+HORNAVAN | İsveç'te bir göl | Hornavan Gölü
+HOTAKA | Japonya'da bir dağ | Hotaka Dağı
+HOTON | Moğolistan'da bir göl | Hoton Gölü
+HOVERLA | Ukrayna'da bir dağ
+HRAZDAN | Ermenistan'da bir nehir | Hrazdan Nehri
+HRON | Slovakya'da bir nehir | Hron Nehri
+HUANCAYO | Peru'da bir şehir
+HUANDOY | Peru'da bir dağ
+HUANGPU | Çin Halk Cumhuriyeti'nde bir nehir | Huangpu Irmağı
+HUAİ | Çin Halk Cumhuriyeti'nde bir nehir | Huai Nehri
+HUDSON | Amerika Birleşik Devletleri'nde bir nehir | Hudson Nehri
+HULUN | Çin Halk Cumhuriyeti'nde bir göl | Hulun Gölü
+HURON | Amerika Birleşik Devletleri'nde bir göl | Huron Gölü
+HURON | Kanada'da bir göl | Huron Gölü
+HVALVATN | İzlanda'da bir göl
+HVAR | Hırvatistan'da bir ada
+HÜRMÜZ | İran'da bir ada | Hürmüz Adası
+HİEİ | Japonya'da bir dağ
+HİLLİER | Avustralya'da bir göl | Hillier Gölü
+HİİUMAA | Estonya'da bir ada
+IBUKİ | Japonya'da bir dağ | Ibuki Dağı
+ICHKEUL | Tunus'ta bir göl | Ichkeul Gölü
+IDRO | İtalya'da bir göl | Idro Gölü
+IGUAZU | Arjantin'de bir nehir | Iguazu Nehri
+IGUAZU | Brezilya'da bir nehir | Iguazu Nehri
+IJMEER | Hollanda'da bir göl
+IJSSEL | Hollanda'da bir nehir
+ILLAMPU | Bolivya'da bir dağ
+ILLİMANİ | Bolivya'da bir dağ
+ILLİNİZA | Ekvador'da bir dağ
+IRO | Çad'da bir göl | Iro Gölü
+IRİNGA | Tanzanya'da bir şehir
+ISAR | Almanya'da bir nehir
+ISAR | Avusturya'da bir nehir
+ISEO | İtalya'da bir göl | Iseo Gölü
+ISHİZUCHİ | Japonya'da bir dağ | Ishizuchi Dağı
+ISLAY | Birleşik Krallık'ta bir ada
+ISSIK | Kazakistan'da bir göl | Issık Gölü
+ISSIKGÖL | Kırgızistan'da bir göl
+IŞIKLI | Türkiye'de bir göl | Işıklı Gölü
+JAKABHEGY | Macaristan'da bir dağ
+JALANDHAR | Hindistan'da bir şehir
+JALGAON | Hindistan'da bir şehir
+JALNA | Hindistan'da bir şehir
+JAMNAGAR | Hindistan'da bir şehir
+JAMUNA | Bangladeş'te bir nehir
+JANMAYEN | Norveç'te bir ada
+JARVİS | Amerika Birleşik Devletleri'nde bir ada | Jarvis Adası
+JEJUDO | Güney Kore'de bir ada
+JEZİORAK | Polonya'da bir göl | Jeziorak Gölü
+JOMOLHARİ | Butan'da bir dağ
+JOMOLHARİ | Çin Halk Cumhuriyeti'nde bir dağ
+JUNAGADH | Hindistan'da bir şehir
+JUNGFRAU | İsviçre'de bir dağ | Jungfrau Dağı
+JUNİN | Peru'da bir göl | Junin Gölü
+JURA | Birleşik Krallık'ta bir ada | Jura Adası
+JİNGPO | Çin Halk Cumhuriyeti'nde bir göl | Jingpo Gölü
+JİNJA | Uganda'da bir şehir
+JİRİSAN | Güney Kore'de bir dağ
+JİU | Romanya'da bir nehir | Jiu Nehri
+JİUHUA | Çin Halk Cumhuriyeti'nde bir dağ | Jiuhua Dağı
+KABİL | Afganistan'da bir nehir | Kâbil Nehri
+KABİL | Pakistan'da bir nehir | Kâbil Nehri
+KADIN | Rusya'da bir nehir | Kadın Nehri
+KAFUE | Zambiya'da bir nehir | Kafue Nehri
+KAGERA | Burundi'de bir nehir | Kagera Nehri
+KAGERA | Ruanda'da bir nehir | Kagera Nehri
+KAGERA | Tanzanya'da bir nehir | Kagera Nehri
+KAGERA | Uganda'da bir nehir | Kagera Nehri
+KALLAVESİ | Finlandiya'da bir göl | Kallavesi Gölü
+KAMA | Rusya'da bir nehir | Kama Nehri
+KAMPALA | Uganda'da bir şehir
+KAMÇATKA | Rusya'da bir nehir | Kamçatka Nehri
+KANAGA | Amerika Birleşik Devletleri'nde bir dağ | Kanaga Dağı
+KANAS | Çin Halk Cumhuriyeti'nde bir göl | Kanas Gölü
+KANOZERO | Rusya'da bir göl | Kanozero Gölü
+KAPICIK | Azerbaycan'da bir dağ | Kapıcık Dağı
+KAPICIK | Ermenistan'da bir dağ | Kapıcık Dağı
+KAPUAS | Endonezya'da bir nehir | Kapuas Nehri
+KARADAĞ | Kosova'da bir dağ
+KARADAĞ | Kuzey Makedonya'da bir dağ
+KARADAĞ | Sırbistan'da bir dağ
+KARADRİN | Arnavutluk'ta bir nehir
+KARADRİN | Kuzey Makedonya'da bir nehir
+KARAKUL | Çin Halk Cumhuriyeti'nde bir göl | Karakul Gölü
+KARAÇAY | Rusya'da bir göl | Karaçay Gölü
+KARAĞANDI | Kazakistan'da bir şehir
+KARAİZEL | Rusya'da bir nehir | Karaizel Nehri
+KARIM | Rusya'da bir dağ | Karım Dağı
+KARNALİ | Hindistan'da bir nehir | Karnali Nehri
+KARNALİ | Nepal'da bir nehir | Karnali Nehri
+KARNALİ | Çin Halk Cumhuriyeti'nde bir nehir | Karnali Nehri
+KARUN | Mısır'da bir göl | Karun Gölü
+KARUN | İran'da bir nehir
+KARİSİMBİ | Kongo Demokratik Cumhuriyeti'nde bir dağ | Karisimbi Dağı
+KARİSİMBİ | Ruanda'da bir dağ | Karisimbi Dağı
+KASAİ | Angola'da bir nehir | Kasai Nehri
+KASAİ | Kongo Demokratik Cumhuriyeti'nde bir nehir | Kasai Nehri
+KASBA | Kanada'da bir göl | Kasba Gölü
+KATATJUTA | Avustralya'da bir dağ
+KATMANDU | Nepal'da bir şehir
+KAUAİ | Amerika Birleşik Devletleri'nde bir ada
+KAUNAS | Litvanya'da bir şehir
+KAVARATTİ | Hindistan'da bir ada
+KAZBEK | Rusya'da bir dağ | Kazbek Dağı
+KAÇKAR | Türkiye'de bir dağ | Kaçkar Dağı
+KAİLAŞ | Çin Halk Cumhuriyeti'nde bir dağ | Kailaş Dağı
+KAİMON | Japonya'da bir dağ | Kaimon Dağı
+KAİNDY | Kazakistan'da bir göl | Kaindy Gölü
+KEFALONİA | Yunanistan'da bir ada
+KEL | Suriye'de bir dağ | Kel Dağı
+KEL | Türkiye'de bir dağ | Kel Dağı
+KELEMEZ | Yunanistan'da bir ada
+KEMEROVO | Rusya'da bir şehir
+KEMİJOKİ | Finlandiya'da bir nehir
+KENİTRA | Fas'ta bir şehir
+KERET | Rusya'da bir göl | Keret Gölü
+KERPE | Yunanistan'da bir ada | Kerpe Adası
+KERULEN | Moğolistan'da bir nehir | Kerulen Nehri
+KERULEN | Çin Halk Cumhuriyeti'nde bir nehir | Kerulen Nehri
+KESELA | Sudan'da bir şehir
+KESRİYE | Yunanistan'da bir göl | Kesriye Gölü
+KETA | Rusya'da bir göl | Keta Gölü
+KETELMEER | Hollanda'da bir göl
+KEZENOYAM | Rusya'da bir göl | Kezenoyam Gölü
+KEİTELE | Finlandiya'da bir göl | Keitele Gölü
+KEŞM | İran'da bir ada | Keşm Adası
+KGARİ | Avustralya'da bir ada
+KHANKA | Rusya'da bir göl | Khanka Gölü
+KHANKA | Çin Halk Cumhuriyeti'nde bir göl | Khanka Gölü
+KHAR | Moğolistan'da bir göl | Khar Gölü
+KHARUS | Moğolistan'da bir göl | Khar-Us Gölü
+KHURGAN | Moğolistan'da bir göl | Khurgan Gölü
+KIBRIS | Birleşik Krallık'ta bir ada
+KIBRIS | Kuzey Kıbrıs'ta bir ada
+KIRGIZALA | Kazakistan'da bir dağ | Kırgız Ala Dağları
+KIRGIZALA | Kırgızistan'da bir dağ | Kırgız Ala Dağları
+KJERAG | Norveç'te bir dağ
+KLYAZMA | Rusya'da bir nehir | Klyazma Nehri
+KOCHELSEE | Almanya'da bir göl
+KODİAK | Amerika Birleşik Devletleri'nde bir ada | Kodiak Adası
+KOKONOR | Çin Halk Cumhuriyeti'nde bir göl
+KOLIMA | Rusya'da bir nehir
+KOLOMBO | Sri Lanka'da bir şehir
+KOLORADO | Amerika Birleşik Devletleri'nde bir nehir | Kolorado Nehri
+KOLORADO | Meksika'da bir nehir | Kolorado Nehri
+KOLTUR | Faroe Adaları'nda bir ada
+KOLUMBİYA | Amerika Birleşik Devletleri'nde bir nehir | Kolumbiya Nehri
+KOLUMBİYA | Kanada'da bir dağ | Kolumbiya Dağı
+KOLUMBİYA | Kanada'da bir nehir | Kolumbiya Nehri
+KOMAN | Arnavutluk'ta bir göl | Koman Gölü
+KOMODO | Endonezya'da bir ada
+KONAKRİ | Gine'de bir şehir
+KONGO | Angola'da bir nehir | Kongo Nehri
+KONGO | Kongo Demokratik Cumhuriyeti'nde bir nehir
+KONGO | Zambiya'da bir nehir | Kongo Nehri
+KONGUR | Çin Halk Cumhuriyeti'nde bir dağ | Kongur Dağı
+KOPENHAG | Danimarka'da bir şehir
+KORAB | Arnavutluk'ta bir dağ | Korab Dağı
+KORAB | Kuzey Makedonya'da bir dağ | Korab Dağı
+KORFU | Yunanistan'da bir ada
+KORİTNİK | Arnavutluk'ta bir dağ | Koritnik Dağı
+KORİTNİK | Kosova'da bir dağ | Koritnik Dağı
+KOSAMUİ | Tayland'da bir ada
+KOSHİ | Hindistan'da bir nehir | Koshi Nehri
+KOSHİ | Nepal'da bir nehir | Koshi Nehri
+KOSRAE | Mikronezya'da bir ada
+KOSTİ | Sudan'da bir şehir
+KOTELNY | Rusya'da bir ada | Kotelny Adası
+KOURNAS | Yunanistan'da bir göl | Kournas Gölü
+KOYUNLUCA | Yunanistan'da bir ada
+KOZHİKODE | Hindistan'da bir şehir
+KOŞTANDAĞ | Rusya'da bir dağ
+KRASNOYE | Rusya'da bir göl | Krasnoye Gölü
+KRATER | Amerika Birleşik Devletleri'nde bir göl | Krater Gölü
+KRK | Hırvatistan'da bir ada
+KRİŞNA | Hindistan'da bir nehir | Krişna Nehri
+KSUDAÇ | Rusya'da bir dağ | Ksudaç Dağı
+KUBAN | Rusya'da bir nehir | Kuban Nehri
+KUBENA | Rusya'da bir göl | Kubena Gölü
+KUDÜS | Filistin'de bir şehir
+KUDÜS | İsrail'de bir şehir
+KUMA | Rusya'da bir nehir | Kuma Nehri
+KUMGANG | Kuzey Kore'de bir dağ | Kumgang Dağı
+KUMOTORİ | Japonya'da bir dağ | Kumotori Dağı
+KUNAŞİR | Japonya'da bir ada | Kunaşir Adası
+KUNAŞİR | Rusya'da bir ada | Kunaşir Adası
+KUPA | Hırvatistan'da bir nehir | Kupa Nehri
+KUPA | Slovenya'da bir nehir | Kupa Nehri
+KURA | Azerbaycan'da bir nehir | Kura Nehri
+KURA | Gürcistan'da bir nehir | Kura Nehri
+KURA | Türkiye'de bir akarsu | Kura Nehri
+KUREMAA | Estonya'da bir göl | Kuremaa Gölü
+KURNOOL | Hindistan'da bir şehir
+KURİLE | Rusya'da bir göl | Kurile Gölü
+KUZEY | Yeni Zelanda'da bir ada | Kuzey Adası
+KUZEYARAL | Kazakistan'da bir göl | Kuzey Aral Gölü
+KUÇERLA | Rusya'da bir göl | Kuçerla Gölü
+KUÇUK | Rusya'da bir göl | Kuçuk Gölü
+KÖNİGSSEE | Almanya'da bir göl
+KÖYCEĞİZ | Türkiye'de bir göl | Köyceğiz Gölü
+KİHNU | Estonya'da bir ada
+KİJİ | Rusya'da bir ada
+KİLLENE | Yunanistan'da bir dağ | Killene Dağı
+KİNABALU | Malezya'da bir dağ | Kinabalu Dağı
+KİNGSTON | Jamaika'da bir şehir
+KİTA | Japonya'da bir dağ | Kita Dağı
+KİVU | Kongo Demokratik Cumhuriyeti'nde bir göl | Kivu Gölü
+KİVU | Ruanda'da bir göl | Kivu Gölü
+KİZİMEN | Rusya'da bir dağ | Kizimen Dağı
+KİŞ | İran'da bir ada | Kiş Adası
+KİŞİNEV | Moldova'da bir şehir
+LABAZ | Rusya'da bir göl | Labaz Gölü
+LABINKIR | Rusya'da bir göl | Labınkır Gölü
+LACGENTAU | Fransa'da bir göl
+LADOGA | Rusya'da bir göl | Ladoga Gölü
+LAHN | Almanya'da bir nehir
+LAMA | Rusya'da bir göl | Lama Gölü
+LAMPEDUSA | İtalya'da bir ada | Lampedusa Adası
+LANAO | Filipinler'de bir göl | Lanao Gölü
+LANAİ | Amerika Birleşik Devletleri'nde bir ada
+LANGELAND | Danimarka'da bir ada | Langeland Adası
+LANTAU | Çin Halk Cumhuriyeti'nde bir ada | Lantau Adası
+LANZAROTE | İspanya'da bir ada
+LARKANA | Pakistan'da bir şehir
+LATİLPUR | Nepal'da bir şehir
+LAUERZ | İsviçre'de bir göl | Lauerz Gölü
+LAÇA | Rusya'da bir göl | Laça Gölü
+LEFKADA | Yunanistan'da bir ada
+LENA | Rusya'da bir nehir | Lena Nehri
+LERYOS | Yunanistan'da bir ada
+LESİNA | İtalya'da bir göl | Lesina Gölü
+LEYTE | Filipinler'de bir ada
+LEİTHA | Avusturya'da bir nehir | Leitha Nehri
+LEİTHA | Macaristan'da bir nehir | Leitha Nehri
+LHOTSE | Nepal'da bir dağ
+LHOTSE | Çin Halk Cumhuriyeti'nde bir dağ
+LJUBLJANA | Slovenya'da bir şehir
+LLORİN | Nijerya'da bir şehir
+LOA | Şili'de bir nehir | Loa Nehri
+LOCHNESS | Birleşik Krallık'ta bir göl
+LOGAN | Kanada'da bir dağ | Logan Dağı
+LOGON | Kamerun'da bir nehir | Logon Nehri
+LOGON | Orta Afrika Cumhuriyeti'nde bir nehir | Logon Nehri
+LOGON | Çad'da bir nehir | Logon Nehri
+LOLLAND | Danimarka'da bir ada | Lolland Adası
+LOMBOK | Endonezya'da bir ada
+LOMOND | Birleşik Krallık'ta bir göl | Lomond Gölü
+LONGSPEAK | Amerika Birleşik Devletleri'nde bir dağ
+LORELEY | Almanya'da bir dağ
+LOUGHCONN | İrlanda'da bir göl
+LOUGHDERG | İrlanda'da bir göl
+LOUGHERNE | Birleşik Krallık'ta bir göl
+LOUGHGUR | İrlanda'da bir göl
+LOUGHGİLL | İrlanda'da bir göl
+LOUGHMASK | İrlanda'da bir göl
+LOUGHREE | İrlanda'da bir göl
+LOVOZERO | Rusya'da bir göl | Lovozero Gölü
+LOİRE | Fransa'da bir nehir | Loire Nehri
+LUALABA | Kongo Demokratik Cumhuriyeti'nde bir nehir | Lualaba Nehri
+LUENA | Angola'da bir şehir
+LUGANO | İsviçre'de bir göl | Lugano Gölü
+LUGANO | İtalya'da bir göl | Lugano Gölü
+LUGU | Çin Halk Cumhuriyeti'nde bir göl | Lugu Gölü
+LUNDEVATN | Norveç'te bir göl
+LUTSK | Ukrayna'da bir şehir
+LUZON | Filipinler'de bir ada
+LÜNERSEE | Avusturya'da bir göl
+LİAO | Çin Halk Cumhuriyeti'nde bir nehir | Liao Nehri
+LİARD | Kanada'da bir nehir | Liard Nehri
+LİBERTY | Amerika Birleşik Devletleri'nde bir ada | Liberty Adası
+LİELUPE | Letonya'da bir nehir
+LİFFEY | İrlanda'da bir nehir | Liffey Nehri
+LİMMAT | İsviçre'de bir nehir
+LİMNİ | Yunanistan'da bir ada
+LİMPOPO | Botsvana'da bir nehir | Limpopo Nehri
+LİMPOPO | Güney Afrika'da bir nehir | Limpopo Nehri
+LİMPOPO | Mozambik'te bir nehir | Limpopo Nehri
+LİMPOPO | Zimbabve'de bir nehir | Limpopo Nehri
+LİMİNGEN | Norveç'te bir göl
+LİNOSA | İtalya'da bir ada | Linosa Adası
+LİSİ | Gürcistan'da bir göl | Lisi Gölü
+LİTANİ | Lübnan'da bir nehir | Litani Nehri
+LİVERPOOL | Birleşik Krallık'ta bir şehir
+MAAS | Belçika'da bir nehir | Maas Nehri
+MAAS | Fransa'da bir nehir | Maas Nehri
+MAAS | Hollanda'da bir nehir | Maas Nehri
+MACKAY | Avustralya'da bir göl | Mackay Gölü
+MACKENZİE | Kanada'da bir nehir | Mackenzie Nehri
+MADATAPA | Gürcistan'da bir göl | Madatapa Gölü
+MADEİRA | Bolivya'da bir nehir | Madeira Nehri
+MADEİRA | Brezilya'da bir nehir | Madeira Nehri
+MADEİRA | Portekiz'de bir ada | Madeira Adası
+MAFADİ | Güney Afrika'da bir dağ | Mafadi Dağı
+MAFADİ | Lesotho'da bir dağ | Mafadi Dağı
+MAGDALENA | Kolombiya'da bir nehir | Magdalena Nehri
+MAGDEBURG | Almanya'da bir şehir
+MAGGİORE | İsviçre'de bir göl | Maggiore Gölü
+MAGGİORE | İtalya'da bir göl | Maggiore Gölü
+MAHAÇKALE | Rusya'da bir şehir
+MAHYA | Türkiye'de bir dağ | Mahya Dağı
+MAKALU | Nepal'da bir dağ
+MAKALU | Çin Halk Cumhuriyeti'nde bir dağ
+MALABO | Ekvator Ginesi'nde bir şehir
+MALADETA | İspanya'da bir dağ
+MALANJE | Angola'da bir şehir
+MALAVİ | Mozambik'te bir göl | Malavi Gölü
+MALAVİ | Tanzanya'da bir göl | Malavi Gölü
+MALEGAON | Hindistan'da bir şehir
+MALEŞOVA | Bulgaristan'da bir dağ | Maleşova Dağı
+MALEŞOVA | Kuzey Makedonya'da bir dağ | Maleşova Dağı
+MALLORCA | İspanya'da bir ada
+MALOMBE | Malavi'de bir göl | Malombe Gölü
+MAMRY | Polonya'da bir göl | Mamry Gölü
+MANAPOURİ | Yeni Zelanda'da bir göl | Manapouri Gölü
+MANASLU | Nepal'da bir dağ | Manaslu Dağı
+MAPOURİKA | Yeni Zelanda'da bir göl
+MAPUTO | Mozambik'te bir şehir
+MARACAİBO | Venezuela'da bir göl | Maracaibo Gölü
+MARAPİ | Endonezya'da bir dağ | Marapi Dağı
+MARGARİTA | Venezuela'da bir ada | Margarita Adası
+MARKAKÖL | Kazakistan'da bir göl | Markaköl Gölü
+MARMARA | Türkiye'de bir göl | Marmara Gölü
+MARMOLEJO | Arjantin'de bir dağ | Marmolejo Dağı
+MARMOLEJO | Şili'de bir dağ | Marmolejo Dağı
+MARNE | Fransa'da bir nehir | Marne Nehri
+MASAN | Güney Kore'de bir şehir
+MASERU | Lesotho'da bir şehir
+MASVİNGO | Zimbabve'de bir şehir
+MAUNAKEA | Amerika Birleşik Devletleri'nde bir dağ
+MAUİ | Amerika Birleşik Devletleri'nde bir ada | Maui Adası
+MAVİNİL | Etiyopya'da bir nehir
+MAVİNİL | Sudan'da bir nehir
+MAZAMA | Amerika Birleşik Devletleri'nde bir dağ | Mazama Dağı
+MAİN | Almanya'da bir nehir
+MAİPO | Şili'de bir dağ
+MAİSUR | Hindistan'da bir şehir
+MAŞERBRUM | Pakistan'da bir dağ
+MBARARA | Uganda'da bir şehir
+MECERDA | Cezayir'de bir nehir | Mecerda Nehri
+MECERDA | Tunus'ta bir nehir | Mecerda Nehri
+MEGHNA | Bangladeş'te bir nehir | Meghna Nehri
+MEKONG | Kamboçya'da bir nehir
+MEKONG | Laos'ta bir nehir
+MEKONG | Myanmar'da bir nehir
+MEKONG | Tayland'da bir nehir
+MEKONG | Vietnam'da bir nehir
+MEKONG | Çin Halk Cumhuriyeti'nde bir nehir
+MELVİLLE | Kanada'da bir ada | Melville Adası
+MELVİLLE | Kanada'da bir göl | Melville Gölü
+MELVİYE | Fas'ta bir nehir | Melviye Nehri
+MENAME | Bahreyn'de bir şehir
+MERON | İsrail'de bir dağ | Meron Dağı
+MERRİCK | Birleşik Krallık'ta bir dağ | Merrick Dağı
+MERİÇ | Bulgaristan'da bir nehir
+MERİÇ | Türkiye'de bir akarsu
+MERİÇ | Yunanistan'da bir nehir
+MESSİNA | İtalya'da bir şehir
+METELİS | Litvanya'da bir göl
+MEZEN | Rusya'da bir nehir | Mezen Nehri
+MEİS | Yunanistan'da bir ada
+MLJET | Hırvatistan'da bir ada
+MOGADİŞU | Somali'de bir şehir
+MOKŞA | Rusya'da bir nehir | Mokşa Nehri
+MOLOGA | Rusya'da bir nehir | Mologa Nehri
+MOLOKAİ | Amerika Birleşik Devletleri'nde bir ada
+MONROVİA | Liberya'da bir şehir
+MONTBLANC | Fransa'da bir dağ
+MONTBLANC | İtalya'da bir dağ
+MONTEVİSO | İtalya'da bir dağ
+MOOREA | Fransa'da bir ada
+MORA | Avusturya'da bir nehir
+MORA | Hırvatistan'da bir nehir
+MORA | Macaristan'da bir nehir
+MORA | Slovenya'da bir nehir
+MORAVA | Avusturya'da bir nehir | Morava Nehri
+MORAVA | Slovakya'da bir nehir | Morava Nehri
+MORAVA | Çekya'da bir nehir | Morava Nehri
+MORAİNE | Kanada'da bir göl | Moraine Gölü
+MOSELLE | Almanya'da bir nehir | Moselle Nehri
+MOSELLE | Fransa'da bir nehir | Moselle Nehri
+MOSELLE | Lüksemburg'da bir nehir | Moselle Nehri
+MOSKOVA | Rusya'da bir nehir | Moskova Nehri
+MOUNTLU | Çin Halk Cumhuriyeti'nde bir dağ
+MOĞOTOY | Rusya'da bir göl | Moğotoy Gölü
+MSTİNO | Rusya'da bir göl | Mstino Gölü
+MUHU | Estonya'da bir ada
+MULL | Birleşik Krallık'ta bir ada | Mull Adası
+MURANO | İtalya'da bir ada
+MUREŞ | Macaristan'da bir nehir | Mureş Nehri
+MUREŞ | Romanya'da bir nehir | Mureş Nehri
+MURGAP | Afganistan'da bir nehir | Murgap Nehri
+MURGAP | Türkmenistan'da bir nehir | Murgap Nehri
+MURRAY | Avustralya'da bir nehir | Murray Nehri
+MURTEN | İsviçre'de bir göl | Murten Gölü
+MUSA | Türkiye'de bir dağ | Musa Dağı
+MUSALA | Bulgaristan'da bir dağ
+MUZDAĞATA | Çin Halk Cumhuriyeti'nde bir dağ
+MYKONOS | Yunanistan'da bir ada
+MÖNCH | İsviçre'de bir dağ | Mönch Dağı
+MÜGGELSEE | Almanya'da bir göl
+MÜRTED | Yunanistan'da bir ada
+MÜRİTZ | Almanya'da bir göl | Müritz Gölü
+MİCHİGAN | Amerika Birleşik Devletleri'nde bir göl | Michigan Gölü
+MİDİLLİ | Yunanistan'da bir ada
+MİLANO | İtalya'da bir şehir
+MİNDANAO | Filipinler'de bir ada
+MİNDORO | Filipinler'de bir ada
+MİNORKA | İspanya'da bir ada
+MİSMİ | Peru'da bir dağ
+MİSSOURİ | Amerika Birleşik Devletleri'nde bir nehir | Missouri Nehri
+MİSTİ | Peru'da bir dağ
+NAAFKOPF | Avusturya'da bir dağ
+NAAFKOPF | Lihtenştayn'da bir dağ
+NAAFKOPF | İsviçre'de bir dağ
+NAKDONG | Güney Kore'de bir nehir | Nakdong Nehri
+NAKŞA | Yunanistan'da bir ada
+NAMANGAN | Özbekistan'da bir şehir
+NAMSAN | Güney Kore'de bir dağ
+NAMTSO | Çin Halk Cumhuriyeti'nde bir göl
+NANTUCKET | Amerika Birleşik Devletleri'nde bir ada | Nantucket Adası
+NAPOLİ | İtalya'da bir şehir
+NARAÇ | Belarus'ta bir göl | Naraç Gölü
+NAREV | Belarus'ta bir nehir | Narev Nehri
+NAREV | Polonya'da bir nehir | Narev Nehri
+NARIN | Kırgızistan'da bir nehir | Narın Nehri
+NARIN | Özbekistan'da bir nehir | Narın Nehri
+NARODNAYA | Rusya'da bir dağ | Narodnaya Dağı
+NAROVA | Estonya'da bir nehir | Narova Nehri
+NAROVA | Rusya'da bir nehir | Narova Nehri
+NASSAU | Bahamalar'da bir şehir
+NAVASSA | Amerika Birleşik Devletleri'nde bir ada | Navassa Adası
+NAZİK | Türkiye'de bir göl | Nazik Gölü
+NAİVASHA | Kenya'da bir göl | Naivasha Gölü
+NECKAR | Almanya'da bir nehir | Neckar Nehri
+NEGROS | Filipinler'de bir ada
+NELSON | Kanada'da bir nehir | Nelson Nehri
+NEMAN | Belarus'ta bir nehir | Neman Nehri
+NEMAN | Litvanya'da bir nehir | Neman Nehri
+NEMAN | Rusya'da bir nehir | Neman Nehri
+NEMRUT | Türkiye'de bir dağ | Nemrut Dağı
+NERETVA | Bosna Hersek'te bir nehir
+NERETVA | Hırvatistan'da bir nehir
+NERO | Rusya'da bir göl | Nero Gölü
+NERPİÇYE | Rusya'da bir göl | Nerpiçye Gölü
+NERİS | Belarus'ta bir nehir | Neris Nehri
+NERİS | Litvanya'da bir nehir | Neris Nehri
+NEUCHATEL | İsviçre'de bir göl | Neuchâtel Gölü
+NEVA | Rusya'da bir nehir | Neva Nehri
+NEVİS | Saint Kitts ve Nevis'te bir ada
+NGAURUHOE | Yeni Zelanda'da bir dağ | Ngauruhoe Dağı
+NOVARUPTA | Amerika Birleşik Devletleri'nde bir dağ
+NOŞAK | Afganistan'da bir dağ
+NOŞAK | Pakistan'da bir dağ
+NUAKŞOT | Moritanya'da bir şehir
+NUKUS | Özbekistan'da bir şehir
+NUR | Suudi Arabistan'da bir dağ | Nur Dağı
+NYANGANİ | Zimbabve'de bir dağ | Nyangani Dağı
+NYUK | Rusya'da bir göl | Nyuk Gölü
+NİAGARA | Amerika Birleşik Devletleri'nde bir nehir | Niagara Nehri
+NİAGARA | Kanada'da bir nehir | Niagara Nehri
+NİAMEY | Nijer'de bir şehir
+NİBU | Ürdün'de bir dağ | Nibu Dağı
+NİEGOCİN | Polonya'da bir göl | Niegocin Gölü
+NİJER | Benin'de bir nehir | Nijer Nehri
+NİJER | Gine'de bir nehir | Nijer Nehri
+NİJER | Mali'de bir nehir | Nijer Nehri
+NİJER | Nijerya'da bir nehir
+NİL | Burundi'de bir nehir
+NİL | Etiyopya'da bir nehir
+NİL | Güney Sudan'da bir nehir
+NİL | Mısır'da bir nehir
+NİL | Ruanda'da bir nehir
+NİL | Sudan'da bir nehir
+NİL | Uganda'da bir nehir
+NİMBA | Fildişi Sahili'nde bir dağ | Nimba Dağı
+NİMBA | Gine'de bir dağ | Nimba Dağı
+NİSSER | Norveç'te bir göl
+NİİHAU | Amerika Birleşik Devletleri'nde bir ada
+OAHU | Amerika Birleşik Devletleri'nde bir ada
+OBİ | Rusya'da bir nehir | Obi Nehri
+ODER | Almanya'da bir nehir
+ODER | Polonya'da bir nehir
+ODER | Çekya'da bir nehir
+ODİN | Kanada'da bir dağ | Odin Dağı
+OGUTA | Nijerya'da bir göl | Oguta Gölü
+OHRİ | Arnavutluk'ta bir göl | Ohri Gölü
+OHRİ | Kuzey Makedonya'da bir göl | Ohri Gölü
+OHİO | Amerika Birleşik Devletleri'nde bir nehir | Ohio Nehri
+OJOGİNO | Rusya'da bir göl | Ojogino Gölü
+OKA | Rusya'da bir nehir | Oka Nehri
+OKAVANGO | Angola'da bir nehir | Okavango Nehri
+OKAVANGO | Botsvana'da bir nehir | Okavango Nehri
+OKAVANGO | Namibya'da bir nehir | Okavango Nehri
+OKMOK | Amerika Birleşik Devletleri'nde bir dağ | Okmok Dağı
+OLENYOK | Rusya'da bir nehir | Olenyok Nehri
+OLHON | Rusya'da bir ada | Olhon Adası
+OLLAGÜE | Bolivya'da bir dağ
+OLLAGÜE | Şili'de bir dağ
+OLTU | Romanya'da bir nehir | Oltu Nehri
+OLYOKMA | Rusya'da bir nehir
+OLİMPOS | Yunanistan'da bir dağ | Olimpos Dağı
+OM | Rusya'da bir nehir | Om Nehri
+OMO | Etiyopya'da bir nehir | Omo Nehri
+OMUKGÖL | Rusya'da bir göl
+ONEGA | Rusya'da bir göl | Onega Gölü
+ONEGA | Rusya'da bir nehir | Onega Nehri
+ONON | Moğolistan'da bir nehir | Onon Nehri
+ONON | Rusya'da bir nehir | Onon Nehri
+ONTARİO | Amerika Birleşik Devletleri'nde bir göl | Ontario Gölü
+ONTARİO | Kanada'da bir göl | Ontario Gölü
+ORAL | Kazakistan'da bir şehir
+ORHUN | Moğolistan'da bir nehir | Orhun Nehri
+OROG | Moğolistan'da bir göl | Orog Gölü
+ORTA | İtalya'da bir göl | Orta Gölü
+ORURO | Bolivya'da bir şehir
+ORİNOCO | Kolombiya'da bir nehir
+ORİNOCO | Venezuela'da bir nehir
+ORİVESİ | Finlandiya'da bir göl | Orivesi Gölü
+OSORNO | Şili'de bir dağ
+OSSA | Avustralya'da bir dağ | Ossa Dağı
+OİGON | Moğolistan'da bir göl | Oigon Gölü
+OİSE | Belçika'da bir nehir | Oise Nehri
+OİSE | Fransa'da bir nehir | Oise Nehri
+PADMA | Bangladeş'te bir nehir | Padma Nehri
+PADMA | Hindistan'da bir nehir | Padma Nehri
+PAG | Hırvatistan'da bir ada
+PAKSU | Yunanistan'da bir ada
+PALATİNUS | Macaristan'da bir göl | Palatinus Gölü
+PALERMO | İtalya'da bir şehir
+PANAY | Filipinler'de bir ada
+PANGAİON | Yunanistan'da bir dağ | Pangaion Dağı
+PANGONG | Hindistan'da bir göl | Pangong Gölü
+PANGONG | Çin Halk Cumhuriyeti'nde bir göl | Pangong Gölü
+PARAGUAY | Arjantin'de bir nehir | Paraguay Nehri
+PARAGUAY | Bolivya'da bir nehir | Paraguay Nehri
+PARAGUAY | Brezilya'da bir nehir | Paraguay Nehri
+PARAVANİ | Gürcistan'da bir göl | Paravani Gölü
+PARNASSOS | Yunanistan'da bir dağ | Parnassos Dağı
+PASKALYA | Şili'de bir ada | Paskalya Adası
+PAVLODAR | Kazakistan'da bir şehir
+PEACE | Kanada'da bir nehir | Peace Nehri
+PELİON | Yunanistan'da bir dağ | Pelion Dağı
+PEMBA | Tanzanya'da bir ada | Pemba Adası
+PEMBEGÖL | Avustralya'da bir göl
+PENTELİ | Yunanistan'da bir dağ | Penteli Dağı
+PENYFAN | Birleşik Krallık'ta bir dağ
+PEÇORA | Rusya'da bir nehir | Peçora Nehri
+PEİPUS | Estonya'da bir göl
+PEİPUS | Estonya'da bir göl | Peipus Gölü
+PEİPUS | Rusya'da bir göl
+PEİPUS | Rusya'da bir göl | Peipus Gölü
+PHOUBİA | Laos'ta bir dağ
+PINAR | Arnavutluk'ta bir nehir
+PINAR | Karadağ'da bir nehir
+PLATELİAİ | Litvanya'da bir göl | Plateliai Gölü
+PLATTE | Amerika Birleşik Devletleri'nde bir nehir | Platte Nehri
+PLAUERSEE | Almanya'da bir göl
+PLAV | Karadağ'da bir göl | Plav Gölü
+PO | İtalya'da bir nehir | Po Nehri
+POBEDA | Rusya'da bir dağ | Pobeda Dağı
+PORTONOVO | Benin'de bir şehir
+POTOMAC | Amerika Birleşik Devletleri'nde bir nehir | Potomac Irmağı
+POYANG | Çin Halk Cumhuriyeti'nde bir göl | Poyang Gölü
+PREGOLYA | Rusya'da bir nehir | Pregolya Nehri
+PRESPA | Arnavutluk'ta bir göl | Prespa Gölü
+PRESPA | Kuzey Makedonya'da bir göl | Prespa Gölü
+PRESPA | Yunanistan'da bir göl | Prespa Gölü
+PRUT | Moldova'da bir nehir
+PRUT | Romanya'da bir nehir
+PRUT | Ukrayna'da bir nehir
+PRİPYAT | Belarus'ta bir nehir | Pripyat Nehri
+PRİPYAT | Ukrayna'da bir nehir | Pripyat Nehri
+PRİŞTİNE | Kosova'da bir şehir
+PSYOL | Rusya'da bir nehir | Psyol Nehri
+PSYOL | Ukrayna'da bir nehir | Psyol Nehri
+PUKAKİ | Yeni Zelanda'da bir göl | Pukaki Gölü
+PUMORİ | Nepal'da bir dağ
+PUMORİ | Çin Halk Cumhuriyeti'nde bir dağ
+PURUS | Brezilya'da bir nehir | Purus Nehri
+PURUVESİ | Finlandiya'da bir göl
+PUULA | Finlandiya'da bir göl | Puula Gölü
+PUYEHUE | Şili'de bir göl | Puyehue Gölü
+PYAOZERO | Rusya'da bir göl | Pyaozero Gölü
+PYASİNO | Rusya'da bir göl | Pyasino Gölü
+PİAVE | İtalya'da bir nehir | Piave Nehri
+PİCHİNCHA | Ekvador'da bir dağ
+PİCO | Portekiz'de bir ada | Pico Adası
+PİCO | Portekiz'de bir dağ | Pico Dağı
+PİELİNEN | Finlandiya'da bir göl | Pielinen Gölü
+PİKESPEAK | Amerika Birleşik Devletleri'nde bir dağ
+PİLATUS | İsviçre'de bir dağ | Pilatus Dağı
+PİLCOMAYO | Arjantin'de bir nehir | Pilcomayo Nehri
+PİLCOMAYO | Bolivya'da bir nehir | Pilcomayo Nehri
+PİLCOMAYO | Paraguay'da bir nehir | Pilcomayo Nehri
+PİLİCA | Polonya'da bir nehir | Pilica Nehri
+PİNDO | İspanya'da bir dağ | Pindo Dağı
+PİRAMİT | Amerika Birleşik Devletleri'nde bir göl | Piramit Gölü
+PİTONS | Saint Lucia'da bir dağ
+PİZBUİN | Avusturya'da bir dağ
+PİZBUİN | İsviçre'de bir dağ
+PİZKESCH | İsviçre'de bir dağ
+PİZLİNARD | İsviçre'de bir dağ
+PİZOL | İsviçre'de bir dağ | Pizol Dağı
+PİZROSEG | İsviçre'de bir dağ
+RAB | Hırvatistan'da bir ada
+RABA | Avusturya'da bir nehir
+RABA | Macaristan'da bir nehir
+RABAT | Fas'ta bir şehir
+RAKAPOŞİ | Pakistan'da bir dağ
+RANCO | Şili'de bir göl | Ranco Gölü
+RAROTONGA | Cook Adaları'nda bir ada
+RASDASHEN | Etiyopya'da bir dağ
+RAUSU | Japonya'da bir dağ | Rausu Dağı
+RAVİ | Hindistan'da bir nehir
+RAVİ | Pakistan'da bir nehir
+RAİNİER | Amerika Birleşik Devletleri'nde bir dağ | Rainier Dağı
+REDONDA | Antigua ve Barbuda'da bir ada
+REDOUBT | Amerika Birleşik Devletleri'nde bir dağ | Redoubt Dağı
+REN | Almanya'da bir nehir | Ren Nehri
+REN | Avusturya'da bir nehir | Ren Nehri
+REN | Fransa'da bir nehir | Ren Nehri
+REN | Hollanda'da bir nehir | Ren Nehri
+REN | Lihtenştayn'da bir nehir | Ren Nehri
+REN | İsviçre'de bir nehir | Ren Nehri
+REUSS | İsviçre'de bir nehir
+REİCHENAU | Almanya'da bir ada | Reichenau Adası
+ROBBEN | Güney Afrika'da bir ada | Robben Adası
+ROBSON | Kanada'da bir dağ | Robson Dağı
+RODOS | Yunanistan'da bir ada
+RODRİGUES | Mauritius'ta bir ada
+ROGEN | Norveç'te bir göl
+ROGEN | İsveç'te bir göl
+ROTSEE | İsviçre'de bir göl | Rotsee Gölü
+ROTTERDAM | Hollanda'da bir şehir
+RUAPEHU | Yeni Zelanda'da bir dağ | Ruapehu Dağı
+RUBİCON | İtalya'da bir nehir
+RUHNU | Estonya'da bir ada
+RUHR | Almanya'da bir nehir
+RUPANCO | Şili'de bir göl | Rupanco Gölü
+RUR | Almanya'da bir nehir | Rur Nehri
+RUR | Belçika'da bir nehir | Rur Nehri
+RUR | Hollanda'da bir nehir | Rur Nehri
+RUSHMORE | Amerika Birleşik Devletleri'nde bir dağ | Rushmore Dağı
+RUVUMA | Mozambik'te bir nehir | Ruvuma Nehri
+RUVUMA | Tanzanya'da bir nehir | Ruvuma Nehri
+RYSY | Polonya'da bir dağ
+RYSY | Slovakya'da bir dağ
+RÜGEN | Almanya'da bir ada
+RİOGRANDE | Amerika Birleşik Devletleri'nde bir nehir
+RİOGRANDE | Meksika'da bir nehir
+RİONEGRO | Brezilya'da bir nehir
+RİONEGRO | Kolombiya'da bir nehir
+RİONEGRO | Venezuela'da bir nehir
+RİONİ | Gürcistan'da bir nehir | Rioni Nehri
+RİSHİRİ | Japonya'da bir dağ | Rishiri Dağı
+RİTSA | Abhazya Cumhuriyeti'nde bir göl | Ritsa Gölü
+RİTSA | Gürcistan'da bir göl | Ritsa Gölü
+SAALE | Almanya'da bir nehir | Saale Nehri
+SAANA | Finlandiya'da bir dağ | Saana Dağı
+SAAR | Almanya'da bir nehir | Saar Nehri
+SAAR | Fransa'da bir nehir | Saar Nehri
+SAAREMAA | Estonya'da bir ada
+SABA | Hollanda'da bir ada
+SAHALİN | Rusya'da bir ada
+SAKARYA | Türkiye'de bir akarsu | Sakarya Nehri
+SAKIZ | Yunanistan'da bir ada
+SALAMİS | Yunanistan'da bir ada | Salamis Adası
+SALDA | Türkiye'de bir göl | Salda Gölü
+SALEM | Hindistan'da bir şehir
+SALUEN | Myanmar'da bir nehir
+SALUEN | Tayland'da bir nehir
+SALUEN | Çin Halk Cumhuriyeti'nde bir nehir
+SALVATNET | Norveç'te bir göl
+SALZACH | Almanya'da bir nehir
+SALZACH | Avusturya'da bir nehir
+SAMAR | Filipinler'de bir ada
+SAMBRE | Belçika'da bir nehir
+SAMBRE | Fransa'da bir nehir
+SAN | Polonya'da bir nehir | San Nehri
+SAN | Ukrayna'da bir nehir | San Nehri
+SANDOY | Faroe Adaları'nda bir ada
+SANDSVATN | Faroe Adaları'nda bir göl
+SANRAFAEL | Arjantin'de bir şehir
+SANTORİNİ | Yunanistan'da bir ada
+SAPANCA | Türkiye'de bir göl | Sapanca Gölü
+SARIIRMAK | Çin Halk Cumhuriyeti'nde bir nehir
+SARIKAMIŞ | Türkmenistan'da bir göl | Sarıkamış Gölü
+SARIKAMIŞ | Özbekistan'da bir göl | Sarıkamış Gölü
+SARISU | Azerbaycan'da bir göl | Sarısu Gölü
+SARIÇELEK | Kırgızistan'da bir göl | Sarı-çelek Gölü
+SARK | Birleşik Krallık'ta bir ada
+SARNEN | İsviçre'de bir göl | Sarnen Gölü
+SAROMA | Japonya'da bir göl | Saroma Gölü
+SASIKGÖL | Kazakistan'da bir göl
+SATLEC | Hindistan'da bir nehir | Satlec Nehri
+SATLEC | Pakistan'da bir nehir | Satlec Nehri
+SATLEC | Çin Halk Cumhuriyeti'nde bir nehir | Satlec Nehri
+SAVA | Bosna Hersek'te bir nehir
+SAVA | Hırvatistan'da bir nehir
+SAVA | Slovenya'da bir nehir
+SAVA | Sırbistan'da bir nehir
+SAVALAN | İran'da bir dağ | Savalan Dağı
+SAVAİİ | Samoa'da bir ada | Savai'i Adası
+SAYRAM | Çin Halk Cumhuriyeti'nde bir göl | Sayram Gölü
+SAZAN | Arnavutluk'ta bir ada | Sazan Adası
+SAZAN | İtalya'da bir ada | Sazan Adası
+SAĞAMO | Gürcistan'da bir göl | Sağamo Gölü
+SAİMAA | Finlandiya'da bir göl | Saimaa Gölü
+SAİNTPAUL | Fransa'da bir ada | Saint-Paul Adası
+SAİPAN | Amerika Birleşik Devletleri'nde bir ada
+SCHAALSEE | Almanya'da bir göl
+SCHELDE | Belçika'da bir nehir | Schelde Nehri
+SCHELDE | Fransa'da bir nehir | Schelde Nehri
+SCHELDE | Hollanda'da bir nehir | Schelde Nehri
+SCOPUS | Filistin'de bir dağ | Scopus Dağı
+SCOPUS | İsrail'de bir dağ | Scopus Dağı
+SEGOZERO | Rusya'da bir göl | Segozero Gölü
+SEGURA | İspanya'da bir nehir
+SEHEND | İran'da bir dağ | Sehend Dağı
+SEJONG | Güney Kore'de bir şehir
+SELENGE | Moğolistan'da bir nehir | Selenge Irmağı
+SELENGE | Rusya'da bir nehir | Selenge Irmağı
+SELİGER | Rusya'da bir göl | Seliger Gölü
+SEMADİREK | Yunanistan'da bir ada
+SEMPACH | İsviçre'de bir göl | Sempach Gölü
+SEN | Fransa'da bir nehir | Sen Nehri
+SENDAİ | Japonya'da bir şehir
+SENTOSA | Singapur'da bir ada
+SEORAKSAN | Güney Kore'de bir dağ
+SEPİK | Endonezya'da bir nehir
+SEPİK | Papua Yeni Gine'de bir nehir
+SERAM | Endonezya'da bir ada | Seram Adası
+SEVAN | Ermenistan'da bir göl | Sevan Gölü
+SEVERN | Birleşik Krallık'ta bir nehir | Severn Nehri
+SEYHUN | Kazakistan'da bir nehir
+SEYHUN | Kırgızistan'da bir nehir
+SEYHUN | Tacikistan'da bir nehir
+SEYHUN | Özbekistan'da bir nehir
+SEYM | Rusya'da bir nehir | Seym Nehri
+SEYM | Ukrayna'da bir nehir | Seym Nehri
+SHANNON | İrlanda'da bir nehir | Shannon Nehri
+SHEBELLE | Eritre'de bir nehir | Shebelle Nehri
+SHEBELLE | Etiyopya'da bir nehir | Shebelle Nehri
+SHEBELLE | Somali'de bir nehir | Shebelle Nehri
+SHESHNAG | Hindistan'da bir göl | Sheshnag Gölü
+SHKUMBİN | Arnavutluk'ta bir nehir | Shkumbin Nehri
+SHİKOKU | Japonya'da bir ada
+SHİKOTSU | Japonya'da bir göl | Shikotsu Gölü
+SHİNANO | Japonya'da bir nehir | Shinano Nehri
+SHİNJİ | Japonya'da bir göl | Shinji Gölü
+SHİRE | Malavi'de bir nehir | Shire Nehri
+SHİRE | Mozambik'te bir nehir | Shire Nehri
+SJAELLAND | Danimarka'da bir ada
+SKOPELOS | Yunanistan'da bir ada
+SKYE | Birleşik Krallık'ta bir ada
+SMOLİKAS | Yunanistan'da bir dağ | Smolikas Dağı
+SODOM | İsrail'de bir dağ | Sodom Dağı
+SOGNSVANN | Norveç'te bir göl
+SOKOTRA | Yemen'de bir ada
+SOLİNA | Polonya'da bir göl | Solina Gölü
+SOMERSET | Kanada'da bir ada | Somerset Adası
+SONG | Çin Halk Cumhuriyeti'nde bir dağ | Song Dağı
+SONGHUA | Çin Halk Cumhuriyeti'nde bir nehir | Songhua Nehri
+SONGÖL | Kırgızistan'da bir göl
+SPERİLLEN | Norveç'te bir göl
+SPREE | Almanya'da bir nehir
+SPİL | Türkiye'de bir dağ | Spil Dağı
+STARNBERG | Almanya'da bir göl | Starnberg Gölü
+STCLAİR | Amerika Birleşik Devletleri'nde bir göl | St. Clair Gölü
+STCLAİR | Avustralya'da bir göl | St Clair Gölü
+STCLAİR | Kanada'da bir göl | St. Clair Gölü
+STLUCİA | Güney Afrika'da bir göl | St. Lucia Gölü
+STOCKHOLM | İsveç'te bir şehir
+STORSJÖN | İsveç'te bir göl | Storsjön Gölü
+STREYMOY | Faroe Adaları'nda bir ada
+STROMBOLİ | İtalya'da bir ada
+STRUMA | Bulgaristan'da bir nehir | Struma Nehri
+STRUMA | Yunanistan'da bir nehir | Struma Nehri
+SUCRE | Bolivya'da bir şehir
+SUDUROY | Faroe Adaları'nda bir ada
+SUHONA | Rusya'da bir nehir | Suhona Nehri
+SUMATRA | Endonezya'da bir ada
+SUMBA | Endonezya'da bir ada
+SUNJA | Rusya'da bir nehir | Sunja Nehri
+SUPERİOR | Amerika Birleşik Devletleri'nde bir göl | Superior Gölü
+SUPERİOR | Kanada'da bir göl | Superior Gölü
+SURA | Rusya'da bir nehir | Sura Nehri
+SURTSEY | İzlanda'da bir ada
+SURİBACHİ | Japonya'da bir dağ | Suribachi Dağı
+SVANEVATN | Norveç'te bir göl
+SVANEVATN | Rusya'da bir göl
+SVİR | Rusya'da bir nehir | Svir Nehri
+SYAMOZERO | Rusya'da bir göl | Syamozero Gölü
+SYLHET | Bangladeş'te bir şehir
+SYLT | Almanya'da bir ada | Sylt Adası
+SZCZECİN | Polonya'da bir şehir
+SZELİD | Macaristan'da bir göl | Szelid Gölü
+SÜLEYMAN | Kırgızistan'da bir dağ | Süleyman Dağı
+SÜPHAN | Türkiye'de bir dağ | Süphan Dağı
+SÜTGÖL | Romanya'da bir göl
+SİALKOT | Pakistan'da bir şehir
+SİHL | İsviçre'de bir göl | Sihl Gölü
+SİLJAN | İsveç'te bir göl | Siljan Gölü
+SİLS | İsviçre'de bir göl | Sils Gölü
+SİMİLAUN | Avusturya'da bir dağ
+SİMİLAUN | İtalya'da bir dağ
+SİNA | Mısır'da bir dağ | Sina Dağı
+SİRE | Yunanistan'da bir ada
+SİRET | Romanya'da bir nehir | Siret Nehri
+SİSAM | Yunanistan'da bir ada
+TABOR | İsrail'de bir dağ | Tabor Dağı
+TABORA | Tanzanya'da bir şehir
+TAEDONG | Kuzey Kore'de bir nehir
+TAFELBERG | Güney Afrika'da bir dağ
+TAHİTİ | Fransa'da bir ada
+TAKAO | Japonya'da bir dağ | Takao Dağı
+TALAS | Kazakistan'da bir nehir | Talas Irmağı
+TALAS | Kırgızistan'da bir nehir | Talas Irmağı
+TALASALA | Kazakistan'da bir dağ | Talas Ala Dağları
+TALASALA | Kırgızistan'da bir dağ | Talas Ala Dağları
+TALASALA | Özbekistan'da bir dağ | Talas Ala Dağları
+TALKAS | Rusya'da bir göl | Talkas Gölü
+TALUKAN | Afganistan'da bir şehir
+TAMBORA | Endonezya'da bir dağ
+TAMBUKAN | Rusya'da bir göl | Tambukan Gölü
+TAMULA | Estonya'da bir göl | Tamula Gölü
+TANA | Etiyopya'da bir göl | Tana Gölü
+TANA | Kenya'da bir nehir | Tana Nehri
+TANAGA | Amerika Birleşik Devletleri'nde bir dağ | Tanaga Dağı
+TANGANİKA | Burundi'de bir göl | Tanganika Gölü
+TANGANİKA | Kongo Demokratik Cumhuriyeti'nde bir göl | Tanganika Gölü
+TANGANİKA | Tanzanya'da bir göl | Tanganika Gölü
+TANGANİKA | Zambiya'da bir göl | Tanganika Gölü
+TANRI | Çin Halk Cumhuriyeti'nde bir göl | Tanrı Gölü
+TARIM | Çin Halk Cumhuriyeti'nde bir nehir | Tarım Nehri
+TARTAR | Irak'ta bir göl | Tartar Gölü
+TASMAN | Yeni Zelanda'da bir dağ | Tasman Dağı
+TATE | Japonya'da bir dağ | Tate Dağı
+TAURAGNAS | Litvanya'da bir göl | Tauragnas Gölü
+TAVANBOGD | Rusya'da bir dağ
+TAVATUY | Rusya'da bir göl | Tavatuy Gölü
+TAY | Birleşik Krallık'ta bir nehir | Tay Nehri
+TAYMIR | Rusya'da bir göl | Taymır Gölü
+TAİ | Çin Halk Cumhuriyeti'nde bir dağ | Tai Dağı
+TAİ | Çin Halk Cumhuriyeti'nde bir göl | Tai Gölü
+TAİMOSHAN | Çin Halk Cumhuriyeti'nde bir dağ
+TAŞOZ | Yunanistan'da bir ada
+TEANAU | Yeni Zelanda'da bir göl | Te Anau Gölü
+TEBULOS | Rusya'da bir dağ | Tebulos Dağı
+TEGEL | Almanya'da bir göl | Tegel Gölü
+TEGERNSEE | Almanya'da bir göl
+TEJO | Portekiz'de bir nehir | Tejo Nehri
+TEJO | İspanya'da bir nehir | Tejo Nehri
+TEKAPO | Yeni Zelanda'da bir göl | Tekapo Gölü
+TEKİRGÖL | Romanya'da bir göl
+TELAVİV | İsrail'de bir şehir
+TELMEN | Moğolistan'da bir göl | Telmen Gölü
+TENAYA | Amerika Birleşik Devletleri'nde bir göl | Tenaya Gölü
+TENDÜREK | Türkiye'de bir dağ | Tendürek Dağı
+TENGİZ | Kazakistan'da bir göl
+TENNESSEE | Amerika Birleşik Devletleri'nde bir nehir | Tennessee Nehri
+TERCEİRA | Portekiz'de bir ada | Terceira Adası
+TEREK | Gürcistan'da bir nehir | Terek Irmağı
+TEREK | Rusya'da bir nehir | Terek Irmağı
+TERNATE | Endonezya'da bir ada
+TERRASSA | İspanya'da bir şehir
+TETNULDİ | Gürcistan'da bir dağ
+THAMES | Birleşik Krallık'ta bir nehir | Thames Nehri
+THATTA | Pakistan'da bir şehir
+THESTORR | Birleşik Krallık'ta bir dağ
+THORPEAK | Kanada'da bir dağ
+THUN | İsviçre'de bir göl | Thun Gölü
+TJÖRNİN | İzlanda'da bir göl
+TOBAGO | Trinidad ve Tobago'da bir ada
+TOBOL | Kazakistan'da bir nehir | Tobol Nehri
+TOBOL | Rusya'da bir nehir | Tobol Nehri
+TOCANTİNS | Brezilya'da bir nehir | Tocantins Nehri
+TOJUGÖL | Rusya'da bir göl
+TOKACHİ | Japonya'da bir dağ | Tokachi Dağı
+TOLBO | Moğolistan'da bir göl | Tolbo Gölü
+TOLYATTİ | Rusya'da bir şehir
+TOM | Rusya'da bir nehir
+TOMASEE | İsviçre'de bir göl | Tomasee Gölü
+TOMOR | Arnavutluk'ta bir dağ | Tomor Dağı
+TONGARİRO | Yeni Zelanda'da bir dağ | Tongariro Dağı
+TONGATAPU | Tonga'da bir ada
+TOPOZERO | Rusya'da bir göl | Topozero Gölü
+TORATAU | Rusya'da bir dağ
+TORNE | Finlandiya'da bir nehir | Torne Nehri
+TORNE | İsveç'te bir nehir | Torne Nehri
+TORTOLA | Birleşik Krallık'ta bir ada
+TORTUGA | Haiti'de bir ada
+TOTA | Kolombiya'da bir göl | Tota Gölü
+TOTAK | Norveç'te bir göl
+TOUBA | Senegal'da bir şehir
+TRABLUS | Libya'da bir şehir
+TRABLUS | Trablusgarp Kolonisi'nde bir şehir
+TRABLUS | İtalyan Libyası'nda bir şehir
+TRASİMENO | İtalya'da bir göl | Trasimeno Gölü
+TRAUNSEE | Avusturya'da bir göl
+TRENT | Birleşik Krallık'ta bir nehir | Trent Nehri
+TROMELİN | Fransa'da bir ada | Tromelin Adası
+TRİGLAV | Slovenya'da bir dağ
+TRİHONİDA | Yunanistan'da bir göl | Trihonida Gölü
+TRİNİDAD | Trinidad ve Tobago'da bir ada
+TSUKUBA | Japonya'da bir dağ | Tsukuba Dağı
+TSUSHİMA | Japonya'da bir ada | Tsushima Adası
+TUGELA | Güney Afrika'da bir nehir | Tugela Nehri
+TULA | Moğolistan'da bir nehir | Tula Nehri
+TUMEN | Kuzey Kore'de bir nehir | Tumen Nehri
+TUMEN | Rusya'da bir nehir | Tumen Nehri
+TUMEN | Çin Halk Cumhuriyeti'nde bir nehir | Tumen Nehri
+TUNA | Almanya'da bir nehir
+TUNA | Avusturya'da bir nehir
+TUNA | Bulgaristan'da bir nehir
+TUNA | Hırvatistan'da bir nehir
+TUNA | Macaristan'da bir nehir
+TUNA | Moldova'da bir nehir
+TUNA | Romanya'da bir nehir
+TUNA | Slovakya'da bir nehir
+TUNA | Sırbistan'da bir nehir
+TUPUNGATO | Arjantin'de bir dağ
+TUPUNGATO | Şili'de bir dağ | Tupungato Nehri
+TURA | Rusya'da bir nehir | Tura Nehri
+TURGOYAK | Rusya'da bir göl | Turgoyak Gölü
+TUTUPACA | Peru'da bir dağ
+TUTUİLA | Amerika Birleşik Devletleri'nde bir ada
+TUUSULA | Finlandiya'da bir göl | Tuusula Gölü
+TYNE | Birleşik Krallık'ta bir nehir | Tyne Nehri
+TÖDİ | İsviçre'de bir dağ | Tödi Dağı
+TÖREGÖL | Rusya'da bir göl
+TİANMEN | Çin Halk Cumhuriyeti'nde bir dağ | Tianmen Dağı
+TİBER | İtalya'da bir nehir | Tiber Nehri
+TİCİNO | İsviçre'de bir nehir | Ticino Nehri
+TİCİNO | İtalya'da bir nehir | Ticino Nehri
+TİFLİS | Gürcistan'da bir şehir
+TİMFİ | Yunanistan'da bir dağ
+TİMOR | Doğu Timor'da bir ada
+TİMOR | Endonezya'da bir ada
+TİMİŞ | Romanya'da bir nehir | Timiş Nehri
+TİMİŞ | Sırbistan'da bir nehir | Timiş Nehri
+TİNİAN | Amerika Birleşik Devletleri'nde bir ada | Tinian Adası
+TİPAS | Arjantin'de bir dağ
+TİRAN | Arnavutluk'ta bir şehir
+TİSZA | Macaristan'da bir nehir | Tisza Nehri
+TİSZA | Romanya'da bir nehir | Tisza Nehri
+TİSZA | Slovakya'da bir nehir | Tisza Nehri
+TİSZA | Sırbistan'da bir nehir | Tisza Nehri
+TİSZA | Ukrayna'da bir nehir | Tisza Nehri
+TİTLİS | İsviçre'de bir dağ | Titlis Dağı
+TİTİKAKA | Bolivya'da bir göl | Titikaka Gölü
+TİTİKAKA | Peru'da bir göl | Titikaka Gölü
+TİTİSEE | Almanya'da bir göl
+UBANGİ | Kongo Demokratik Cumhuriyeti'nde bir nehir | Ubangi Nehri
+UBANGİ | Kongo'da bir nehir | Ubangi Nehri
+UBANGİ | Orta Afrika Cumhuriyeti'nde bir nehir | Ubangi Nehri
+UBİNAS | Peru'da bir dağ
+UCAYALİ | Peru'da bir nehir | Ucayali Nehri
+UDDJAURE | İsveç'te bir göl | Uddjaure Gölü
+UELE | Kongo Demokratik Cumhuriyeti'nde bir nehir | Uele Nehri
+UETLİBERG | İsviçre'de bir dağ
+UHUD | Suudi Arabistan'da bir dağ | Uhud Dağı
+ULUABAT | Türkiye'de bir göl | Uluabat Gölü
+ULUDAĞ | Türkiye'de bir dağ
+ULUNGUR | Çin Halk Cumhuriyeti'nde bir göl | Ulungur Gölü
+UMBOZERO | Rusya'da bir göl | Umbozero Gölü
+UNA | Bosna Hersek'te bir nehir
+UNA | Hırvatistan'da bir nehir
+UNGUJA | Tanzanya'da bir ada
+UNTERSEE | Almanya'da bir göl
+UNTERSEE | İsviçre'de bir göl
+UPOLU | Samoa'da bir ada | Upolu Adası
+URAL | Kazakistan'da bir nehir | Ural Nehri
+URAL | Rusya'da bir nehir | Ural Nehri
+URUBAMBA | Peru'da bir nehir | Urubamba Nehri
+URUGUAY | Arjantin'de bir nehir | Uruguay Nehri
+URUGUAY | Brezilya'da bir nehir | Uruguay Nehri
+USEDOM | Almanya'da bir ada
+USEDOM | Polonya'da bir ada
+USSURİ | Rusya'da bir nehir
+USSURİ | Çin Halk Cumhuriyeti'nde bir nehir
+UZUNGÖL | Türkiye'de bir göl
+UŞBA | Gürcistan'da bir dağ
+UŞKOVSKİ | Rusya'da bir dağ | Uşkovski Dağı
+VAAL | Güney Afrika'da bir nehir | Vaal Nehri
+VADKERT | Macaristan'da bir göl | Vadkert Gölü
+VAGULA | Estonya'da bir göl | Vagula Gölü
+VAHŞ | Kırgızistan'da bir nehir | Vahş Nehri
+VAHŞ | Tacikistan'da bir nehir | Vahş Nehri
+VALDAY | Rusya'da bir göl | Valday Gölü
+VANCOUVER | Kanada'da bir ada | Vancouver Adası
+VANUALEVU | Fiji'de bir ada
+VARANO | İtalya'da bir göl | Varano Gölü
+VARESE | İtalya'da bir göl | Varese Gölü
+VARŞOVA | Polonya'da bir şehir
+VAYGAÇ | Rusya'da bir ada | Vaygaç Adası
+VELENCE | Macaristan'da bir göl | Velence Gölü
+VELİKAYA | Rusya'da bir nehir | Velikaya Nehri
+VENEDİK | İtalya'da bir şehir
+VENTA | Letonya'da bir nehir
+VENTA | Litvanya'da bir nehir
+VETLUGA | Rusya'da bir nehir | Vetluga Nehri
+VIGOZERO | Rusya'da bir göl | Vıgozero Gölü
+VIÇEGDA | Rusya'da bir nehir | Vıçegda Nehri
+VLTAVA | Çekya'da bir nehir
+VLİELAND | Hollanda'da bir ada
+VODLOZERO | Rusya'da bir göl | Vodlozero Gölü
+VODNO | Kuzey Makedonya'da bir dağ
+VOJE | Rusya'da bir göl | Voje Gölü
+VOLGA | Rusya'da bir nehir | Volga Nehri
+VOLHOV | Rusya'da bir nehir | Volhov Nehri
+VOLTA | Burkina Faso'da bir nehir | Volta Nehri
+VOLTA | Gana'da bir nehir | Volta Nehri
+VORSKLA | Rusya'da bir nehir | Vorskla Nehri
+VORSKLA | Ukrayna'da bir nehir | Vorskla Nehri
+VRANGEL | Rusya'da bir ada | Vrangel Adası
+VRBAS | Bosna Hersek'te bir nehir | Vrbas Nehri
+VSEVİDOF | Amerika Birleşik Devletleri'nde bir dağ | Vsevidof Dağı
+VULCANO | İtalya'da bir dağ | Vulcano Adası
+VYATKA | Rusya'da bir nehir | Vyatka Nehri
+VYOSA | Arnavutluk'ta bir nehir | Vyosa Nehri
+VYOSA | Yunanistan'da bir nehir | Vyosa Nehri
+VİCO | İtalya'da bir göl | Vico Gölü
+VİCTORİA | Kanada'da bir ada | Victoria Adası
+VİCTORİA | Kenya'da bir göl | Victoria Gölü
+VİCTORİA | Tanzanya'da bir göl | Victoria Gölü
+VİCTORİA | Uganda'da bir göl | Victoria Gölü
+VİENNE | Fransa'da bir nehir | Vienne Nehri
+VİHREN | Bulgaristan'da bir dağ
+VİLJANDİ | Estonya'da bir göl | Viljandi Gölü
+VİLNİUS | Litvanya'da bir şehir
+VİLYUY | Rusya'da bir nehir | Vilyuy Nehri
+VİLYUÇİK | Rusya'da bir dağ | Vilyuçik Dağı
+VİNTTER | Arjantin'de bir göl | Vintter Gölü
+VİNTTER | Şili'de bir göl | Vintter Gölü
+VİNİCUNCA | Peru'da bir dağ
+VİS | Hırvatistan'da bir ada
+VİSTÜL | Polonya'da bir nehir
+VİTİLEVU | Fiji'de bir ada
+VİTİM | Rusya'da bir nehir | Vitim Nehri
+VİVİ | Rusya'da bir göl | Vivi Gölü
+YABLANİÇA | Arnavutluk'ta bir dağ | Yablaniça Dağları
+YABLANİÇA | Kuzey Makedonya'da bir dağ | Yablaniça Dağları
+YAKTIGÖL | Rusya'da bir göl
+YAKUPİTSA | Kuzey Makedonya'da bir dağ | Yakupitsa Dağı
+YAKUŞİMA | Japonya'da bir ada
+YALU | Kuzey Kore'de bir nehir | Yalu Nehri
+YALU | Çin Halk Cumhuriyeti'nde bir nehir | Yalu Nehri
+YAMANDAĞ | Rusya'da bir dağ
+YAMDROK | Çin Halk Cumhuriyeti'nde bir göl | Yamdrok Gölü
+YAMORGO | Yunanistan'da bir ada
+YAMUNA | Hindistan'da bir nehir | Yamuna Nehri
+YANA | Rusya'da bir nehir | Yana Nehri
+YANGTZE | Çin Halk Cumhuriyeti'nde bir nehir
+YANTRA | Bulgaristan'da bir nehir | Yantra Nehri
+YARİ | Japonya'da bir dağ | Yari Dağı
+YAVUZCA | Yunanistan'da bir ada
+YENİDAĞ | Rusya'da bir dağ
+YENİGİNE | Endonezya'da bir ada
+YENİGİNE | Papua Yeni Gine'de bir ada
+YENİSEY | Rusya'da bir nehir
+YERMUK | Suriye'de bir nehir | Yermuk Nehri
+YERMUK | Ürdün'de bir nehir | Yermuk Nehri
+YERMUK | İsrail'de bir nehir | Yermuk Nehri
+YESSEY | Rusya'da bir göl | Yessey Gölü
+YEŞİLGÖL | Avusturya'da bir göl
+YILAN | Amerika Birleşik Devletleri'nde bir nehir | Yılan Irmağı
+YILAN | Ukrayna'da bir ada | Yılan Adası
+YOJOA | Honduras'ta bir dağ | Yojoa Gölü
+YOJOA | Honduras'ta bir göl | Yojoa Gölü
+YONNE | Fransa'da bir nehir | Yonne Nehri
+YOSHİNO | Japonya'da bir dağ | Yoshino Dağı
+YUKON | Amerika Birleşik Devletleri'nde bir nehir | Yukon Nehri
+YUKON | Kanada'da bir nehir | Yukon Nehri
+YULONGKAR | Çin Halk Cumhuriyeti'nde bir dağ | Yulong Kar Dağı
+YUSHAN | Tayvan'da bir dağ
+ZAGREB | Hırvatistan'da bir şehir
+ZANTA | Yunanistan'da bir ada
+ZAPSUYU | Irak'ta bir nehir
+ZAPSUYU | Türkiye'de bir akarsu
+ZAYSAN | Kazakistan'da bir göl | Zaysan Gölü
+ZELL | Avusturya'da bir göl | Zell Gölü
+ZEREFŞAN | Tacikistan'da bir nehir | Zerefşan Nehri
+ZEREFŞAN | Özbekistan'da bir nehir | Zerefşan Nehri
+ZERİBAR | İran'da bir göl | Zeribar Gölü
+ZEYA | Rusya'da bir nehir | Zeya Nehri
+ZUG | İsviçre'de bir göl | Zug Gölü
+ZUGSPİTZE | Almanya'da bir dağ | Zugspitze Dağı
+ZUGSPİTZE | Avusturya'da bir dağ | Zugspitze Dağı
+ZÜRİH | İsviçre'de bir göl | Zürih Gölü
+ÇAD | Kamerun'da bir göl | Çad Gölü
+ÇAD | Nijer'de bir göl | Çad Gölü
+ÇAD | Nijerya'da bir göl | Çad Gölü
+ÇANI | Rusya'da bir göl | Çanı Gölü
+ÇATIR | Kırgızistan'da bir göl | Çatır Gölü
+ÇEBARKUL | Rusya'da bir göl | Çebarkul Gölü
+ÇEKO | Rusya'da bir göl | Çeko Gölü
+ÇENAB | Hindistan'da bir nehir | Çenab Nehri
+ÇENAB | Pakistan'da bir nehir | Çenab Nehri
+ÇERVONAYE | Belarus'ta bir göl | Çervonaye Gölü
+ÇILDIR | Türkiye'de bir göl | Çıldır Gölü
+ÇUHA | Yunanistan'da bir ada | Çuha Adası
+ÇULIM | Rusya'da bir nehir
+ÇUSOVAYA | Rusya'da bir nehir | Çusovaya Nehri
+ÇÜY | Kazakistan'da bir nehir | Çüy Nehri
+ÇÜY | Kırgızistan'da bir nehir | Çüy Nehri
+ÇİKA | Arnavutluk'ta bir dağ | Çika Dağı
+ÇİMKENT | Kazakistan'da bir şehir
+ÖLAND | İsveç'te bir ada
+ÖTÜGENDAĞ | Moğolistan'da bir dağ
+ÖZREN | Bosna Hersek'te bir dağ
+ÜLEMİSTE | Estonya'da bir göl | Ülemiste Gölü
+ÜÜREG | Moğolistan'da bir göl | Üüreg Gölü
+İBİZA | İspanya'da bir ada
+İDA | Yunanistan'da bir dağ | İda Dağı
+İDRA | Yunanistan'da bir ada
+İKARYA | Yunanistan'da bir ada
+İLLER | Almanya'da bir nehir | İller Nehri
+İLMEN | Rusya'da bir göl | İlmen Gölü
+İLOPANGO | El Salvador'da bir göl | İlopango Gölü
+İLİ | Kazakistan'da bir nehir | İli Nehri
+İLİ | Çin Halk Cumhuriyeti'nde bir nehir | İli Nehri
+İMANDRA | Rusya'da bir göl | İmandra Gölü
+İMİTTOS | Yunanistan'da bir dağ | İmittos Dağı
+İNARİGÖLÜ | Finlandiya'da bir göl
+İNCİ | Çin Halk Cumhuriyeti'nde bir nehir | İnci Irmağı
+İNDUS | Hindistan'da bir nehir | İndus Nehri
+İNDUS | Pakistan'da bir nehir | İndus Nehri
+İNDUS | Çin Halk Cumhuriyeti'nde bir nehir | İndus Nehri
+İNDİGİRKA | Rusya'da bir nehir | İndigirka Nehri
+İNN | Almanya'da bir nehir | İnn Nehri
+İNN | Avusturya'da bir nehir | İnn Nehri
+İNN | İsviçre'de bir nehir | İnn Nehri
+İNYOZ | Yunanistan'da bir ada
+İORİ | Azerbaycan'da bir nehir
+İORİ | Gürcistan'da bir nehir
+İRAVADİ | Myanmar'da bir nehir | İravadi Nehri
+İREMEL | Rusya'da bir dağ
+İRKUTSK | Rusya'da bir şehir
+İRLANDA | Birleşik Krallık'ta bir ada
+İRTİŞ | Kazakistan'da bir nehir | İrtiş Nehri
+İRTİŞ | Rusya'da bir nehir | İrtiş Nehri
+İRTİŞ | Çin Halk Cumhuriyeti'nde bir nehir | İrtiş Nehri
+İSKAR | Bulgaristan'da bir nehir | İskar Nehri
+İSKİRİ | Yunanistan'da bir ada
+İSTANKÖY | Yunanistan'da bir ada
+İSTENDİL | Yunanistan'da bir ada
+İTAKİYA | Yunanistan'da bir ada
+İTURUP | Rusya'da bir ada | İturup Adası
+İZNİK | Türkiye'de bir göl | İznik Gölü
+İÇİN | Rusya'da bir dağ | İçin Dağı
+İŞKODRA | Arnavutluk'ta bir göl | İşkodra Gölü
+İŞKODRA | Karadağ'da bir göl | İşkodra Gölü
+İŞİM | Kazakistan'da bir nehir | İşim Nehri
+İŞİM | Rusya'da bir nehir | İşim Nehri
+ŞAHDAĞ | Azerbaycan'da bir dağ
+ŞAN | Rusya'da bir dağ | Şan Dağı
+ŞERİA | Filistin'de bir nehir | Şeria Nehri
+ŞERİA | Lübnan'da bir nehir | Şeria Nehri
+ŞERİA | Suriye'de bir nehir | Şeria Nehri
+ŞERİA | Ürdün'de bir nehir | Şeria Nehri
+ŞERİA | İsrail'de bir nehir | Şeria Nehri
+ŞHARA | Gürcistan'da bir dağ
+ŞHARA | Rus İmparatorluğu'nda bir dağ
+ŞHARA | Rusya'da bir dağ
+ŞHARA | Sovyet Sosyalist Cumhuriyetler Birliği'nde bir dağ
+ŞİLKA | Rusya'da bir nehir | Şilka Nehri
+ŞİVELUÇ | Rusya'da bir dağ | Şiveluç Dağı

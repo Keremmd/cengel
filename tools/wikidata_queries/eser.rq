@@ -1,0 +1,2 @@
+SELECT DISTINCT ?b ?bLabel ?aLabel ?familyLabel ?typeLabel WHERE { ?b wdt:P50 ?a. ?a wdt:P27 wd:Q43; wdt:P734 ?family. ?b wdt:P31 ?type. VALUES ?type { wd:Q7725634 wd:Q8261 wd:Q571 wd:Q47461344 wd:Q5185279 }
+ ?b rdfs:label ?bl FILTER(lang(?bl)="tr") SERVICE wikibase:label { bd:serviceParam wikibase:language "tr". } }

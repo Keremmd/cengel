@@ -1,0 +1,423 @@
+# Ünlü kişilerin soyadları
+# Kaynak: Wikidata (CC0) — otomatik üretildi, elle düzenlemeyin
+@kategori Ünlüler
+@zorluk 2
+ADAMS | Yazar John ... | Soyadı sorulan ünlü: yazar
+ALTBERG | Şarkıcı Jonas ... | Soyadı sorulan ünlü: şarkıcı, besteci
+ALİGHİERİ | Yazar Dante ... | Soyadı sorulan ünlü: yazar, şair, filozof
+AUSTEN | Yazar Jane ... | Soyadı sorulan ünlü: yazar
+BACON | Yazar Francis ... | Soyadı sorulan ünlü: yazar, filozof, tarihçi
+BERNHARDT | Yazar Sarah ... | Soyadı sorulan ünlü: yazar, ressam, heykeltıraş
+BLAKE | Yazar William ... | Soyadı sorulan ünlü: yazar, şair, ressam
+BOCCACCİO | Yazar Giovanni ... | Soyadı sorulan ünlü: yazar, şair
+BOHR | Futbolcu Niels ... | Soyadı sorulan ünlü: futbolcu, fizikçi, kimyager
+BRAHMS | Besteci Johannes ... | Soyadı sorulan ünlü: besteci
+BRANDO | Yazar Marlon ... | Soyadı sorulan ünlü: yazar
+BRUNO | Yazar Giordano ... | Soyadı sorulan ünlü: yazar, şair, matematikçi
+CAMUS | Yazar Albert ... | Soyadı sorulan ünlü: yazar, şair, futbolcu
+CHAPLİN | Yazar Charlie ... | Soyadı sorulan ünlü: yazar, şarkıcı, besteci
+CHAUCER | Yazar Geoffrey ... | Soyadı sorulan ünlü: yazar, şair, filozof
+CLİNTON | Yazar Bill ... | Soyadı sorulan ünlü: yazar
+CURİE | Fizikçi Marie ... | Soyadı sorulan ünlü: fizikçi, kimyager
+DALİ | Yazar Salvador ... | Soyadı sorulan ünlü: yazar, ressam, heykeltıraş
+DAVİNCİ | Yazar Leonardo ... | Soyadı sorulan ünlü: yazar, besteci, müzisyen
+DEBALZAC | Yazar Honoré ... | Soyadı sorulan ünlü: yazar
+DUMAS | Yazar Alexandre ... | Soyadı sorulan ünlü: yazar
+DÜRER | Ressam Albrecht ... | Soyadı sorulan ünlü: ressam, matematikçi
+DİON | Şarkıcı Céline ... | Soyadı sorulan ünlü: şarkıcı, besteci
+ECO | Yazar Umberto ... | Soyadı sorulan ünlü: yazar, filozof, tarihçi
+ENGELS | Yazar Friedrich ... | Soyadı sorulan ünlü: yazar, filozof, tarihçi
+EULER | Yazar Leonhard ... | Soyadı sorulan ünlü: yazar, fizikçi, matematikçi
+EİNSTEİN | Yazar Albert ... | Soyadı sorulan ünlü: yazar, fizikçi, matematikçi
+FARADAY | Yazar Michael ... | Soyadı sorulan ünlü: yazar, fizikçi, kimyager
+FELLİNİ | Yazar Federico ... | Soyadı sorulan ünlü: yazar, film yönetmeni
+FERMİ | Fizikçi Enrico ... | Soyadı sorulan ünlü: fizikçi, matematikçi
+FLAUBERT | Yazar Gustave ... | Soyadı sorulan ünlü: yazar
+FORD | Yazar Henry ... | Soyadı sorulan ünlü: yazar
+FRANKLİN | Yazar Benjamin ... | Soyadı sorulan ünlü: yazar
+GALİLEİ | Fizikçi Galileo ... | Soyadı sorulan ünlü: fizikçi, matematikçi, astronom
+GANDHİ | Yazar Indira ... | Soyadı sorulan ünlü: yazar
+GANDHİ | Yazar Mohandas ... | Soyadı sorulan ünlü: yazar, filozof
+GARLAND | Şarkıcı Judy ... | Soyadı sorulan ünlü: şarkıcı, müzisyen
+GOYA | Ressam Francisco José ... | Soyadı sorulan ünlü: ressam
+HASHİMİ | Şair Ali ... | Soyadı sorulan ünlü: şair
+HAYDN | Besteci Joseph ... | Soyadı sorulan ünlü: besteci
+HOBBES | Yazar Thomas ... | Soyadı sorulan ünlü: yazar, matematikçi, filozof
+HUME | Yazar David ... | Soyadı sorulan ünlü: yazar, filozof, tarihçi
+HUSSEİN | Yazar Saddam ... | Soyadı sorulan ünlü: yazar
+HİLBERT | Fizikçi David ... | Soyadı sorulan ünlü: fizikçi, matematikçi, filozof
+HİTCHCOCK | Yazar Alfred ... | Soyadı sorulan ünlü: yazar, film yönetmeni
+JACKSON | Şarkıcı Michael ... | Soyadı sorulan ünlü: şarkıcı, besteci, müzisyen
+JEFFERSON | Yazar Thomas ... | Soyadı sorulan ünlü: yazar, mimar, filozof
+JOYCE | Yazar James ... | Soyadı sorulan ünlü: yazar, şair
+KAFKA | Yazar Franz ... | Soyadı sorulan ünlü: yazar, şair
+KANT | Yazar Immanuel ... | Soyadı sorulan ünlü: yazar, fizikçi, matematikçi
+KENNEDY | Yazar John ... | Soyadı sorulan ünlü: yazar
+KEPLER | Yazar Johannes ... | Soyadı sorulan ünlü: yazar, fizikçi, matematikçi
+KUBRİCK | Yazar Stanley ... | Soyadı sorulan ünlü: yazar, film yönetmeni
+KİPLİNG | Yazar Rudyard ... | Soyadı sorulan ünlü: yazar, şair
+LOCKE | Yazar John ... | Soyadı sorulan ünlü: yazar, filozof
+LİNCOLN | Yazar Abraham ... | Soyadı sorulan ünlü: yazar
+MACRON | Filozof Emmanuel ... | Soyadı sorulan ünlü: filozof
+MADİSON | Yazar James ... | Soyadı sorulan ünlü: yazar, filozof
+MAHLER | Besteci Gustav ... | Soyadı sorulan ünlü: besteci
+MATİSSE | Ressam Henri ... | Soyadı sorulan ünlü: ressam, heykeltıraş
+MERKEL | Fizikçi Angela ... | Soyadı sorulan ünlü: fizikçi
+MESSİ | Futbolcu Lionel ... | Soyadı sorulan ünlü: futbolcu
+MONET | Ressam Oscar-Claude ... | Soyadı sorulan ünlü: ressam
+MONROE | Yazar James ... | Soyadı sorulan ünlü: yazar
+MONROE | Şarkıcı Marilyn ... | Soyadı sorulan ünlü: şarkıcı, müzisyen
+MUSSOLİNİ | Yazar Benito ... | Soyadı sorulan ünlü: yazar
+MİLTON | Şair John ... | Soyadı sorulan ünlü: şair
+NKRUMAH | Yazar Kwame ... | Soyadı sorulan ünlü: yazar, filozof
+OROZCO | Şarkıcı Rafael ... | Soyadı sorulan ünlü: şarkıcı
+PASCAL | Yazar Blaise ... | Soyadı sorulan ünlü: yazar, fizikçi, matematikçi
+PASTEUR | Kimyager Louis ... | Soyadı sorulan ünlü: kimyager
+PESHKOV | Yazar Алексей ... | Soyadı sorulan ünlü: yazar, şair
+PETRARCA | Yazar Francesco ... | Soyadı sorulan ünlü: yazar, şair, filozof
+POLO | Yazar Marco ... | Soyadı sorulan ünlü: yazar
+PRESLEY | Şarkıcı Elvis ... | Soyadı sorulan ünlü: şarkıcı
+PROUST | Yazar Marcel ... | Soyadı sorulan ünlü: yazar, şair
+PİCASSO | Yazar Pablo ... | Soyadı sorulan ünlü: yazar, şair, ressam
+ROOSEVELT | Yazar Theodore ... | Soyadı sorulan ünlü: yazar, tarihçi
+ROUSSEAU | Yazar Jean-Jacques ... | Soyadı sorulan ünlü: yazar, besteci, filozof
+SARTRE | Yazar Jean-Paul ... | Soyadı sorulan ünlü: yazar, filozof
+SMİTH | Yazar Adam ... | Soyadı sorulan ünlü: yazar, filozof
+TAGORE | Yazar Rabindranath ... | Soyadı sorulan ünlü: yazar, şair, şarkıcı
+TESLA | Fizikçi Nikola ... | Soyadı sorulan ünlü: fizikçi
+THİBAULT | Yazar Anatole ... | Soyadı sorulan ünlü: yazar, şair
+TORVALDS | Yazar Linus ... | Soyadı sorulan ünlü: yazar
+TRUMP | Yazar Donald ... | Soyadı sorulan ünlü: yazar
+VANRİJN | Ressam Rembrandt ... | Soyadı sorulan ünlü: ressam
+ZOLA | Yazar Émile ... | Soyadı sorulan ünlü: yazar, şair
+ÇEHOV | Yazar Anton ... | Soyadı sorulan ünlü: yazar
+@kategori Ünlüler
+@zorluk 3
+AALTO | Mimar Alvar ... | Soyadı sorulan ünlü: mimar
+ABELARD | Yazar Pierre ... | Soyadı sorulan ünlü: yazar, şair, besteci
+ADULYADEJ | Yazar Bhumibol ... | Soyadı sorulan ünlü: yazar, besteci, ressam
+AFFLECK | Yazar Ben ... | Soyadı sorulan ünlü: yazar, film yönetmeni
+AGUİLERA | Besteci Christina ... | Soyadı sorulan ünlü: besteci, müzisyen, film yönetmeni
+ALBRİGHT | Yazar Madeleine ... | Soyadı sorulan ünlü: yazar
+AMBEDKAR | Yazar Bhimrao ... | Soyadı sorulan ünlü: yazar, ressam, filozof
+ANGELOU | Yazar Maya ... | Soyadı sorulan ünlü: yazar, şair, şarkıcı
+ANTHONY | Yazar Susan ... | Soyadı sorulan ünlü: yazar
+ARİOSTO | Yazar Ludovico ... | Soyadı sorulan ünlü: yazar, şair
+ASSANGE | Yazar Julian ... | Soyadı sorulan ünlü: yazar
+ASTURİAS | Yazar Miguel Ángel ... | Soyadı sorulan ünlü: yazar, şair
+AVOGADRO | Fizikçi Amedeo ... | Soyadı sorulan ünlü: fizikçi, kimyager
+AYTMATOV | Yazar Chingiz ... | Soyadı sorulan ünlü: yazar
+BABBAGE | Yazar Charles ... | Soyadı sorulan ünlü: yazar, matematikçi, astronom
+BACHCHAN | Yazar Amitabh ... | Soyadı sorulan ünlü: yazar, şarkıcı
+BACON | Yazar Roger ... | Soyadı sorulan ünlü: yazar, fizikçi, matematikçi
+BARBUSSE | Yazar Henri ... | Soyadı sorulan ünlü: yazar, şair, ressam
+BARDEEN | Fizikçi John ... | Soyadı sorulan ünlü: fizikçi
+BARRYMORE | Yazar Drew ... | Soyadı sorulan ünlü: yazar, şarkıcı, müzisyen
+BECKETT | Yazar Samuel ... | Soyadı sorulan ünlü: yazar, şair, film yönetmeni
+BENAVENTE | Yazar Jacinto ... | Soyadı sorulan ünlü: yazar, şair, film yönetmeni
+BENTHAM | Yazar Jeremy ... | Soyadı sorulan ünlü: yazar, filozof
+BERGLİNG | Besteci Tim ... | Soyadı sorulan ünlü: besteci, müzisyen
+BERGMAN | Müzisyen Ingrid ... | Soyadı sorulan ünlü: müzisyen
+BERKELEY | Yazar George ... | Soyadı sorulan ünlü: yazar, filozof
+BERLİOZ | Yazar Hector ... | Soyadı sorulan ünlü: yazar, besteci
+BERRY | Film yönetmeni Halle ... | Soyadı sorulan ünlü: film yönetmeni
+BERZELİUS | Kimyager Jacob ... | Soyadı sorulan ünlü: kimyager
+BETHE | Fizikçi Hans ... | Soyadı sorulan ünlü: fizikçi
+BHATT | Şarkıcı Alia ... | Soyadı sorulan ünlü: şarkıcı
+BLOK | Yazar Александр ... | Soyadı sorulan ünlü: yazar, şair, filozof
+BOCELLİ | Şarkıcı Andrea ... | Soyadı sorulan ünlü: şarkıcı, besteci, müzisyen
+BOLEYN | Besteci Anne ... | Soyadı sorulan ünlü: besteci
+BONACCİ | Matematikçi Leonardo ... | Soyadı sorulan ünlü: matematikçi
+BOOLE | Matematikçi George ... | Soyadı sorulan ünlü: matematikçi, filozof
+BOYLE | Fizikçi Robert ... | Soyadı sorulan ünlü: fizikçi, kimyager, filozof
+BRADBURY | Yazar Ray ... | Soyadı sorulan ünlü: yazar, şair
+BRAHE | Yazar Tycho ... | Soyadı sorulan ünlü: yazar, şair, astronom
+BRODSKY | Yazar Иосиф ... | Soyadı sorulan ünlü: yazar, şair
+BRONSON | Yazar Charles ... | Soyadı sorulan ünlü: yazar
+BRUCKNER | Besteci Anton ... | Soyadı sorulan ünlü: besteci
+BRUEGHEL | Ressam Pieter ... | Soyadı sorulan ünlü: ressam
+BURKE | Yazar Edmund ... | Soyadı sorulan ünlü: yazar, filozof
+BURNS | Yazar Robert ... | Soyadı sorulan ünlü: yazar, şair
+BURTON | Müzisyen Richard ... | Soyadı sorulan ünlü: müzisyen, film yönetmeni
+BÖLL | Yazar Heinrich ... | Soyadı sorulan ünlü: yazar, şair
+BİERCE | Yazar Ambrose ... | Soyadı sorulan ünlü: yazar, şair
+BİZET | Besteci Georges ... | Soyadı sorulan ünlü: besteci
+CAGNEY | Yazar James ... | Soyadı sorulan ünlü: yazar, şarkıcı, film yönetmeni
+CALVİN | Yazar Jean ... | Soyadı sorulan ünlü: yazar
+CANETTİ | Yazar Elias ... | Soyadı sorulan ünlü: yazar, kimyager, filozof
+CANTOR | Matematikçi Georg ... | Soyadı sorulan ünlü: matematikçi
+CAPOTE | Yazar Truman ... | Soyadı sorulan ünlü: yazar
+CAREY | Şarkıcı Mariah ... | Soyadı sorulan ünlü: şarkıcı, besteci, müzisyen
+CARLYLE | Yazar Thomas ... | Soyadı sorulan ünlü: yazar, matematikçi, filozof
+CARNEGİE | Yazar Andrew ... | Soyadı sorulan ünlü: yazar
+CASH | Şarkıcı Johnny ... | Soyadı sorulan ünlü: şarkıcı, besteci
+CAVENDİSH | Fizikçi Henry ... | Soyadı sorulan ünlü: fizikçi, kimyager, matematikçi
+CELSİUS | Fizikçi Anders ... | Soyadı sorulan ünlü: fizikçi, kimyager, matematikçi
+COCTEAU | Yazar Jean ... | Soyadı sorulan ünlü: yazar, şair, besteci
+COELHO | Yazar Paulo ... | Soyadı sorulan ünlü: yazar, besteci
+COETZEE | Yazar John ... | Soyadı sorulan ünlü: yazar, şair
+COMTE | Yazar Auguste ... | Soyadı sorulan ünlü: yazar, matematikçi, filozof
+CONNERY | Yazar Sean ... | Soyadı sorulan ünlü: yazar, film yönetmeni, futbolcu
+COOPER | Yazar Gary ... | Soyadı sorulan ünlü: yazar
+CORNEİLLE | Yazar Pierre ... | Soyadı sorulan ünlü: yazar, şair
+COUSTEAU | Yazar Jacques-Yves ... | Soyadı sorulan ünlü: yazar, film yönetmeni
+CRUZ | Film yönetmeni Penélope ... | Soyadı sorulan ünlü: film yönetmeni
+CURİE | Fizikçi Pierre ... | Soyadı sorulan ünlü: fizikçi, kimyager
+DAHL | Yazar Roald ... | Soyadı sorulan ünlü: yazar, şair
+DALTON | Fizikçi John ... | Soyadı sorulan ünlü: fizikçi, kimyager, matematikçi
+DANNUNZİO | Yazar Gabriele ... | Soyadı sorulan ünlü: yazar, şair
+DAVY | Yazar Humphry ... | Soyadı sorulan ünlü: yazar, şair, fizikçi
+DAVİD | Ressam Jacques-Louis ... | Soyadı sorulan ünlü: ressam
+DAVİS | Müzisyen Bette ... | Soyadı sorulan ünlü: müzisyen
+DEFERMAT | Matematikçi Pierre ... | Soyadı sorulan ünlü: matematikçi
+DEFOE | Yazar Daniel ... | Soyadı sorulan ünlü: yazar, şair
+DEGROOT | Yazar Hugo ... | Soyadı sorulan ünlü: yazar, şair, filozof
+DELANCİE | Şarkıcı John ... | Soyadı sorulan ünlü: şarkıcı, film yönetmeni
+DENİRO | Film yönetmeni Robert ... | Soyadı sorulan ünlü: film yönetmeni
+DERRİDA | Yazar Jacques ... | Soyadı sorulan ünlü: yazar, filozof
+DEVEGA | Yazar Lope ... | Soyadı sorulan ünlü: yazar, şair
+DONNE | Yazar John ... | Soyadı sorulan ünlü: yazar, şair
+DOUGLAS | Yazar Kirk ... | Soyadı sorulan ünlü: yazar, müzisyen, film yönetmeni
+DRYDEN | Yazar John ... | Soyadı sorulan ünlü: yazar, şair
+DUARTE | Şarkıcı Eva ... | Soyadı sorulan ünlü: şarkıcı
+DUHAMEL | Film yönetmeni Josh ... | Soyadı sorulan ünlü: film yönetmeni
+DUMAS | Yazar Alexandre ... | Soyadı sorulan ünlü: yazar
+DUNANT | Yazar Henry ... | Soyadı sorulan ünlü: yazar
+DUNCAN | Yazar Isadora ... | Soyadı sorulan ünlü: yazar
+DURKHEİM | Filozof Émile ... | Soyadı sorulan ünlü: filozof
+DUVALL | Yazar Robert ... | Soyadı sorulan ünlü: yazar, film yönetmeni
+DİCK | Yazar Philip ... | Soyadı sorulan ünlü: yazar, filozof
+DİDEROT | Yazar Denis ... | Soyadı sorulan ünlü: yazar, şair, filozof
+EBADİ | Yazar Shirin ... | Soyadı sorulan ünlü: yazar
+EBERT | Yazar Roger ... | Soyadı sorulan ünlü: yazar
+EUCKEN | Yazar Rudolf ... | Soyadı sorulan ünlü: yazar, filozof
+FERGUSON | Yazar Alex ... | Soyadı sorulan ünlü: yazar, futbolcu
+FEUERBACH | Yazar Ludwig ... | Soyadı sorulan ünlü: yazar, filozof
+FONDA | Yazar Henry ... | Soyadı sorulan ünlü: yazar
+FONDA | Yazar Jane ... | Soyadı sorulan ünlü: yazar, müzisyen
+FORD | Yazar John ... | Soyadı sorulan ünlü: yazar, film yönetmeni
+FOUCAULT | Filozof Michel ... | Soyadı sorulan ünlü: filozof
+FRANKLİN | Şarkıcı Aretha ... | Soyadı sorulan ünlü: şarkıcı, besteci
+FREEMAN | Film yönetmeni Morgan ... | Soyadı sorulan ünlü: film yönetmeni
+FROMM | Yazar Erich ... | Soyadı sorulan ünlü: yazar, filozof
+FUSTER | Yazar Joan ... | Soyadı sorulan ünlü: yazar, şair
+FİSHER | Yazar Carrie ... | Soyadı sorulan ünlü: yazar, şarkıcı
+GALOİS | Matematikçi Évariste ... | Soyadı sorulan ünlü: matematikçi
+GELLMANN | Fizikçi Murray ... | Soyadı sorulan ünlü: fizikçi
+GJELLERUP | Yazar Karl ... | Soyadı sorulan ünlü: yazar, şair
+GODARD | Film yönetmeni Jean-Luc ... | Soyadı sorulan ünlü: film yönetmeni
+GOLDMAN | Yazar Emma ... | Soyadı sorulan ünlü: yazar, filozof
+GOLDİNG | Yazar William ... | Soyadı sorulan ünlü: yazar, şair
+GOODMAN | Şarkıcı John ... | Soyadı sorulan ünlü: şarkıcı
+GORDİMER | Yazar Nadine ... | Soyadı sorulan ünlü: yazar, şair
+GORE | Yazar Al ... | Soyadı sorulan ünlü: yazar
+GOSLİNG | Şarkıcı Ryan ... | Soyadı sorulan ünlü: şarkıcı, besteci, müzisyen
+GRAMSCİ | Yazar Antonio ... | Soyadı sorulan ünlü: yazar, filozof, tarihçi
+GRANT | Yazar Cary ... | Soyadı sorulan ünlü: yazar
+GRİEG | Besteci Edvard ... | Soyadı sorulan ünlü: besteci
+GUETTA | Müzisyen David ... | Soyadı sorulan ünlü: müzisyen
+GÖDEL | Fizikçi Kurt ... | Soyadı sorulan ünlü: fizikçi, matematikçi
+GİBBON | Yazar Edward ... | Soyadı sorulan ünlü: yazar, tarihçi
+GİSH | Film yönetmeni Lillian ... | Soyadı sorulan ünlü: film yönetmeni
+HABER | Fizikçi Fritz ... | Soyadı sorulan ünlü: fizikçi, kimyager
+HABERMAS | Filozof Jürgen ... | Soyadı sorulan ünlü: filozof
+HAMSUN | Yazar Knut ... | Soyadı sorulan ünlü: yazar, şair
+HAMİLTON | Yazar Alexander ... | Soyadı sorulan ünlü: yazar, filozof
+HANDKE | Yazar Peter ... | Soyadı sorulan ünlü: yazar, şair, film yönetmeni
+HARDY | Yazar Thomas ... | Soyadı sorulan ünlü: yazar, şair
+HARPER | Yazar Stephen ... | Soyadı sorulan ünlü: yazar
+HARRİSON | Yazar Benjamin ... | Soyadı sorulan ünlü: yazar
+HAVEL | Yazar Václav ... | Soyadı sorulan ünlü: yazar, şair, film yönetmeni
+HAYEK | Şarkıcı Salma ... | Soyadı sorulan ünlü: şarkıcı, film yönetmeni
+HERSCHEL | Besteci William ... | Soyadı sorulan ünlü: besteci, müzisyen, fizikçi
+HESTON | Yazar Charlton ... | Soyadı sorulan ünlü: yazar, müzisyen, film yönetmeni
+HEYSE | Yazar Paul ... | Soyadı sorulan ünlü: yazar, şair
+HEİDEGGER | Şair Martin ... | Soyadı sorulan ünlü: şair, filozof
+HOLİDAY | Şarkıcı Billie ... | Soyadı sorulan ünlü: şarkıcı, besteci, müzisyen
+HOOKE | Mimar Robert ... | Soyadı sorulan ünlü: mimar, fizikçi, astronom
+HUBBLE | Astronom Edwin ... | Soyadı sorulan ünlü: astronom
+HUS | Yazar Jan ... | Soyadı sorulan ünlü: yazar, filozof
+HUSSAİN | Müzisyen Aamir ... | Soyadı sorulan ünlü: müzisyen, film yönetmeni
+HUSSERL | Matematikçi Edmund ... | Soyadı sorulan ünlü: matematikçi, filozof
+HUYGENS | Fizikçi Christiaan ... | Soyadı sorulan ünlü: fizikçi, matematikçi, astronom
+HÖLDERLİN | Yazar Friedrich ... | Soyadı sorulan ünlü: yazar, şair, filozof
+HİGGS | Fizikçi Peter ... | Soyadı sorulan ünlü: fizikçi
+IGLESİAS | Şarkıcı Enrique ... | Soyadı sorulan ünlü: şarkıcı, besteci, müzisyen
+IRVİNG | Yazar Washington ... | Soyadı sorulan ünlü: yazar, tarihçi
+JAMES | Yazar Henry ... | Soyadı sorulan ünlü: yazar
+JAMES | Yazar William ... | Soyadı sorulan ünlü: yazar, filozof
+JASO | Yazar Francisco ... | Soyadı sorulan ünlü: yazar
+JASPERS | Yazar Karl ... | Soyadı sorulan ünlü: yazar, filozof
+JELİNEK | Yazar Elfriede ... | Soyadı sorulan ünlü: yazar, şair
+JENSEN | Yazar Johannes ... | Soyadı sorulan ünlü: yazar, şair, heykeltıraş
+JOHNSON | Yazar Samuel ... | Soyadı sorulan ünlü: yazar, şair
+KANDİNSKY | Yazar Василий ... | Soyadı sorulan ünlü: yazar, ressam, heykeltıraş
+KAPİCA | Fizikçi Пётр ... | Soyadı sorulan ünlü: fizikçi
+KEATS | Yazar John ... | Soyadı sorulan ünlü: yazar, şair
+KHAN | Müzisyen Shah Rukh ... | Soyadı sorulan ünlü: müzisyen
+KHAN | Şarkıcı Salman ... | Soyadı sorulan ünlü: şarkıcı
+KHATAMİ | Yazar Muhammed ... | Soyadı sorulan ünlü: yazar
+KLEE | Ressam Paul ... | Soyadı sorulan ünlü: ressam
+KLİMT | Ressam Gustav ... | Soyadı sorulan ünlü: ressam
+KUNDERA | Yazar Milan ... | Soyadı sorulan ünlü: yazar, şair
+KİDMAN | Şarkıcı Nicole ... | Soyadı sorulan ünlü: şarkıcı, müzisyen
+KİNG | Yazar Stephen ... | Soyadı sorulan ünlü: yazar, film yönetmeni
+KİNG | Şarkıcı B. ... | Soyadı sorulan ünlü: şarkıcı, besteci, müzisyen
+KİRCHHOFF | Fizikçi Gustav ... | Soyadı sorulan ünlü: fizikçi, kimyager, matematikçi
+KİSSİNGER | Yazar Henry ... | Soyadı sorulan ünlü: yazar
+LABEOUF | Film yönetmeni Shia ... | Soyadı sorulan ünlü: film yönetmeni
+LAGRANGE | Yazar Joseph-Louis ... | Soyadı sorulan ünlü: yazar, fizikçi, matematikçi
+LAPLACE | Yazar Pierre-Simon ... | Soyadı sorulan ünlü: yazar, fizikçi, matematikçi
+LAUE | Fizikçi Max ... | Soyadı sorulan ünlü: fizikçi, matematikçi
+LAUTNER | Müzisyen Taylor ... | Soyadı sorulan ünlü: müzisyen
+LAVOİSİER | Yazar Antoine ... | Soyadı sorulan ünlü: yazar, fizikçi, kimyager
+LECLERC | Yazar Georges-Louis ... | Soyadı sorulan ünlü: yazar, fizikçi, matematikçi
+LEE | Yazar Harper ... | Soyadı sorulan ünlü: yazar, müzisyen
+LEM | Yazar Stanisław ... | Soyadı sorulan ünlü: yazar, şair, filozof
+LEOPARDİ | Yazar Giacomo ... | Soyadı sorulan ünlü: yazar, şair, filozof
+LERMONTOV | Yazar Mihail ... | Soyadı sorulan ünlü: yazar, şair, ressam
+LEVİ | Yazar Primo ... | Soyadı sorulan ünlü: yazar, şair, kimyager
+LOHAN | Şarkıcı Lindsay ... | Soyadı sorulan ünlü: şarkıcı, müzisyen
+LOMONOSOV | Yazar Mihail ... | Soyadı sorulan ünlü: yazar, şair, ressam
+LORENZ | Yazar Konrad ... | Soyadı sorulan ünlü: yazar, filozof
+LUCİANİ | Yazar Albino ... | Soyadı sorulan ünlü: yazar
+LYNCH | Yazar David ... | Soyadı sorulan ünlü: yazar, şarkıcı, besteci
+Lİ | Yazar Jet ... | Soyadı sorulan ünlü: yazar, film yönetmeni
+LİNDGREN | Yazar Astrid ... | Soyadı sorulan ünlü: yazar
+LİPPMANN | Fizikçi Gabriel ... | Soyadı sorulan ünlü: fizikçi
+MACH | Fizikçi Ernst ... | Soyadı sorulan ünlü: fizikçi, filozof
+MAKEBA | Şarkıcı Miriam ... | Soyadı sorulan ünlü: şarkıcı, besteci, müzisyen
+MANET | Ressam Édouard ... | Soyadı sorulan ünlü: ressam
+MANSON | Müzisyen Charles ... | Soyadı sorulan ünlü: müzisyen
+MANSON | Şarkıcı Marilyn ... | Soyadı sorulan ünlü: şarkıcı, besteci, müzisyen
+MAZZİNİ | Yazar Giuseppe ... | Soyadı sorulan ünlü: yazar, filozof
+MCCARTNEY | Şarkıcı Paul ... | Soyadı sorulan ünlü: şarkıcı, besteci, ressam
+MCLUHAN | Yazar Marshall ... | Soyadı sorulan ünlü: yazar, filozof
+MEAD | Yazar Margaret ... | Soyadı sorulan ünlü: yazar, şair, film yönetmeni
+MECHNİKOV | Kimyager Илья ... | Soyadı sorulan ünlü: kimyager
+MELVİLLE | Yazar Herman ... | Soyadı sorulan ünlü: yazar, şair
+MENCHU | Yazar Rigoberta ... | Soyadı sorulan ünlü: yazar
+MERİSİ | Ressam Michelangelo ... | Soyadı sorulan ünlü: ressam
+MEİTNER | Fizikçi Lise ... | Soyadı sorulan ünlü: fizikçi, kimyager
+MODİANO | Yazar Patrick ... | Soyadı sorulan ünlü: yazar
+MONTALE | Şair Eugenio ... | Soyadı sorulan ünlü: şair
+MORE | Yazar Thomas ... | Soyadı sorulan ünlü: yazar, şair, filozof
+MOREİRA | Yazar Ronaldo ... | Soyadı sorulan ünlü: yazar, müzisyen, futbolcu
+MORRİCONE | Besteci Ennio ... | Soyadı sorulan ünlü: besteci, müzisyen
+MORRİSON | Yazar Toni ... | Soyadı sorulan ünlü: yazar, şair
+MUNCH | Ressam Edvard ... | Soyadı sorulan ünlü: ressam
+MUSEVENİ | Yazar Yoweri ... | Soyadı sorulan ünlü: yazar
+MÜLLER | Yazar Herta ... | Soyadı sorulan ünlü: yazar, şair
+MİCHAEL | Şarkıcı George ... | Soyadı sorulan ünlü: şarkıcı, besteci, müzisyen
+MİLLER | Yazar Henry ... | Soyadı sorulan ünlü: yazar, ressam
+MİSTRAL | Yazar Frédéric ... | Soyadı sorulan ünlü: yazar, şair
+MİSTRAL | Yazar Gabriela ... | Soyadı sorulan ünlü: yazar, şair
+MİTCHELL | Yazar Margaret ... | Soyadı sorulan ünlü: yazar
+NANSEN | Yazar Fridtjof ... | Soyadı sorulan ünlü: yazar
+NOETHER | Fizikçi Emmy ... | Soyadı sorulan ünlü: fizikçi, matematikçi
+NOLAN | Yazar Christopher ... | Soyadı sorulan ünlü: yazar, film yönetmeni
+NORRİS | Yazar Chuck ... | Soyadı sorulan ünlü: yazar
+NYERERE | Yazar Julius ... | Soyadı sorulan ünlü: yazar
+NİCHOLSON | Yazar John Joseph ... | Soyadı sorulan ünlü: yazar, film yönetmeni
+NİEMEYER | Yazar Oscar ... | Soyadı sorulan ünlü: yazar, mimar
+NİN | Yazar Anaïs ... | Soyadı sorulan ünlü: yazar
+OBAMA | Yazar Michelle ... | Soyadı sorulan ünlü: yazar
+OLİVEİRA | Şarkıcı Marjorie ... | Soyadı sorulan ünlü: şarkıcı
+PAGANİNİ | Besteci Niccolò ... | Soyadı sorulan ünlü: besteci
+PAVAROTTİ | Şarkıcı Luciano ... | Soyadı sorulan ünlü: şarkıcı
+PEGG | Yazar Simon ... | Soyadı sorulan ünlü: yazar
+PENROSE | Fizikçi Roger ... | Soyadı sorulan ünlü: fizikçi, matematikçi, astronom
+PERES | Yazar Shimon ... | Soyadı sorulan ünlü: yazar, şair
+PERRAULT | Yazar Charles ... | Soyadı sorulan ünlü: yazar, şair
+PLATH | Yazar Sylvia ... | Soyadı sorulan ünlü: yazar, şair
+POPE | Yazar Alexander ... | Soyadı sorulan ünlü: yazar, şair, filozof
+POPPER | Yazar Karl ... | Soyadı sorulan ünlü: yazar, matematikçi, filozof
+PORTER | Yazar William ... | Soyadı sorulan ünlü: yazar
+POUND | Yazar Ezra ... | Soyadı sorulan ünlü: yazar, şair, besteci
+POUSSİN | Ressam Nicolas ... | Soyadı sorulan ünlü: ressam
+POİTİER | Yazar Sidney ... | Soyadı sorulan ünlü: yazar, müzisyen, film yönetmeni
+PRATCHETT | Yazar Terry ... | Soyadı sorulan ünlü: yazar
+PRUDHOMME | Yazar Sully ... | Soyadı sorulan ünlü: yazar, şair, filozof
+PRİESTLEY | Yazar Joseph ... | Soyadı sorulan ünlü: yazar, fizikçi, kimyager
+PUCCİNİ | Besteci Giacomo ... | Soyadı sorulan ünlü: besteci
+PİCKFORD | Yazar Mary ... | Soyadı sorulan ünlü: yazar, film yönetmeni
+PİNCHERLE | Yazar Alberto ... | Soyadı sorulan ünlü: yazar
+PİNTER | Yazar Harold ... | Soyadı sorulan ünlü: yazar, şair, film yönetmeni
+PİSSARRO | Ressam Camille ... | Soyadı sorulan ünlü: ressam
+RABELAİS | Yazar François ... | Soyadı sorulan ünlü: yazar
+RACİNE | Yazar Jean ... | Soyadı sorulan ünlü: yazar, şair, tarihçi
+RAMSAY | Kimyager William ... | Soyadı sorulan ünlü: kimyager, tarihçi
+RAND | Yazar Ayn ... | Soyadı sorulan ünlü: yazar, filozof
+RAVEL | Besteci Maurice ... | Soyadı sorulan ünlü: besteci
+RAY | Yazar Satyajit ... | Soyadı sorulan ünlü: yazar, şair, besteci
+REDFORD | Film yönetmeni Robert ... | Soyadı sorulan ünlü: film yönetmeni
+REİNER | Yazar Carl ... | Soyadı sorulan ünlü: yazar, film yönetmeni
+ROLLAND | Yazar Romain ... | Soyadı sorulan ünlü: yazar, müzisyen, tarihçi
+ROSS | Şair Ronald ... | Soyadı sorulan ünlü: şair, matematikçi
+ROSSUM | Şarkıcı Emmanuelle ... | Soyadı sorulan ünlü: şarkıcı
+ROSSİNİ | Besteci Gioacchino ... | Soyadı sorulan ünlü: besteci
+ROUHANİ | Yazar Hasan ... | Soyadı sorulan ünlü: yazar
+ROY | Yazar Arundhati ... | Soyadı sorulan ünlü: yazar
+RUSHDİE | Yazar Salman ... | Soyadı sorulan ünlü: yazar
+RUSKİN | Yazar John ... | Soyadı sorulan ünlü: yazar, şair, ressam
+RUTTE | Tarihçi Mark ... | Soyadı sorulan ünlü: tarihçi
+RİCARDO | Yazar David ... | Soyadı sorulan ünlü: yazar, filozof
+RİCE | Yazar Condoleezza ... | Soyadı sorulan ünlü: yazar
+RİCKMAN | Yazar Alan ... | Soyadı sorulan ünlü: yazar, müzisyen, film yönetmeni
+RİMBAUD | Yazar Arthur ... | Soyadı sorulan ünlü: yazar, şair
+RİTCHİE | Yazar Dennis ... | Soyadı sorulan ünlü: yazar, matematikçi
+SACHS | Yazar Nelly ... | Soyadı sorulan ünlü: yazar, şair
+SAHAROV | Fizikçi Andrei ... | Soyadı sorulan ünlü: fizikçi
+SARAMAGO | Yazar José ... | Soyadı sorulan ünlü: yazar, şair
+SARKİSİAN | Şarkıcı Cheryl ... | Soyadı sorulan ünlü: şarkıcı, besteci, müzisyen
+SCHMİDT | Yazar Helmut ... | Soyadı sorulan ünlü: yazar, müzisyen
+SCHUMANN | Yazar Robert ... | Soyadı sorulan ünlü: yazar, besteci
+SCOTT | Film yönetmeni Ridley ... | Soyadı sorulan ünlü: film yönetmeni
+SCOTT | Yazar Walter ... | Soyadı sorulan ünlü: yazar, şair, tarihçi
+SEİFERT | Yazar Jaroslav ... | Soyadı sorulan ünlü: yazar, şair
+SHAKUR | Şair Tupac ... | Soyadı sorulan ünlü: şair
+SHANKAR | Şarkıcı Ravi ... | Soyadı sorulan ünlü: şarkıcı, besteci, müzisyen
+SHEERAN | Şarkıcı Edward ... | Soyadı sorulan ünlü: şarkıcı, besteci, müzisyen
+SHEİNBAUM | Fizikçi Claudia ... | Soyadı sorulan ünlü: fizikçi
+SHOCKLEY | Fizikçi William ... | Soyadı sorulan ünlü: fizikçi
+SMETANA | Besteci Bedřich ... | Soyadı sorulan ünlü: besteci, müzisyen
+SONTAG | Yazar Susan ... | Soyadı sorulan ünlü: yazar, film yönetmeni, filozof
+SOROS | Yazar George ... | Soyadı sorulan ünlü: yazar, filozof
+SPENCER | Yazar Herbert ... | Soyadı sorulan ünlü: yazar, filozof
+SPENGLER | Yazar Oswald ... | Soyadı sorulan ünlü: yazar, matematikçi, filozof
+SPİTTELER | Yazar Carl ... | Soyadı sorulan ünlü: yazar, şair
+STALLONE | Film yönetmeni Sylvester ... | Soyadı sorulan ünlü: film yönetmeni
+STOKER | Yazar Abraham ... | Soyadı sorulan ünlü: yazar
+STRAUSS | Besteci Johann Baptist ... | Soyadı sorulan ünlü: besteci
+STRAUSS | Besteci Richard ... | Soyadı sorulan ünlü: besteci, müzisyen
+STRUTT | Fizikçi John ... | Soyadı sorulan ünlü: fizikçi, kimyager, matematikçi
+STUART | Yazar James ... | Soyadı sorulan ünlü: yazar, şair
+SİMON | Yazar Claude ... | Soyadı sorulan ünlü: yazar
+SİNCLAİR | Film yönetmeni Mark ... | Soyadı sorulan ünlü: film yönetmeni
+SİNGER | Yazar Isaac ... | Soyadı sorulan ünlü: yazar
+TARANTİNO | Yazar Quentin ... | Soyadı sorulan ünlü: yazar, müzisyen, film yönetmeni
+TARKOVSKİ | Film yönetmeni Andrei ... | Soyadı sorulan ünlü: film yönetmeni
+TASSO | Yazar Torquato ... | Soyadı sorulan ünlü: yazar, şair, tarihçi
+TENNYSON | Yazar Alfred ... | Soyadı sorulan ünlü: yazar, şair
+THOMPSON | Yazar Emma ... | Soyadı sorulan ünlü: yazar, film yönetmeni
+THOMSON | Yazar William ... | Soyadı sorulan ünlü: yazar, fizikçi, kimyager
+TRAVOLTA | Yazar John ... | Soyadı sorulan ünlü: yazar, şarkıcı, müzisyen
+TRUFFAUT | Film yönetmeni François ... | Soyadı sorulan ünlü: film yönetmeni
+TUDOR | Besteci Henry ... | Soyadı sorulan ünlü: besteci
+TUDOR | Yazar Edward ... | Soyadı sorulan ünlü: yazar
+UNAMUNO | Yazar Miguel ... | Soyadı sorulan ünlü: yazar, şair, filozof
+UNDSET | Yazar Sigrid ... | Soyadı sorulan ünlü: yazar, şair
+UPDİKE | Yazar John ... | Soyadı sorulan ünlü: yazar, şair
+VANBUREN | Yazar Martin ... | Soyadı sorulan ünlü: yazar
+VARGAS | Yazar Mario ... | Soyadı sorulan ünlü: yazar, film yönetmeni, filozof
+VECELLİO | Ressam Tiziano ... | Soyadı sorulan ünlü: ressam
+VERLAİNE | Yazar Paul ... | Soyadı sorulan ünlü: yazar, şair
+VERMEER | Ressam Johannes ... | Soyadı sorulan ünlü: ressam
+VESPUCCİ | Yazar Amerigo ... | Soyadı sorulan ünlü: yazar
+VOLTA | Fizikçi Alessandro ... | Soyadı sorulan ünlü: fizikçi, kimyager
+VONNEGUT | Yazar Kurt ... | Soyadı sorulan ünlü: yazar
+VİLLON | Yazar François ... | Soyadı sorulan ünlü: yazar, şair
+YOUNG | Müzisyen Thomas ... | Soyadı sorulan ünlü: müzisyen, fizikçi, astronom
+ZEEMAN | Fizikçi Pieter ... | Soyadı sorulan ünlü: fizikçi
+ZETAJONES | Şarkıcı Catherine ... | Soyadı sorulan ünlü: şarkıcı, müzisyen
+ŞEVÇENKO | Yazar Tarazjusz ... | Soyadı sorulan ünlü: yazar, şair, ressam

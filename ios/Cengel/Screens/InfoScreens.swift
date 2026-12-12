@@ -128,6 +128,10 @@ struct SettingsView: View {
                     Text("Çengel; tamamen ücretsiz, reklamsız ve internetsiz çalışan bir bulmaca oyunudur. Hesap, abonelik ya da satın alma yoktur. İlerlemeniz yalnızca bu cihazda saklanır.")
                         .font(Theme.serif(15))
                         .fixedSize(horizontal: false, vertical: true)
+                    Text("Soru kaynakları: elle yazılmış soru bankası; Türkçe Vikisözlük (tr.wiktionary.org, CC BY-SA 4.0) tanımlarından uyarlanan sözcük soruları; Wikidata (CC0) verilerinden üretilen coğrafya, ünlüler, eserler ve canlı türleri soruları.")
+                        .font(Theme.serif(13).italic())
+                        .foregroundStyle(Theme.inkSoft)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
                 .padding(16)
             }

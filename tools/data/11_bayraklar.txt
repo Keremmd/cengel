@@ -1,0 +1,147 @@
+# Ülke bayrakları (resimli sorular). Ülke adları Wikidata'dan (CC0).
+@kategori Resimli Sorular
+@zorluk 1
+ALMANYA | Bu bayrak hangi ülkenin? | Başkenti Berlin | 🇩🇪
+ARJANTİN | Bu bayrak hangi ülkenin? | Başkenti Buenos Aires | 🇦🇷
+BELÇİKA | Bu bayrak hangi ülkenin? | Başkenti Brüksel | 🇧🇪
+BREZİLYA | Bu bayrak hangi ülkenin? | Başkenti Brasilya | 🇧🇷
+DANİMARKA | Bu bayrak hangi ülkenin? | Başkenti Kopenhag | 🇩🇰
+FRANSA | Bu bayrak hangi ülkenin? | Başkenti Paris | 🇫🇷
+GÜRCİSTAN | Bu bayrak hangi ülkenin? | Başkenti Tiflis | 🇬🇪
+HİNDİSTAN | Bu bayrak hangi ülkenin? | Başkenti Yeni Delhi | 🇮🇳
+HOLLANDA | Bu bayrak hangi ülkenin? | Başkenti Amsterdam | 🇳🇱
+IRAK | Bu bayrak hangi ülkenin? | Başkenti Bağdat | 🇮🇶
+JAPONYA | Bu bayrak hangi ülkenin? | Başkenti Tokyo | 🇯🇵
+KANADA | Bu bayrak hangi ülkenin? | Başkenti Ottava | 🇨🇦
+KATAR | Bu bayrak hangi ülkenin? | Başkenti Doha | 🇶🇦
+KÜBA | Bu bayrak hangi ülkenin? | Başkenti Havana olan ada ülkesi | 🇨🇺
+KIBRIS | Bu bayrak hangi ülkenin? | Bir ülke | 🇨🇾
+LÜBNAN | Bu bayrak hangi ülkenin? | Başkenti Beyrut | 🇱🇧
+MEKSİKA | Bu bayrak hangi ülkenin? | Başkenti Meksiko | 🇲🇽
+MISIR | Bu bayrak hangi ülkenin? | Başkenti Kahire | 🇪🇬
+NORVEÇ | Bu bayrak hangi ülkenin? | Başkenti Oslo | 🇳🇴
+PAKİSTAN | Bu bayrak hangi ülkenin? | Başkenti İslamabad | 🇵🇰
+PERU | Bu bayrak hangi ülkenin? | Başkenti Lima | 🇵🇪
+POLONYA | Bu bayrak hangi ülkenin? | Başkenti Varşova | 🇵🇱
+PORTEKİZ | Bu bayrak hangi ülkenin? | Başkenti Lizbon | 🇵🇹
+ROMANYA | Bu bayrak hangi ülkenin? | Başkenti Bükreş | 🇷🇴
+RUSYA | Bu bayrak hangi ülkenin? | Başkenti Moskova | 🇷🇺
+SURİYE | Bu bayrak hangi ülkenin? | Başkenti Şam | 🇸🇾
+TÜRKİYE | Bu bayrak hangi ülkenin? | Bir ülke | 🇹🇷
+UKRAYNA | Bu bayrak hangi ülkenin? | Başkenti Kiev | 🇺🇦
+ÜRDÜN | Bu bayrak hangi ülkenin? | Başkenti Amman | 🇯🇴
+İRAN | Bu bayrak hangi ülkenin? | Başkenti Tahran | 🇮🇷
+İSPANYA | Bu bayrak hangi ülkenin? | Başkenti Madrit | 🇪🇸
+İSRAİL | Bu bayrak hangi ülkenin? | Bir ülke | 🇮🇱
+İSVEÇ | Bu bayrak hangi ülkenin? | Başkenti Stokholm | 🇸🇪
+İSVİÇRE | Bu bayrak hangi ülkenin? | Başkenti Bern | 🇨🇭
+İTALYA | Bu bayrak hangi ülkenin? | Başkenti Roma | 🇮🇹
+ŞİLİ | Bu bayrak hangi ülkenin? | Başkenti Santiago | 🇨🇱
+@zorluk 2
+ANDORRA | Bu bayrak hangi ülkenin? | Bir ülke | 🇦🇩
+ANGOLA | Bu bayrak hangi ülkenin? | Başkenti Luanda | 🇦🇴
+ARUBA | Bu bayrak hangi ülkenin? | Bir ülke | 🇦🇼
+AVUSTURYA | Bu bayrak hangi ülkenin? | Başkenti Viyana | 🇦🇹
+BAHAMALAR | Bu bayrak hangi ülkenin? | Bir ülke | 🇧🇸
+BAHREYN | Bu bayrak hangi ülkenin? | Başkenti Manama olan ada ülkesi | 🇧🇭
+BANGLADEŞ | Bu bayrak hangi ülkenin? | Bir ülke | 🇧🇩
+BARBADOS | Bu bayrak hangi ülkenin? | Bir ülke | 🇧🇧
+BELARUS | Bu bayrak hangi ülkenin? | Bir ülke | 🇧🇾
+BELİZE | Bu bayrak hangi ülkenin? | Bir ülke | 🇧🇿
+BENİN | Bu bayrak hangi ülkenin? | Bir ülke | 🇧🇯
+BOLİVYA | Bu bayrak hangi ülkenin? | Başkenti La Paz | 🇧🇴
+BOTSVANA | Bu bayrak hangi ülkenin? | Bir ülke | 🇧🇼
+BRUNEİ | Bu bayrak hangi ülkenin? | Bir ülke | 🇧🇳
+BURUNDİ | Bu bayrak hangi ülkenin? | Bir ülke | 🇧🇮
+BUTAN | Bu bayrak hangi ülkenin? | Bir ülke | 🇧🇹
+CEZAYİR | Bu bayrak hangi ülkenin? | Bir ülke | 🇩🇿
+CİBUTİ | Bu bayrak hangi ülkenin? | Bir ülke | 🇩🇯
+CURAÇAO | Bu bayrak hangi ülkenin? | Bir ülke | 🇨🇼
+DOMİNİKA | Bu bayrak hangi ülkenin? | Bir ülke | 🇩🇲
+EKVADOR | Bu bayrak hangi ülkenin? | Başkenti Kito | 🇪🇨
+ENDONEZYA | Bu bayrak hangi ülkenin? | Başkenti Cakarta | 🇮🇩
+ERİTRE | Bu bayrak hangi ülkenin? | Bir ülke | 🇪🇷
+ESTONYA | Bu bayrak hangi ülkenin? | Başkenti Tallinn | 🇪🇪
+ESVATİNİ | Bu bayrak hangi ülkenin? | Bir ülke | 🇸🇿
+ETİYOPYA | Bu bayrak hangi ülkenin? | Başkenti Addis Ababa | 🇪🇹
+FAS | Bu bayrak hangi ülkenin? | Başkenti Rabat | 🇲🇦
+FİJİ | Bu bayrak hangi ülkenin? | Bir ülke | 🇫🇯
+FİLİSTİN | Bu bayrak hangi ülkenin? | Bir ülke | 🇵🇸
+GABON | Bu bayrak hangi ülkenin? | Bir ülke | 🇬🇦
+GAMBİYA | Bu bayrak hangi ülkenin? | Bir ülke | 🇬🇲
+GANA | Bu bayrak hangi ülkenin? | Başkenti Akra | 🇬🇭
+GİNE | Bu bayrak hangi ülkenin? | Bir ülke | 🇬🇳
+GRENADA | Bu bayrak hangi ülkenin? | Bir ülke | 🇬🇩
+GUATEMALA | Bu bayrak hangi ülkenin? | Bir ülke | 🇬🇹
+GUYANA | Bu bayrak hangi ülkenin? | Bir ülke | 🇬🇾
+HAİTİ | Bu bayrak hangi ülkenin? | Bir ülke | 🇭🇹
+HONDURAS | Bu bayrak hangi ülkenin? | Bir ülke | 🇭🇳
+JAMAİKA | Bu bayrak hangi ülkenin? | Bir ülke | 🇯🇲
+KAMBOÇYA | Bu bayrak hangi ülkenin? | Bir ülke | 🇰🇭
+KAMERUN | Bu bayrak hangi ülkenin? | Bir ülke | 🇨🇲
+KARADAĞ | Bu bayrak hangi ülkenin? | Başkenti Podgoritsa olan Balkan ülkesi | 🇲🇪
+KENYA | Bu bayrak hangi ülkenin? | Başkenti Nairobi | 🇰🇪
+KİRİBATİ | Bu bayrak hangi ülkenin? | Bir ülke | 🇰🇮
+KOLOMBİYA | Bu bayrak hangi ülkenin? | Başkenti Bogota | 🇨🇴
+KOMORLAR | Bu bayrak hangi ülkenin? | Bir ülke | 🇰🇲
+KONGO | Bu bayrak hangi ülkenin? | Bir ülke | 🇨🇬
+KOSOVA | Bu bayrak hangi ülkenin? | Başkenti Priştine | 🇽🇰
+KUVEYT | Bu bayrak hangi ülkenin? | Bir ülke | 🇰🇼
+LAOS | Bu bayrak hangi ülkenin? | Başkenti Vientiane | 🇱🇦
+LESOTHO | Bu bayrak hangi ülkenin? | Bir ülke | 🇱🇸
+LETONYA | Bu bayrak hangi ülkenin? | Başkenti Riga | 🇱🇻
+LİBERYA | Bu bayrak hangi ülkenin? | Bir ülke | 🇱🇷
+LİBYA | Bu bayrak hangi ülkenin? | Başkenti Trablus | 🇱🇾
+LİTVANYA | Bu bayrak hangi ülkenin? | Başkenti Vilnius | 🇱🇹
+MALAVİ | Bu bayrak hangi ülkenin? | Bir ülke | 🇲🇼
+MALDİVLER | Bu bayrak hangi ülkenin? | Bir ülke | 🇲🇻
+MALEZYA | Bu bayrak hangi ülkenin? | Başkenti Kuala Lumpur | 🇲🇾
+MALİ | Bu bayrak hangi ülkenin? | Başkenti Bamako | 🇲🇱
+MALTA | Bu bayrak hangi ülkenin? | Bir ülke | 🇲🇹
+MAURİTİUS | Bu bayrak hangi ülkenin? | Bir ülke | 🇲🇺
+MOLDOVA | Bu bayrak hangi ülkenin? | Başkenti Kişinev | 🇲🇩
+MONAKO | Bu bayrak hangi ülkenin? | Bir ülke | 🇲🇨
+MORİTANYA | Bu bayrak hangi ülkenin? | Bir ülke | 🇲🇷
+MOZAMBİK | Bu bayrak hangi ülkenin? | Bir ülke | 🇲🇿
+MYANMAR | Bu bayrak hangi ülkenin? | Bir ülke | 🇲🇲
+NAMİBYA | Bu bayrak hangi ülkenin? | Bir ülke | 🇳🇦
+NAURU | Bu bayrak hangi ülkenin? | Bir ülke | 🇳🇷
+NEPAL | Bu bayrak hangi ülkenin? | Başkenti Katmandu | 🇳🇵
+NİJER | Bu bayrak hangi ülkenin? | Başkenti Niyamey | 🇳🇪
+NİJERYA | Bu bayrak hangi ülkenin? | Başkenti Abuja | 🇳🇬
+NİKARAGUA | Bu bayrak hangi ülkenin? | Bir ülke | 🇳🇮
+NİUE | Bu bayrak hangi ülkenin? | Bir ülke | 🇳🇺
+PALAU | Bu bayrak hangi ülkenin? | Bir ülke | 🇵🇼
+PANAMA | Bu bayrak hangi ülkenin? | Bir ülke | 🇵🇦
+PARAGUAY | Bu bayrak hangi ülkenin? | Başkenti Asunción | 🇵🇾
+RUANDA | Bu bayrak hangi ülkenin? | Başkenti Kigali | 🇷🇼
+SAMOA | Bu bayrak hangi ülkenin? | Bir ülke | 🇼🇸
+SENEGAL | Bu bayrak hangi ülkenin? | Başkenti Dakar | 🇸🇳
+SEYŞELLER | Bu bayrak hangi ülkenin? | Bir ülke | 🇸🇨
+SİNGAPUR | Bu bayrak hangi ülkenin? | Bir ülke | 🇸🇬
+SLOVAKYA | Bu bayrak hangi ülkenin? | Bir ülke | 🇸🇰
+SLOVENYA | Bu bayrak hangi ülkenin? | Başkenti Lublyana | 🇸🇮
+SOMALİ | Bu bayrak hangi ülkenin? | Başkenti Mogadişu | 🇸🇴
+SUDAN | Bu bayrak hangi ülkenin? | Başkenti Hartum | 🇸🇩
+SURİNAM | Bu bayrak hangi ülkenin? | Bir ülke | 🇸🇷
+SIRBİSTAN | Bu bayrak hangi ülkenin? | Başkenti Belgrat | 🇷🇸
+TANZANYA | Bu bayrak hangi ülkenin? | Bir ülke | 🇹🇿
+TAYLAND | Bu bayrak hangi ülkenin? | Başkenti Bangkok | 🇹🇭
+TOGO | Bu bayrak hangi ülkenin? | Bir ülke | 🇹🇬
+TONGA | Bu bayrak hangi ülkenin? | Bir ülke | 🇹🇴
+TUNUS | Bu bayrak hangi ülkenin? | Bir ülke | 🇹🇳
+TUVALU | Bu bayrak hangi ülkenin? | Bir ülke | 🇹🇻
+UGANDA | Bu bayrak hangi ülkenin? | Başkenti Kampala | 🇺🇬
+UMMAN | Bu bayrak hangi ülkenin? | Başkenti Maskat | 🇴🇲
+URUGUAY | Bu bayrak hangi ülkenin? | Başkenti Montevideo | 🇺🇾
+VANUATU | Bu bayrak hangi ülkenin? | Bir ülke | 🇻🇺
+VATİKAN | Bu bayrak hangi ülkenin? | Bir ülke | 🇻🇦
+VENEZUELA | Bu bayrak hangi ülkenin? | Başkenti Karakas | 🇻🇪
+VİETNAM | Bu bayrak hangi ülkenin? | Başkenti Hanoy | 🇻🇳
+YEMEN | Bu bayrak hangi ülkenin? | Başkenti Sana | 🇾🇪
+ZAMBİYA | Bu bayrak hangi ülkenin? | Başkenti Lusaka | 🇿🇲
+ZİMBABVE | Bu bayrak hangi ülkenin? | Başkenti Harare | 🇿🇼
+ÇAD | Bu bayrak hangi ülkenin? | Başkenti Encamena | 🇹🇩
+ÇEKYA | Bu bayrak hangi ülkenin? | Bir ülke | 🇨🇿
+İRLANDA | Bu bayrak hangi ülkenin? | Başkenti Dublin olan ada ülkesi | 🇮🇪
+İZLANDA | Bu bayrak hangi ülkenin? | Başkenti Reykjavik olan ada ülkesi | 🇮🇸

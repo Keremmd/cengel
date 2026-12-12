@@ -1,0 +1,1 @@
+SELECT DISTINCT ?t ?tl WHERE { ?t wdt:P171+ wd:Q127282. ?t rdfs:label ?tl FILTER(lang(?tl)="tr") ?t wikibase:sitelinks ?sl FILTER(?sl > 8) }

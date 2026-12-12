@@ -1,0 +1,2 @@
+SELECT ?m ?mLabel ?kLabel ?sl WHERE { ?m wdt:P31 wd:Q4022; wdt:P17 ?k; wikibase:sitelinks ?sl. FILTER(?sl > 40)
+ ?m rdfs:label ?mLabel FILTER(lang(?mLabel)="tr") ?k rdfs:label ?kLabel FILTER(lang(?kLabel)="tr") }

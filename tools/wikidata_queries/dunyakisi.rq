@@ -1,0 +1,2 @@
+SELECT DISTINCT ?p ?givenLabel ?familyLabel ?occLabel ?sl WHERE { ?p wdt:P31 wd:Q5; wikibase:sitelinks ?sl. FILTER(?sl > 110)
+ ?p wdt:P735 ?given; wdt:P734 ?family; wdt:P106 ?occ. SERVICE wikibase:label { bd:serviceParam wikibase:language "tr". } }

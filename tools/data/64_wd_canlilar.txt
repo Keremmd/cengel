@@ -1,0 +1,481 @@
+# Hayvan ve bitki türleri
+# Kaynak: Wikidata (CC0) — otomatik üretildi, elle düzenlemeyin
+@kategori Doğa ve Hayvanlar
+@zorluk 3
+AA | Bir bitki
+ACAİÜZÜMÜ | Bir bitki | Türkçe adı iki sözcükten oluşur
+ACIBALIK | Bir balık türü | Türkçe adı iki sözcükten oluşur
+ACIÇİĞDEM | Bir bitki | Türkçe adı iki sözcükten oluşur
+ADADOĞANI | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+ADAMOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+ADASOĞANI | Bir bitki | Türkçe adı iki sözcükten oluşur
+ADİCEVİZ | Bir bitki | Türkçe adı iki sözcükten oluşur
+ADİFINDIK | Bir bitki | Türkçe adı iki sözcükten oluşur
+ADİKOBRA | Bir sürüngen | Türkçe adı iki sözcükten oluşur
+ADİŞİMŞİR | Bir bitki | Türkçe adı iki sözcükten oluşur
+AFŞAROTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+AKBALIK | Bir balık türü | Türkçe adı iki sözcükten oluşur
+AKDUT | Bir bitki | Türkçe adı iki sözcükten oluşur
+AKGÖZ | Bir kuş türü
+AKKAŞIKÇI | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+AKKUMKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+AKMARTI | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+AKMEŞE | Bir bitki | Türkçe adı iki sözcükten oluşur
+AKPELİKAN | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+AKSÖĞÜT | Bir bitki | Türkçe adı iki sözcükten oluşur
+AKTURNA | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+AKZAMBAK | Bir bitki | Türkçe adı iki sözcükten oluşur
+AKÇAAĞAÇ | Bir bitki
+AKÇAYLAK | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+AKÇÖPLEME | Bir bitki | Türkçe adı iki sözcükten oluşur
+ALADOĞAN | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+ALTINGÖZ | Bir kuş türü
+ALTINKEDİ | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+ALTINKÖK | Bir bitki | Türkçe adı iki sözcükten oluşur
+AMURPARSI | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+ANANAS | Bir bitki
+ANDGEYİĞİ | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+ANDKEDİSİ | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+ANGELİCA | Bir bitki
+ANGUT | Bir kuş türü
+ANÇOUS | Bir balık türü
+ARA | Bir kuş türü
+ARAPKURDU | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+ARAPPARSI | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+ARI | Bir böcek türü
+ARIKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+ARIŞAHİNİ | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+ARMADİLLO | Bir memeli hayvan
+ARPA | Bir bitki
+ASLAN | Bir memeli hayvan
+ASLANAĞZI | Bir bitki
+ASMABİTİ | Bir böcek türü | Türkçe adı iki sözcükten oluşur
+AVOKADO | Bir bitki
+AYAY | Bir memeli hayvan
+AYBALIĞI | Bir balık türü | Türkçe adı iki sözcükten oluşur
+AYI | Bir memeli hayvan
+AYIGİLLER | Bir memeli hayvan
+AYIÜZÜMÜ | Bir bitki | Türkçe adı iki sözcükten oluşur
+AYÇİÇEĞİ | Bir bitki
+AĞAÇKAKAN | Bir kuş türü
+BALDIRAN | Bir bitki
+BALİNALAR | Bir memeli hayvan
+BATAĞAN | Bir kuş türü
+BAYAĞIFOK | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+BAYKUŞ | Bir kuş türü
+BETA | Bir balık türü
+BEZELYE | Bir bitki
+BEÇTAVUĞU | Bir kuş türü
+BOZAYI | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+BOZDOĞAN | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+BOZFOK | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+BOZKAZ | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+BOZSÖĞÜT | Bir bitki | Türkçe adı iki sözcükten oluşur
+BOZSİNCAP | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+BOZTİLKİ | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+BOZYUNUS | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+BOZÇAYLAK | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+BOZÇIVGIN | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+BOZÜVEYİK | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+BUKALEMUN | Bir sürüngen
+BURÇAK | Bir bitki
+BUZULKUŞU | Bir kuş türü
+BÖRÜLCE | Bir bitki
+BÜLBÜL | Bir kuş türü
+BÜLBÜLOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+BÜVE | Bir böcek türü
+BÜYÜKKUDU | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+BİBER | Bir bitki
+BİT | Bir böcek türü
+BİZON | Bir memeli hayvan
+CAMGÜZELİ | Bir bitki | Türkçe adı iki sözcükten oluşur
+CEVİZ | Bir bitki
+CEYLAN | Bir memeli hayvan
+CIRBOĞA | Bir memeli hayvan
+CÜCELORİ | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+CÜCESÖĞÜT | Bir bitki | Türkçe adı iki sözcükten oluşur
+CÜCETİLKİ | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+CÜCEVATOZ | Bir balık türü | Türkçe adı iki sözcükten oluşur
+CİĞEROTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+DALAKOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+DALAĞAN | Bir bitki
+DALLIDARI | Bir bitki | Türkçe adı iki sözcükten oluşur
+DAMA | Bir memeli hayvan
+DAVARBAŞ | Bir balık türü
+DAĞKEÇİSİ | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+DAĞTAPİRİ | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+DENİZATI | Bir balık türü
+DENİZFİLİ | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+DEREKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+DEVE | Bir memeli hayvan
+DEVEKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+DEVMUNÇAK | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+DEVPANDA | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+DOMATES | Bir bitki
+DOMUZ | Bir memeli hayvan
+DORUVAŞAK | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+DOĞAN | Bir kuş türü
+DRAÇENA | Bir bitki
+DUT | Bir bitki
+DİNOZOR | Bir sürüngen
+DİŞBUDAK | Bir bitki
+ETÇİLLER | Bir memeli hayvan
+EVCİLYAK | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+EVFARESİ | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+EVYILANI | Bir sürüngen | Türkçe adı iki sözcükten oluşur
+EĞRİGAGA | Bir kuş türü
+EŞEK | Bir memeli hayvan
+EŞEKOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+EŞKİNA | Bir balık türü
+FAREKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+FINDIK | Bir bitki
+FLAMİNGO | Bir kuş türü
+FİL | Bir memeli hayvan
+FİLFARESİ | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+FİLKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+FİĞ | Bir bitki
+GELİNCİK | Bir memeli hayvan
+GERGEDAN | Bir memeli hayvan
+GERMEŞO | Bir bitki
+GEUM | Bir bitki
+GEYİK | Bir memeli hayvan
+GOBİAYISI | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+GORİL | Bir memeli hayvan
+GRANYÖZ | Bir balık türü
+GRİBALİNA | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+GRİKARGA | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+GRİKEDİ | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+GÖKBALİNA | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+GÖKGERDAN | Bir kuş türü
+GÖKKUZGUN | Bir kuş türü
+GÖKÇENODİ | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+GÖLEVEZ | Bir bitki
+GÖLSOĞANI | Bir bitki | Türkçe adı iki sözcükten oluşur
+GÖLÖRDEĞİ | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+GÖRDEK | Bir balık türü
+GÖÇEBELER | Bir böcek türü
+GÜL | Bir bitki
+GÜMÜŞPİKA | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+GÜMÜŞÇÜN | Bir böcek türü
+GÜNBALIĞI | Bir balık türü | Türkçe adı iki sözcükten oluşur
+GÜNEŞGÜLÜ | Bir bitki
+GÜRGEN | Bir bitki
+GÜVE | Bir böcek türü
+GÜVERCİN | Bir kuş türü
+HAMSTER | Bir memeli hayvan
+HANIMELİ | Bir bitki
+HASIROTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+HAVACIVA | Bir bitki
+HAVLICAN | Bir bitki
+HAYIT | Bir bitki
+HAŞHAŞ | Bir bitki
+HOMO | Bir memeli hayvan
+HUŞ | Bir bitki
+HÜNNAP | Bir bitki
+HİNDİ | Bir kuş türü
+HİNDİETİ | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+HİNTKAZI | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+HİNTKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+HİNTPARSI | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+ILGIN | Bir bitki
+IRİS | Bir bitki
+ISIRGAN | Bir bitki
+ITIR | Bir bitki
+JAGUAR | Bir memeli hayvan
+KABAK | Bir bitki
+KAKIM | Bir memeli hayvan
+KALANŞO | Bir bitki
+KAMIŞ | Bir bitki
+KANARYA | Bir kuş türü
+KANSÜLÜNÜ | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+KAPLAN | Bir memeli hayvan
+KARAAĞAÇ | Bir bitki
+KARACEVİZ | Bir bitki | Türkçe adı iki sözcükten oluşur
+KARADOĞAN | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+KARAKUĞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+KARALORİ | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+KARAMAKİ | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+KARANFİL | Bir bitki
+KARAÇALI | Bir bitki
+KARGI | Bir bitki
+KARINCA | Bir böcek türü
+KARKAZI | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+KARPARSI | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+KARTAL | Bir kuş türü
+KARTAVUĞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+KARTOPU | Bir bitki
+KARÇİÇEĞİ | Bir bitki | Türkçe adı iki sözcükten oluşur
+KASAPKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+KASIKBİTİ | Bir böcek türü | Türkçe adı iki sözcükten oluşur
+KATIR | Bir memeli hayvan
+KAYACIK | Bir bitki
+KAYIN | Bir bitki
+KAZ | Bir kuş türü
+KAZSILAR | Bir kuş türü
+KAŞIKOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+KAŞIKÇI | Bir kuş türü
+KEDİOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+KELBALIK | Bir balık türü | Türkçe adı iki sözcükten oluşur
+KELKARTAL | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+KEREVİZ | Bir bitki
+KESTANE | Bir bitki
+KETEN | Bir bitki
+KETENKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+KEÇİ | Bir memeli hayvan
+KILIÇGAGA | Bir kuş türü
+KILKUYRUK | Bir kuş türü
+KINA | Bir bitki
+KINAKINA | Bir bitki
+KIRDOĞANI | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+KIRKURDU | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+KIRLANGIÇ | Bir kuş türü
+KIRYARASA | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+KIZILAĞAÇ | Bir bitki
+KIZILCIK | Bir bitki
+KIZILGÖZ | Bir balık türü
+KIZILKURT | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+KIZKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+KIŞSOĞANI | Bir bitki | Türkçe adı iki sözcükten oluşur
+KOBAY | Bir memeli hayvan
+KOCABAŞ | Bir kuş türü
+KOCAYEMİŞ | Bir bitki
+KOKAAĞACI | Bir bitki | Türkçe adı iki sözcükten oluşur
+KOKARAĞAÇ | Bir bitki | Türkçe adı iki sözcükten oluşur
+KOYUN | Bir memeli hayvan
+KOYUNGÖZÜ | Bir bitki
+KRALKOBRA | Bir sürüngen | Türkçe adı iki sözcükten oluşur
+KRALOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+KUMKEDİSİ | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+KUMÇANI | Bir bitki
+KUNDUZ | Bir memeli hayvan
+KURT | Bir memeli hayvan
+KURTBAĞRI | Bir bitki
+KURTBOĞAN | Bir bitki
+KUĞU | Bir kuş türü
+KUŞ | Bir sürüngen
+KUŞKONMAZ | Bir bitki
+KUŞOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+KUŞPİRESİ | Bir böcek türü | Türkçe adı iki sözcükten oluşur
+KUŞİĞDESİ | Bir bitki | Türkçe adı iki sözcükten oluşur
+KÜELA | Bir kuş türü
+KÜÇÜKKUĞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+KÜÇÜKLORİ | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+KÜÇÜKNODİ | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+KİRPİ | Bir memeli hayvan
+KİRPİOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+KİŞNİŞ | Bir bitki
+LALE | Bir bitki
+LALEAĞACI | Bir bitki | Türkçe adı iki sözcükten oluşur
+LAMA | Bir memeli hayvan
+LEVREK | Bir balık türü
+LEYLAK | Bir bitki
+LEÇVE | Bir memeli hayvan
+LOTUS | Bir bitki
+LÜFER | Bir balık türü
+LİMANDA | Bir balık türü
+LİRKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+LİZA | Bir balık türü
+LİÇİ | Bir bitki
+MARA | Bir memeli hayvan
+MARTI | Bir kuş türü
+MARUL | Bir bitki
+MAVİKUŞ | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+MAVİLORİ | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+MAVİÇİNTE | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+MAYDANOZ | Bir bitki
+MEDİNA | Bir böcek türü
+MELEZDEVE | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+MENEKŞE | Bir bitki
+MENENGİÇ | Bir bitki
+MEİLONG | Bir sürüngen | Türkçe adı iki sözcükten oluşur
+MEŞE | Bir bitki
+MISIR | Bir bitki
+MISIRKAZI | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+MIĞRI | Bir balık türü
+MORDUT | Bir bitki | Türkçe adı iki sözcükten oluşur
+MORKARGA | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+MORS | Bir memeli hayvan
+MORİNA | Bir balık türü
+MUMÇİÇEĞİ | Bir bitki | Türkçe adı iki sözcükten oluşur
+MUNÇAK | Bir memeli hayvan
+MUSA | Bir bitki
+MÜGE | Bir bitki
+MÜRDÜMÜK | Bir bitki
+MÜRVER | Bir bitki
+NANE | Bir bitki
+NAR | Bir bitki
+OKALİPTÜS | Bir bitki
+OKYILANI | Bir sürüngen | Türkçe adı iki sözcükten oluşur
+ORKİDE | Bir bitki
+ORMANGÜLÜ | Bir bitki
+ORTANCA | Bir bitki
+OYAAĞACI | Bir bitki | Türkçe adı iki sözcükten oluşur
+PALMİYE | Bir bitki
+PAMUK | Bir bitki
+PANCAR | Bir bitki
+PAO | Bir balık türü
+PAPAYA | Bir bitki
+PAPAĞAN | Bir kuş türü
+PARİS | Bir bitki
+PASLIKEDİ | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+PATATES | Bir bitki
+PATLICAN | Bir bitki
+PELİKAN | Bir kuş türü
+PENGUEN | Bir kuş türü
+PITRAK | Bir bitki
+PORSUK | Bir memeli hayvan
+PUFLAKAZI | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+PUMA | Bir memeli hayvan
+PİPER | Bir bitki
+PİRE | Bir böcek türü
+PİREOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+RAKUN | Bir memeli hayvan
+REGİNA | Bir sürüngen
+RENGEYİĞİ | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+RUSKURDU | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+RİTA | Bir balık türü
+SAKAKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+SAKIZOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+SAKİ | Bir memeli hayvan
+SAPLIMEŞE | Bir bitki | Türkçe adı iki sözcükten oluşur
+SARDALYA | Bir balık türü
+SARIASMA | Bir kuş türü
+SARIBACAK | Bir kuş türü
+SARIMSAK | Bir bitki
+SARISABIR | Bir bitki
+SARISOĞAN | Bir bitki | Türkçe adı iki sözcükten oluşur
+SARIYILAN | Bir sürüngen | Türkçe adı iki sözcükten oluşur
+SAZAN | Bir balık türü
+SAZTAVUĞU | Bir kuş türü
+SAÇBİTİ | Bir böcek türü | Türkçe adı iki sözcükten oluşur
+SAÇLIMEŞE | Bir bitki | Türkçe adı iki sözcükten oluşur
+SERÇE | Bir kuş türü
+SIĞIN | Bir memeli hayvan
+SIĞIRCIK | Bir kuş türü
+SIĞIRLAR | Bir memeli hayvan
+SOYA | Bir bitki
+SOĞAN | Bir bitki
+SUAYGIRI | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+SUBİBERİ | Bir bitki | Türkçe adı iki sözcükten oluşur
+SUGEYİĞİ | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+SUKISKISI | Bir bitki | Türkçe adı iki sözcükten oluşur
+SUNA | Bir kuş türü
+SUSAM | Bir bitki
+SUYONCASI | Bir bitki | Türkçe adı iki sözcükten oluşur
+SUÇARKI | Bir bitki | Türkçe adı iki sözcükten oluşur
+SUÇULLUĞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+SÖĞÜT | Bir bitki
+SÜLÜN | Bir kuş türü
+SÜMBÜL | Bir bitki
+SÜSLÜLORİ | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+SÜTBALIĞI | Bir balık türü | Türkçe adı iki sözcükten oluşur
+SÜTLABİ | Bir kuş türü
+SİNCAP | Bir memeli hayvan
+SİNEKKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+TAHTALI | Bir kuş türü
+TAO | Bir kuş türü
+TARAKDİŞ | Bir kuş türü
+TARLAKAZI | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+TARLAKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+TATARCIK | Bir böcek türü
+TAVUK | Bir kuş türü
+TAVUSKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+TAVŞAN | Bir memeli hayvan
+TAVŞANCIL | Bir kuş türü
+TAŞKESEN | Bir bitki
+TAŞKIZILI | Bir kuş türü
+TAŞKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+TELMAVİŞ | Bir bitki | Türkçe adı iki sözcükten oluşur
+TEMBELAYI | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+TERZİKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+TIRTAK | Bir memeli hayvan
+TOR | Bir balık türü
+TOY | Bir kuş türü
+TURAÇ | Bir kuş türü
+TURNA | Bir balık türü
+TURP | Bir bitki
+TÜYLÜMEŞE | Bir bitki | Türkçe adı iki sözcükten oluşur
+TİBETATI | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+TİKAĞACI | Bir bitki | Türkçe adı iki sözcükten oluşur
+TİMSAHLAR | Bir sürüngen
+ULUDOĞAN | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+UMA | Bir sürüngen
+UNKURDU | Bir böcek türü | Türkçe adı iki sözcükten oluşur
+UZUNBİBER | Bir bitki | Türkçe adı iki sözcükten oluşur
+VANYILANI | Bir sürüngen | Türkçe adı iki sözcükten oluşur
+VAŞAK | Bir memeli hayvan
+YABANATI | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+YAKIOTU | Bir bitki
+YARASA | Bir memeli hayvan
+YASEMİN | Bir bitki
+YAVŞANOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+YAZÖRDEĞİ | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+YERELMASI | Bir bitki
+YEŞİLBAŞ | Bir kuş türü
+YILANBAŞ | Bir balık türü
+YOLA | Bir böcek türü
+YONCA | Bir bitki
+YOSUNKAZI | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+YOĞURTOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+YUSUFÇUK | Bir böcek türü
+Yİ | Bir sürüngen
+ZAMBAK | Bir bitki
+ZEBRA | Bir memeli hayvan
+ZENCEFİL | Bir bitki
+ZERDEÇAL | Bir bitki
+ZEUS | Bir balık türü
+ZEYTİN | Bir bitki
+ZÜFAOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+ZÜRAFA | Bir memeli hayvan
+ÇAKAL | Bir memeli hayvan
+ÇAKŞIR | Bir bitki
+ÇALIKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+ÇAMUKA | Bir balık türü
+ÇAMURCUN | Bir kuş türü
+ÇANÇİÇEĞİ | Bir bitki | Türkçe adı iki sözcükten oluşur
+ÇAVDAR | Bir bitki
+ÇAY | Bir bitki
+ÇAYGİLLER | Bir bitki
+ÇAÇA | Bir balık türü
+ÇEKİRGE | Bir böcek türü
+ÇIKRIKÇIN | Bir kuş türü
+ÇINAR | Bir bitki
+ÇIĞLIKÇIL | Bir kuş türü
+ÇOTİRA | Bir balık türü
+ÇULHAKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+ÇÖLKOŞARI | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+ÇÖPLEME | Bir bitki
+ÇÖREKOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+ÇÖVENOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+ÇÜTRE | Bir kuş türü
+ÇİLKEKLİK | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+ÇİNKAZI | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+ÇİNOTKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+ÇİPURA | Bir balık türü
+ÇİRU | Bir memeli hayvan
+ÇİRİŞOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+ÇİTA | Bir memeli hayvan
+ÇİTLEMBİK | Bir bitki
+ÇİVİTOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+ÇİĞDECİ | Bir kuş türü
+ÇİĞDEM | Bir bitki
+ÖKSEOTU | Bir bitki | Türkçe adı iki sözcükten oluşur
+ÖTÜCÜKUĞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+ÖĞREKOTU | Bir bitki
+ÜRKEKLİK | Bir kuş türü
+ÜVEYİK | Bir kuş türü
+ÜVEZ | Bir bitki
+ÜZERLİK | Bir bitki
+İNCİRKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+İNEKKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+İRANPARSI | Bir memeli hayvan | Türkçe adı iki sözcükten oluşur
+İSHAKKUŞU | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+İSLİDOĞAN | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+İĞDE | Bir bitki
+ŞAHKARTAL | Bir kuş türü | Türkçe adı iki sözcükten oluşur
+ŞAHİN | Bir kuş türü
+ŞAHİNLER | Bir kuş türü
+ŞAKAYIK | Bir bitki
+ŞEBEK | Bir memeli hayvan
+ŞEMPANZE | Bir memeli hayvan
+ŞİMŞİR | Bir bitki

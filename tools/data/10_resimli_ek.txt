@@ -1,0 +1,223 @@
+# Ek resimli sorular. Emoji adları Unicode CLDR Türkçe açıklamalarından derlendi, sorular elle yazıldı.
+@kategori Resimli Sorular
+@zorluk 1
+KAFATASI | Bunun adı nedir? | Beyni koruyan kemik | 💀
+DEV | Bu masal varlığı nedir? | Kocaman yaratık | 👹
+ÇARPIŞMA | Bu çizgi roman işareti neyi anlatır? | Bum! | 💥
+DELİK | Bunun adı nedir? | Dar açıklık | 🕳️
+PAZI | Bu kas hangisidir? | Kolun ön kası | 💪
+BACAK | Bu uzuv hangisidir? | Kalçadan ayağa uzanır | 🦵
+KALP | Bu organ hangisidir? | Kan pompalar | 🫀
+AKCİĞER | Bu organ hangisidir? | Solunum organı | 🫁
+GÖZ | Bu organ hangisidir? | Görme organı | 👁️
+DİL | Bu organ hangisidir? | Tat alma organı | 👅
+AĞIZ | Bunun adı nedir? | Dudakların çevrelediği | 👄
+ÇOCUK | Bu kimdir? | Küçük yaştaki insan | 🧒
+ERKEK | Bu kimdir? | Yetişkin adam | 👨
+KADIN | Bu kimdir? | Erişkin dişi insan | 👩
+ÖĞRENCİ | Bu kişinin durumu nedir? | Talebe | 🧑‍🎓
+HAKİM | Bu kişinin mesleği nedir? | Yargıç | 🧑‍⚖️
+TAMİRCİ | Bu kişinin mesleği nedir? | Onaran usta | 🧑‍🔧
+ŞARKICI | Bu kişinin mesleği nedir? | Sahnede söyler | 🧑‍🎤
+PİLOT | Bu kişinin mesleği nedir? | Uçak kullanır | 🧑‍✈️
+DEDEKTİF | Bu kişinin mesleği nedir? | Hafiye | 🕵️
+MUHAFIZ | Bu kişinin görevi nedir? | Koruma askeri | 💂
+NİNJA | Bu kimdir? | Japon gölge savaşçısı | 🥷
+PRENSES | Bu kimdir? | Kral kızı | 👸
+BÜYÜCÜ | Bu kimdir? | Sihirbaz | 🧙
+DENİZKIZI | Bu kimdir? | Yarısı balık masal kızı | 🧜‍♀️
+ZOMBİ | Bu kimdir? | Yürüyen ölü | 🧟
+KAYAKÇI | Bu sporcu kimdir? | Karda kayar | ⛷️
+HENTBOL | Bu sporun adı nedir? | Elle oynanan kale oyunu | 🤾
+JONGLÖR | Bu gösterici kimdir? | Topları havada çevirir | 🤹
+AİLE | Bunun adı nedir? | Anne, baba ve çocuklar | 👪
+KEL | Bu nasıl biridir? | Saçsız | 🧑‍🦲
+ORANGUTAN | Bu hayvanın adı nedir? | Kızıl tüylü maymun | 🦧
+KANİŞ | Bu köpeğin cinsi nedir? | Kıvırcık tüylü köpek | 🐩
+RAKUN | Bu hayvanın adı nedir? | Maskeli memeli | 🦝
+SIĞIN | Bu hayvanın adı nedir? | Kocaman boynuzlu geyik | 🫎
+EŞEK | Bu hayvanın adı nedir? | Anıran yük hayvanı | 🫏
+BİZON | Bu hayvanın adı nedir? | Amerika yaban öküzü | 🦬
+ÖKÜZ | Bu hayvanın adı nedir? | Sabanı çeken | 🐂
+MANDA | Bu hayvanın adı nedir? | Kaymağı meşhur | 🐃
+KOÇ | Bu hayvanın adı nedir? | Erkek koyun | 🐏
+DEVE | Bu hayvanın adı nedir? | Hörgüçlü | 🐪
+LAMA | Bu hayvanın adı nedir? | And Dağları hayvanı | 🦙
+MAMUT | Bu hayvanın adı nedir? | Tüylü soyu tükenmiş fil | 🦣
+SIÇAN | Bu hayvanın adı nedir? | İri fare | 🐀
+HAMSTER | Bu hayvanın adı nedir? | Yanaklı kemirgen | 🐹
+KOKARCA | Bu hayvanın adı nedir? | Kötü koku salar | 🦨
+PORSUK | Bu hayvanın adı nedir? | Yuva kazan memeli | 🦡
+GÜVERCİN | Bu kuşun adı nedir? | Barış simgesi | 🕊️
+KANAT | Bunun adı nedir? | Uçmayı sağlar | 🪽
+KAZ | Bu kuşun adı nedir? | Uzun boyunlu kümes kuşu | 🪿
+ANKA | Bu efsanevi kuş hangisidir? | Küllerinden doğar | 🐦‍🔥
+EJDERHA | Bu masal yaratığı nedir? | Ateş püskürür | 🐉
+BALİNA | Bu hayvanın adı nedir? | En büyük memeli | 🐋
+ORKA | Bu hayvanın adı nedir? | Katil balina | 🫍
+FOK | Bu hayvanın adı nedir? | Akdeniz'in nadir memelisi | 🦭
+MERCAN | Bunun adı nedir? | Denizde oluşan kırmızı kalker | 🪸
+İSTİRİDYE | Bunun adı nedir? | İnci yapan kabuklu | 🦪
+TIRTIL | Bunun adı nedir? | Kelebek larvası | 🐛
+BÖCEK | Bunun adı nedir? | Altı bacaklı | 🪲
+ÖRÜMCEK | Bu hayvanın adı nedir? | Ağ örer | 🕷️
+SOLUCAN | Bu hayvanın adı nedir? | Toprakta yaşar | 🪱
+MİKROP | Bunun adı nedir? | Hastalık yapan canlı | 🦠
+BUKET | Bunun adı nedir? | Çiçek demeti | 💐
+NİLÜFER | Bu çiçeğin adı nedir? | Su çiçeği | 🪷
+SÜMBÜL | Bu çiçeğin adı nedir? | Kokulu soğanlı çiçek | 🪻
+YONCA | Bu bitkinin adı nedir? | Dört yapraklısı şans getirir | ☘️
+TURŞU | Bunun adı nedir? | Sirkeli sebze | 🫝
+FASULYE | Bunun adı nedir? | Kuru ya da taze yenen baklagil | 🫘
+SİMİT | Bunun adı nedir? | Susamlı halka | 🥯
+SANDVİÇ | Bunun adı nedir? | Arası doldurulmuş ekmek | 🥪
+FALAFEL | Bunun adı nedir? | Nohut köftesi | 🧆
+TEREYAĞI | Bunun adı nedir? | Sütten yapılan yağ | 🧈
+ERİŞTE | Bunun adı nedir? | Şerit hamur | 🍜
+SUŞİ | Bunun adı nedir? | Çiğ balıklı Japon yemeği | 🍣
+MANTI | Bunun adı nedir? | Kayseri'nin yoğurtlu hamur yemeği | 🥟
+DONDURMA | Bunun adı nedir? | Soğuk tatlı | 🍨
+TART | Bunun adı nedir? | Meyveli hamur tatlısı | 🥧
+BİBERON | Bunun adı nedir? | Bebek şişesi | 🍼
+DEMLİK | Bunun adı nedir? | Çay demlenir | 🫖
+KAŞIK | Bunun adı nedir? | Çorba içme aracı | 🥄
+KAVANOZ | Bunun adı nedir? | Cam kap | 🫙
+AMFORA | Bunun adı nedir? | Antik çağ testisi | 🏺
+DAĞ | Bunun adı nedir? | Yeryüzünün yüksek kabartısı | ⛰️
+KAMP | Bunun adı nedir? | Çadırlı konaklama | 🏕️
+ÇÖL | Bunun adı nedir? | Kurak ve kumlu bölge | 🏜️
+STADYUM | Bunun adı nedir? | Maç yapılan yer | 🏟️
+TUĞLA | Bunun adı nedir? | Pişmiş kil yapı taşı | 🧱
+KAYA | Bunun adı nedir? | Büyük taş kütlesi | 🪨
+KÜTÜK | Bunun adı nedir? | Kalın ağaç gövdesi | 🪵
+KULÜBE | Bunun adı nedir? | Küçük barınak | 🛖
+POSTANE | Bu yapının adı nedir? | Mektup gönderilir | 🏤
+BANKA | Bu yapının adı nedir? | Para yatırılır | 🏦
+OTEL | Bu yapının adı nedir? | Konaklama yeri | 🏨
+DÜĞÜN | Bunun adı nedir? | Evlenme töreni | 💒
+KİLİSE | Bu yapının adı nedir? | Hristiyan mabedi | ⛪
+SİNAGOG | Bu yapının adı nedir? | Yahudi mabedi | 🕍
+KAPLICA | Bu işaret neyi gösterir? | Ilıca | ♨️
+KAYDIRAK | Bunun adı nedir? | Parkta kayılır | 🛝
+VAGON | Bunun adı nedir? | Trenin bölümü | 🚃
+TREN | Bu taşıtın adı nedir? | Raylı taşıt | 🚆
+METRO | Bu taşıtın adı nedir? | Yeraltı treni | 🚇
+TROLEYBÜS | Bu taşıtın adı nedir? | Elektrikli otobüs | 🚎
+MİNİBÜS | Bu taşıtın adı nedir? | Küçük otobüs | 🚐
+CİP | Bu taşıtın adı nedir? | Arazi arabası | 🚙
+PİKAP | Bu taşıtın adı nedir? | Kamyonet | 🛻
+TIR | Bu taşıtın adı nedir? | Uzun yol kamyonu | 🚛
+PATEN | Bunun adı nedir? | Tekerlekli ayakkabı | 🛼
+OTOBAN | Bunun adı nedir? | Otoyol | 🛣️
+TEKERLEK | Bunun adı nedir? | Döner, taşıtı yürütür | 🛞
+İNŞAAT | Bu işaret neyi gösterir? | Yapım çalışması | 🚧
+KANO | Bunun adı nedir? | Kürekli dar tekne | 🛶
+FERİBOT | Bunun adı nedir? | Arabalı vapur | ⛴️
+UÇAK | Bunun adı nedir? | Hava taşıtı | ✈️
+PARAŞÜT | Bunun adı nedir? | Havadan güvenli iniş | 🪂
+KOLTUK | Bunun adı nedir? | Rahat oturma yeri | 💺
+TELEFERİK | Bunun adı nedir? | Halatlı kabin | 🚡
+UYDU | Bunun adı nedir? | Yörüngede döner | 🛰️
+BAVUL | Bunun adı nedir? | Yolculuk çantası | 🧳
+DOLUNAY | Bunun adı nedir? | Ayın tam hali | 🌕
+GÜNEŞ | Bunun adı nedir? | Dünya'ya ışık veren yıldız | ☀️
+SAMANYOLU | Bunun adı nedir? | Galaksimiz | 🌌
+BULUT | Bunun adı nedir? | Gökteki su buharı kümesi | ☁️
+HORTUM | Bu hava olayı nedir? | Dönen kasırga | 🌪️
+SİS | Bu hava olayı nedir? | Yere yakın bulut | 🌫️
+RÜZGAR | Bunun adı nedir? | Yel | 🌬️
+ŞEMSİYE | Bunun adı nedir? | Yağmurdan korur | ☂️
+FİŞEK | Bunun adı nedir? | Havai ... | 🎇
+KONFETİ | Bunun adı nedir? | Kutlamada saçılan kâğıt | 🎊
+KURDELE | Bunun adı nedir? | Süs şeridi | 🎀
+BİLET | Bunun adı nedir? | Giriş kâğıdı | 🎫
+KRİKET | Bu sporun adı nedir? | Sopalı İngiliz oyunu | 🏏
+BADMİNTON | Bu sporun adı nedir? | Tüytop | 🏸
+OLTA | Bunun adı nedir? | Balık tutma aracı | 🎣
+KAYAK | Bunun adı nedir? | Kar sporu | 🎿
+KIZAK | Bunun adı nedir? | Karda kayan taşıt | 🛷
+MATRUŞKA | Bunun adı nedir? | İç içe Rus bebeği | 🪆
+MAÇA | Bu iskambil işareti nedir? | Kara yaprak | ♠️
+KUPA | Bu iskambil işareti nedir? | Kırmızı kalp | ♥️
+KARO | Bu iskambil işareti nedir? | Kırmızı baklava | ♦️
+SİNEK | Bu iskambil işareti nedir? | Kara yonca | ♣️
+PİYON | Bu satranç taşı nedir? | En küçük taş | ♟️
+JOKER | Bu kart hangisidir? | Her işe yarar | 🃏
+İPLİK | Bunun adı nedir? | Dikiş ipi | 🧵
+TİŞÖRT | Bunun adı nedir? | Kısa kollu üstlük | 👕
+KOT | Bunun adı nedir? | Kot ... | 👖
+KABAN | Bunun adı nedir? | Kalın kışlık giysi | 🧥
+KİMONO | Bunun adı nedir? | Japon giysisi | 👘
+SARİ | Bunun adı nedir? | Hint kadın giysisi | 🥻
+BİKİNİ | Bunun adı nedir? | İki parça mayo | 👙
+YELPAZE | Bunun adı nedir? | Sallanınca serinletir | 🪭
+TESPİH | Bunun adı nedir? | Boncuk dizisi | 📿
+RUJ | Bunun adı nedir? | Dudak boyası | 💄
+MÜCEVHER | Bunun adı nedir? | Değerli süs taşı | 💎
+MEGAFON | Bunun adı nedir? | Sesi yükseltir | 📣
+TROMBON | Bu çalgının adı nedir? | Sürgülü üflemeli | 🪊
+BANJO | Bu çalgının adı nedir? | Yuvarlak gövdeli telli | 🪕
+MARAKAS | Bu çalgının adı nedir? | Sallanarak çalınır | 🪇
+FLÜT | Bu çalgının adı nedir? | Üflemeli çalgı | 🪈
+ARP | Bu çalgının adı nedir? | Telli büyük çalgı | 🪉
+TELEFON | Bunun adı nedir? | Uzaktan konuşma aracı | ☎️
+YAZICI | Bunun adı nedir? | Kâğıda basar | 🖨️
+DİSKET | Bunun adı nedir? | Eski veri saklama aracı | 💾
+ABAKÜS | Bunun adı nedir? | Sayı boncuğu | 🧮
+MUM | Bunun adı nedir? | Fitilli ışık | 🕯️
+GAZETE | Bunun adı nedir? | Günlük haber kâğıdı | 📰
+PARŞÖMEN | Bunun adı nedir? | Eski yazı derisi | 📜
+ETİKET | Bunun adı nedir? | Fiyat kâğıdı | 🏷️
+MAKBUZ | Bunun adı nedir? | Alındı | 🧾
+ZARF | Bunun adı nedir? | Mektup kılıfı | ✉️
+PAKET | Bunun adı nedir? | Koli | 📦
+KALEM | Bunun adı nedir? | Yazı aracı | 🖊️
+TAKVİM | Bunun adı nedir? | Günleri gösterir | 📅
+RAPTİYE | Bunun adı nedir? | Panoya iğnelenir | 📌
+ATAŞ | Bunun adı nedir? | Kâğıt tutturur | 📎
+GÖNYE | Bunun adı nedir? | Dik açı cetveli | 📐
+MAKAS | Bunun adı nedir? | Kesme aracı | ✂️
+KAZMA | Bunun adı nedir? | Sivri uçlu kazı aleti | ⛏️
+HANÇER | Bunun adı nedir? | Kısa kama | 🗡️
+BOMBA | Bunun adı nedir? | Patlayıcı | 💣
+KALKAN | Bunun adı nedir? | Savaşta korur | 🛡️
+TORNAVİDA | Bunun adı nedir? | Vida sıkar | 🪛
+DİŞLİ | Bunun adı nedir? | Çark | ⚙️
+MENGENE | Bunun adı nedir? | Sıkıştırma aleti | 🗜️
+TERAZİ | Bunun adı nedir? | Tartı aracı | ⚖️
+ZİNCİR | Bunun adı nedir? | Halka dizisi | ⛓️
+KANCA | Bunun adı nedir? | Asmaya yarayan çengel | 🪝
+MERDİVEN | Bunun adı nedir? | Basamaklı geçit | 🪜
+KÜREK | Bunun adı nedir? | Kazmaya yarar | 🪏
+STETOSKOP | Bunun adı nedir? | Doktorun dinleme aleti | 🩺
+KAPI | Bunun adı nedir? | Girip çıkılan açıklık | 🚪
+ASANSÖR | Bunun adı nedir? | Katlar arası taşır | 🛗
+AYNA | Bunun adı nedir? | Yansıtan cam | 🪞
+PENCERE | Bunun adı nedir? | Işık alan açıklık | 🪟
+YATAK | Bunun adı nedir? | Uyunan yer | 🛏️
+SANDALYE | Bunun adı nedir? | Oturulan mobilya | 🪑
+KLOZET | Bunun adı nedir? | Alafranga tuvalet | 🚽
+DUŞ | Bunun adı nedir? | Ayakta yıkanma | 🚿
+USTURA | Bunun adı nedir? | Tıraş bıçağı | 🪒
+SÜPÜRGE | Bunun adı nedir? | Temizlik aracı | 🧹
+SEPET | Bunun adı nedir? | Örgü kap | 🧺
+KOVA | Bunun adı nedir? | Su taşıma kabı | 🪣
+SABUN | Bunun adı nedir? | Köpüren temizlik kalıbı | 🧼
+SÜNGER | Bunun adı nedir? | Suyu emer | 🧽
+TABUT | Bunun adı nedir? | Ölü sandığı | ⚰️
+TABELA | Bunun adı nedir? | Levha | 🪧
+GÜMRÜK | Bu işaret neyi gösterir? | Sınır denetimi | 🛃
+SİNEMA | Bu işaret neyi gösterir? | Yedinci sanat | 🎦
+ARTI | Bu işaretin adı nedir? | Toplama işareti | ➕
+EKSİ | Bu işaretin adı nedir? | Çıkarma işareti | ➖
+SONSUZ | Bu işaretin adı nedir? | Ölçülemeyecek kadar büyük | ♾️
+ZAMBAK | Bu çiçeğin adı nedir? | Beyaz soğanlı çiçek | ⚜️
+DİYEZ | Bu nota işareti nedir? | Yarım ses tizleştirir | ♯
+KARTAL | Bu kuşun adı nedir? | Kuşların kralı | 🦅
+KAPLAN | Bu hayvanın adı nedir? | Çizgili büyük kedi | 🐅
+KEDİ | Bu hayvanın adı nedir? | Tekir | 🐈
+KÖPEK | Bu hayvanın adı nedir? | Sadık dost | 🐕
+FARE | Bu hayvanın adı nedir? | Kemirgen | 🐁
+TAVŞAN | Bu hayvanın adı nedir? | Havuç sever | 🐇
+SİNCAP | Bu hayvanın adı nedir? | Fındık toplar | 🐿️
+KUŞ | Bunun adı nedir? | Kanatlı hayvan | 🐦

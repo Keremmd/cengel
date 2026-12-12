@@ -1,0 +1,2 @@
+SELECT DISTINCT ?c ?cLabel ?kLabel ?pop WHERE { ?c wdt:P31/wdt:P279? wd:Q515; wdt:P1082 ?pop; wdt:P17 ?k. FILTER(?pop > 200000) FILTER(?k != wd:Q43)
+ ?c rdfs:label ?tl FILTER(lang(?tl)="tr") SERVICE wikibase:label { bd:serviceParam wikibase:language "tr". } }

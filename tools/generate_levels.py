@@ -25,6 +25,9 @@ from collections import defaultdict
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "tools", "data")
 OUT_PATH = os.path.join(ROOT, "ios", "Cengel", "Resources", "levels.json")
+TOTAL_LEVELS = 1000
+# Aile dostu olmayan cevaplar
+BLOCKED = {"FAHİŞE", "KAHPE", "OROSPU", "PEZEVENK", "GENELEV", "KERHANE", "PUŞT", "İBNE", "GAVAT", "DEYYUS", "ZİNA"}
 
 ALPHABET = set("ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ")
 
@@ -39,7 +42,6 @@ TIERS = [
 ]
 
 # Bir bölümde aynı kategoriden en fazla kaç soru olabileceği
-CATEGORY_CAP = {"Sözcük Bilgisi": 6, "Türkiye'nin İlçeleri": 4, "Resimli Sorular": 4}
 
 # Ok türleri (uygulamadaki ArrowKind ile aynı sırada)
 ARROW_RIGHT, ARROW_DOWN, ARROW_DOWN_RIGHT, ARROW_RIGHT_DOWN = 0, 1, 2, 3
@@ -113,6 +115,8 @@ def add_line(entries, problems, path, n, line, difficulty, category):
         problems.append(f"{where}: biçim hatası: {line}")
         return 0
     answer = normalize_answer(parts[0])
+    if answer in BLOCKED:
+        return 0
     bad = set(answer) - ALPHABET
     if bad:
         problems.append(f"{where}: Türk alfabesinde olmayan harf {bad}: {answer}")
@@ -233,9 +237,11 @@ class Grid:
         self.words.append(Placement(entry, r, c, d, cr, cc, kind))
 
 
-def build_grid(rng, w, h, candidates, target, max_len):
+def build_grid(rng, w, h, candidates, target, max_len, caps, want_images=3):
     g = Grid(w, h)
     pool = [e for e in candidates if len(e.answer) <= max_len]
+    img_pool = [e for e in pool if e.has_image]
+    text_pool = [e for e in pool if not e.has_image]
     used = set()
     starters = [e for e in pool if 4 <= len(e.answer) <= min(max_len, w - 1)]
     if not starters:
@@ -255,11 +261,16 @@ def build_grid(rng, w, h, candidates, target, max_len):
         cat_count = defaultdict(int)
         for p in g.words:
             cat_count[p.entry.category] += 1
+        img_count = sum(1 for p in g.words if p.entry.has_image)
+        # Resimli cevaplar az; bölüm kotası dolunca yalnız resimsizlerden seç
+        raw = rng.sample(text_pool, min(len(text_pool), 70))
+        if img_count < want_images and img_pool:
+            raw += rng.sample(img_pool, min(len(img_pool), 12))
         sample = [
-            e for e in rng.sample(pool, min(len(pool), 70))
+            e for e in raw
             if e.answer not in used
             and (len(e.answer) > 2 or short_count < 2)
-            and cat_count[e.category] < CATEGORY_CAP.get(e.category, 4)
+            and cat_count[e.category] < caps.get(e.category, 3)
         ]
         best = []
         for e in sample:
@@ -281,6 +292,7 @@ def build_grid(rng, w, h, candidates, target, max_len):
                         + len(word) * 0.6
                         - side * 2.2
                         + (0.4 if anchor[2] in (ARROW_RIGHT, ARROW_DOWN) else 0)
+                        + (3.0 if e.has_image and img_count < want_images else 0.0)
                         + rng.random() * 1.5
                     )
                     best.append((score, e, r, c, d, anchor))
@@ -369,38 +381,58 @@ def tier_for(level):
     return TIERS[-1]
 
 
-def make_level(rng, entries_list, level_no, w, h, pref_diff, max_len, recency_gap, stats, fresh_only=False):
+def category_caps(fresh, target=17, scale=1.0):
+    """Kategori sınırlarını kalan taze cevap oranına göre belirler: her kategori aynı hızda tükenir."""
+    counts = defaultdict(int)
+    for e in fresh:
+        counts[e.category] += 1
+    total = max(1, len(fresh))
+    caps = {}
+    for cat, n in counts.items():
+        caps[cat] = min(15, max(2, int(target * n / total * 1.5 * scale + 1.5)))
+    return caps
+
+
+def make_level(rng, entries_list, level_no, w, h, pref_diff, max_len, recency_gap, fresh_only=False, cap_scale=1.0):
     def key(e):
-        never = e.uses == 0
-        recent = level_no - e.last_used
-        return (
-            0 if never else 1,
-            abs(e.difficulty - pref_diff),
-            -min(recent, 10_000),
-            rng.random(),
-        )
+        return (abs(e.difficulty - pref_diff), rng.random())
 
     eligible = [e for e in entries_list if level_no - e.last_used > recency_gap and len(e.answer) <= max_len]
-    fresh_all = sorted((e for e in eligible if e.uses == 0), key=key)
-    old = sorted((e for e in eligible if e.uses > 0),
-                 key=lambda e: (e.last_used, abs(e.difficulty - pref_diff), rng.random()))
-    image_pool = sorted((e for e in eligible if e.has_image), key=lambda e: (e.uses, e.last_used))[:12]
+    fresh = [e for e in eligible if e.uses == 0]
+    caps = category_caps(fresh if len(fresh) > 300 else eligible, scale=cap_scale)
 
-    def attempt_with(candidates, tries):
+    def proportional(items, limit):
+        """Her kategoriden, kalan payı oranında aday alır (zorluğa en yakın olanlar önce)."""
+        groups = defaultdict(list)
+        for e in items:
+            groups[e.category].append(e)
+        total = max(1, len(items))
+        out = []
+        for cat, lst in groups.items():
+            lst.sort(key=key)
+            quota = max(25, int(limit * len(lst) / total * 1.15))
+            out.extend(lst[:quota])
+        return out
+
+    fresh_imgs = [e for e in fresh if e.has_image]
+    # Resimli soruları 1000 bölüme eşit yay: kalan resimli cevap / kalan bölüm
+    ratio = len(fresh_imgs) / max(1, TOTAL_LEVELS + 1 - level_no) if level_no <= TOTAL_LEVELS else 2.5
+    want_images = min(3, int(ratio) + (1 if rng.random() < ratio - int(ratio) else 0))
+
+    def attempt_with(candidates, tries, imgs):
         candidates = list(candidates)
-        rng.shuffle(candidates)
-        imgs = image_pool[:]
-        rng.shuffle(imgs)
-        for e in imgs[:8]:
-            if e not in candidates:
+        have = set(id(e) for e in candidates)
+        for e in imgs:
+            if id(e) not in have:
                 candidates.append(e)
+        rng.shuffle(candidates)
         best, best_q = None, -1
         for attempt in range(tries):
             target = rng.randint(15, 20)
-            g = build_grid(rng, w, h, candidates, target, max_len)
+            g = build_grid(rng, w, h, candidates, target, max_len, caps, want_images)
             if len(g.words) < 15:
                 continue
-            q = (grid_quality(g) + 0.05 * sum(1 for p in g.words if p.entry.has_image)
+            q = (grid_quality(g) + 0.05 * min(want_images, sum(1 for p in g.words if p.entry.has_image))
                  + 0.03 * sum(1 for p in g.words if p.entry.uses == 0))
             if q > best_q:
                 best, best_q = g, q
@@ -409,23 +441,30 @@ def make_level(rng, entries_list, level_no, w, h, pref_diff, max_len, recency_ga
         return best
 
     if fresh_only:
-        if len(fresh_all) < 120:
+        if len(fresh) < 60:
             return None
-        fresh_imgs = [e for e in image_pool if e.uses == 0]
-        image_pool[:] = fresh_imgs
-        return attempt_with(fresh_all[:700], 12)
-    return attempt_with(fresh_all[:380] + old[: max(220, 650 - min(len(fresh_all), 380))], 14)
+        return attempt_with(proportional(fresh, 1000), 12, sorted(fresh_imgs, key=key)[:40])
+    old = sorted((e for e in eligible if e.uses > 0),
+                 key=lambda e: (e.uses, e.last_used, abs(e.difficulty - pref_diff), rng.random()))[:600]
+    imgs = sorted((e for e in eligible if e.has_image), key=lambda e: (e.uses, e.last_used))[:20]
+    return attempt_with(proportional(fresh, 600) + old, 14, imgs)
 
 
 def make_level_robust(rng, entries_list, level_no, w, h, pref, max_len, gap, stats):
-    # Önce yalnız hiç kullanılmamış cevaplarla, gerekirse ızgarayı biraz büyüterek dene
-    for gw, gh in ((w, h), (w, h + 1), (min(w + 1, 9), h + 1)):
-        g = make_level(rng, entries_list, level_no, gw, gh, pref, max_len, gap, stats, fresh_only=True)
+    # Önce yalnız hiç kullanılmamış cevaplarla; gerekirse ızgarayı büyüt, sınırları gevşet
+    tries = ((w, h, max_len, 1.0), (w, h + 1, max_len, 1.0), (min(w + 1, 10), h + 1, max_len + 1, 1.3),
+             (min(w + 1, 10), h + 2, max_len + 1, 2.0), (min(w + 2, 10), h + 2, max_len + 2, 3.0))
+    tries += ((10, h + 3, 9, 3.0), (10, 13, 9, 4.0))
+    for gw, gh, ml, sc in tries:
+        g = make_level(rng, entries_list, level_no, gw, gh, pref, min(ml, 9), gap, fresh_only=True, cap_scale=sc)
         if g:
+            stats["fresh"] = stats.get("fresh", 0) + 1
             return g
+    stats["mixed"] = stats.get("mixed", 0) + 1
+    print(f"  bölüm {level_no}: taze cevaplar yetmedi, eski cevaplar da kullanılıyor", flush=True)
     gw, gh = w, h
     for grow in range(6):
-        g = make_level(rng, entries_list, level_no, gw, gh, pref, max_len, gap, stats)
+        g = make_level(rng, entries_list, level_no, gw, gh, pref, max_len, gap)
         if g:
             return g
         if grow % 2:
@@ -433,10 +472,12 @@ def make_level_robust(rng, entries_list, level_no, w, h, pref, max_len, gap, sta
         else:
             gh = min(gh + 1, 13)
         gap = gap // 2
-    return None
+    return make_level(rng, entries_list, level_no, gw, gh, pref, 9, 0, cap_scale=3.0)
 
 
 def generate(levels_count, daily_count, seed):
+    global TOTAL_LEVELS
+    TOTAL_LEVELS = levels_count
     entries, problems, clue_count = load_bank()
     for p in problems:
         print("UYARI:", p, file=sys.stderr)
@@ -453,17 +494,17 @@ def generate(levels_count, daily_count, seed):
         g = make_level_robust(rng, entries_list, level_no, w, h, pref, max_len, 60, stats)
         if g is None:
             sys.exit(f"Bölüm {level_no} üretilemedi: soru bankası yetersiz")
-        image_quota = 2 if len(g.words) < 16 else 3
-        level = serialize(g, level_no, rng, image_quota)
+        level = serialize(g, level_no, rng, 4)
         for p in g.words:
             if p.entry.uses > 0 and first_repeat_level is None:
                 first_repeat_level = level_no
             p.entry.uses += 1
             p.entry.last_used = level_no
         levels.append(level)
-        if level_no % 100 == 0:
-            print(f"  {level_no} bölüm hazır")
+        if level_no % 50 == 0:
+            print(f"  {level_no} bölüm hazır ({stats})", flush=True)
 
+    TOTAL_LEVELS = 0  # günlük bulmacalarda resim kotası sabit (2–3)
     # Günlük bulmacalar: ayrı tohumla, tüm bankadan, orta boy ızgara
     daily = []
     drng = random.Random(seed * 7 + 1)

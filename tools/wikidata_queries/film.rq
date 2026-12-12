@@ -1,0 +1,2 @@
+SELECT DISTINCT ?f ?fLabel ?familyLabel ?year WHERE { ?f wdt:P31 wd:Q11424; wdt:P495 wd:Q43; wdt:P57 ?d. ?d wdt:P734 ?family. ?f wikibase:sitelinks ?sl FILTER(?sl > 3)
+ OPTIONAL { ?f wdt:P577 ?date. BIND(YEAR(?date) AS ?year) } ?f rdfs:label ?fl FILTER(lang(?fl)="tr") SERVICE wikibase:label { bd:serviceParam wikibase:language "tr". } }

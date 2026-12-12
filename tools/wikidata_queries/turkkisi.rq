@@ -1,0 +1,4 @@
+SELECT ?p ?givenLabel ?familyLabel ?occLabel ?sl WHERE { ?p wdt:P27 wd:Q43; wikibase:sitelinks ?sl. FILTER(?sl > 9)
+ ?p wdt:P31 wd:Q5; wdt:P735 ?g; wdt:P734 ?f; wdt:P106 ?o. OPTIONAL { ?g rdfs:label ?gt FILTER(lang(?gt)="tr") } OPTIONAL { ?g rdfs:label ?gm FILTER(lang(?gm)="mul") } BIND(COALESCE(?gt,?gm) AS ?givenLabel)
+ OPTIONAL { ?f rdfs:label ?ft FILTER(lang(?ft)="tr") } OPTIONAL { ?f rdfs:label ?fm FILTER(lang(?fm)="mul") } BIND(COALESCE(?ft,?fm) AS ?familyLabel)
+ ?o rdfs:label ?occLabel FILTER(lang(?occLabel)="tr") }
