@@ -1,0 +1,594 @@
+# Genel sözcükler: eş anlamlılar ve tanımlar (çengel bulmacanın bel kemiği)
+@kategori Sözcük Bilgisi
+@zorluk 1
+EK | İlave | Bir şeye eklenen parça
+FİKİR | Düşünce | Bir konuda varılan kanı
+İMAJ | İmge | Bir kişi ya da kurum hakkındaki genel izlenim
+UFUK | Gökle yerin birleşir gibi göründüğü çizgi | Görüş alanının sınırı
+SU | Hayatın kaynağı sıvı | H₂O
+ATEŞ | Yanmakta olan bir şeyden çıkan ısı ve ışık | Kor, alev
+AY | Dünya'nın uydusu | Otuz günlük süre
+GÜN | Yirmi dört saatlik süre | Güneş'in doğuşundan batışına kadar geçen süre
+YIL | On iki aylık süre | Sene
+SENE | Yıl | 365 gün
+HAFTA | Yedi günlük süre | Pazartesiden pazara
+SAAT | Altmış dakika | Zamanı gösteren alet
+DAKİKA | Altmış saniye | Saatin altmışta biri
+AN | Çok kısa süre | Lahza
+ÖMÜR | Hayat süresi | Yaşam
+HAYAT | Yaşam | Ömür
+DÜNYA | Üzerinde yaşadığımız gezegen | Yerküre
+GÖK | Sema | Gökyüzü
+SEMA | Gök | Gökyüzü
+YILDIZ | Geceleri gökte parıldayan cisim | Kendi ışığını yayan gök cismi
+BULUT | Gökteki su buharı kümesi | Yağmurun kaynağı
+YAĞMUR | Buluttan düşen su damlaları | Rahmet
+KAR | Kışın yağan beyaz taneler | Ak lapa
+DOLU | Buz taneleri halinde yağış | Boş karşıtı
+RÜZGÂR | Yel | Hava akımı
+YEL | Rüzgâr | Hafif hava akımı
+SİS | Yere yakın bulut | Görüşü kapatan hava olayı
+KIRAĞI | Kış gecelerinde yere donan çiy | Ak çiy
+ÇİY | Sabahları otların üzerinde biriken su damlacıkları | Şebnem
+ŞİMŞEK | Bulutlar arasında çakan elektrik | Yıldırımın ışığı
+DENİZ | Büyük tuzlu su kütlesi | Derya
+DERYA | Deniz | Büyük deniz
+GÖL | Kara içinde su birikintisi | Durgun su kütlesi
+IRMAK | Nehir | Büyük akarsu
+NEHİR | Irmak | Denize dökülen büyük akarsu
+DERE | Küçük akarsu | Çay
+ÇAY | Küçük akarsu, dere | Demlenen sıcak içecek
+DAĞ | Yeryüzünün çok yüksek kabartısı | Tepeden yüksek yer
+TEPE | Küçük dağ | Doruk
+DORUK | Zirve | Dağın en yüksek yeri
+ZİRVE | Doruk | En yüksek nokta
+OVA | Düz ve geniş arazi | Tarım yapılan düzlük
+VADİ | İki dağ arasındaki çukur | Koyak
+KUM | Plajdaki ufak taneler | Kumsalı oluşturan taneler
+TAŞ | Kaya parçası | Sert mineral kütlesi
+KAYA | Büyük taş kütlesi | Sarp taş
+TOPRAK | Bitkilerin yetiştiği yer katmanı | Arazi
+ÇÖL | Kurak ve kumlu geniş bölge | Sahra
+ORMAN | Ağaçlarla kaplı geniş alan | Koru
+ADA | Dört tarafı suyla çevrili kara parçası | Cezire
+KÖY | Küçük yerleşim yeri | Kasabadan küçük yerleşim
+KENT | Şehir | Büyük yerleşim yeri
+ŞEHİR | Kent | Büyük yerleşim yeri
+EV | Konut | Barınak, yuva
+YUVA | Kuşların barınağı | Ev, aile ocağı
+KAPI | Bir yere girip çıkmaya yarayan açıklık | Dış ...
+PENCERE | Işık ve hava almak için duvardaki açıklık | Cam takılı açıklık
+DUVAR | Bir yapıda odaları ayıran bölme | Tuğla örgü
+ÇATI | Binanın üstünü örten kısım | Dam
+DAM | Çatı | Kiremitli örtü
+ODA | Evin bölümlerinden her biri | Salon ya da yatak ...
+MERDİVEN | Basamaklı geçit | Katlara çıkmaya yarayan basamaklar
+YOL | Gidilen yer | Cadde, sokak
+SOKAK | Ara yol | Mahalle aralığı
+KÖPRÜ | İki yakayı birleştiren yapı | Nehrin üstündeki geçit
+OKUL | Eğitim kurumu | Mektep
+MEKTEP | Okul | Eski dilde okul
+KİTAP | Ciltli basılı eser | Okunan yayın
+KALEM | Yazı aracı | Kurşun ya da tükenmez...
+DEFTER | Yazı yazılan ciltli kâğıtlar | Not tutulan ciltli sayfalar
+ÖĞRETMEN | Muallim | Ders veren kişi
+ÖĞRENCİ | Talebe | Okula giden kimse
+TALEBE | Öğrenci | Medresede okuyan kimse
+DERS | Okulda okutulan konu | Ders kitabı
+SINAV | İmtihan | Bilgi ölçme
+İMTİHAN | Sınav | Sınama
+NOT | Karne puanı | Hatırlamak için yazılan kısa yazı
+ARKADAŞ | Dost | Yoldaş
+DOST | Arkadaş | Gerçek arkadaş
+AİLE | Anne, baba ve çocuklardan oluşan topluluk | Hane halkı
+ANNE | Ana | Doğuran kadın
+ANA | Anne | Kök, temel
+BABA | Peder | Ailenin erkek ebeveyni
+PEDER | Baba | Eski dilde baba
+DEDE | Büyükbaba | Annenin ya da babanın babası
+NİNE | Büyükanne | Annenin ya da babanın annesi
+TORUN | Çocuğun çocuğu | Dedenin sevinci
+AMCA | Babanın erkek kardeşi | Emmi
+DAYI | Annenin erkek kardeşi | Annenin kardeşi
+HALA | Babanın kız kardeşi | Babanın kardeşi
+TEYZE | Annenin kız kardeşi | Annenin kardeşi
+KARDEŞ | Aynı anne babadan doğan kimse | Bacı, birader
+ABLA | Büyük kız kardeş | Bacı
+AĞABEY | Büyük erkek kardeş | Abi
+EŞ | Karı ya da koca | Hayat arkadaşı
+GELİN | Oğlun karısı | Düğünde beyaz giyen
+DAMAT | Kızın kocası | Güvey
+ÇOCUK | Küçük yaştaki insan | Bala
+BEBEK | Yeni doğmuş çocuk | Oyuncak ...
+GENÇ | Yaşlı karşıtı | Delikanlı
+YAŞLI | İhtiyar | Genç karşıtı
+İHTİYAR | Yaşlı | Moruk
+KOMŞU | Yakın oturan kimse | Yan evdeki
+MİSAFİR | Konuk | Ziyaretçi
+KONUK | Misafir | Ziyaretçi
+AD | İsim | Nam
+İSİM | Ad | Nam
+SES | Kulağın algıladığı titreşim | Seda
+SEDA | Ses | Yankı
+YANKI | Ses yansıması | Eko
+SÖZ | Kelime | Vaat
+KELİME | Sözcük | Söz
+DİL | Ağızdaki tat alma organı | Lisan
+LİSAN | Dil | Lügat dili
+HARF | Alfabenin her bir işareti | Yazı birimi
+YAZI | Harflerle ifade | Yazılmış metin
+MEKTUP | Postayla gönderilen yazı | Name
+NAME | Mektup | Eski dilde mektup
+HABER | Bilgi | Malumat
+BİLGİ | Malumat | Haber
+SORU | Sual | Cevap bekleyen söz
+SUAL | Soru | Eski dilde soru
+CEVAP | Yanıt | Sorunun karşılığı
+YANIT | Cevap | Karşılık
+ÇARE | Derman | Çıkış yolu
+DERMAN | Güç, takat | Çare
+GÜÇ | Kuvvet | Takat
+KUVVET | Güç | Erk
+TAKAT | Güç, derman | Dayanma gücü
+ERK | Güç, iktidar | Yetki
+CESUR | Yürekli | Korkusuz
+KORKAK | Ödlek | Cesur karşıtı
+ÖDLEK | Korkak | Yüreksiz
+AKILLI | Zeki | Mantıklı
+ZEKİ | Akıllı | Kavrayışlı
+AKIL | Us | Düşünme gücü
+US | Akıl | Anlayış
+SABIR | Tahammül | Dayanma gücü
+UMUT | Ümit | Beklenti
+ÜMİT | Umut | Beklenti
+SEVGİ | Muhabbet | Aşk
+AŞK | Büyük sevgi | Sevda
+SEVDA | Aşk | Kara sevda
+NEŞE | Sevinç | Keyif
+SEVİNÇ | Neşe | Mutluluk
+KEDER | Hüzün, tasa | Dert
+HÜZÜN | Keder | Burukluk
+DERT | Tasa | Sıkıntı
+TASA | Kaygı, üzüntü | Dert
+KORKU | Endişe, dehşet | Ürküntü
+ÖFKE | Hiddet, kızgınlık | Gazap
+HİDDET | Öfke | Kızgınlık
+BARIŞ | Sulh | Savaş karşıtı
+SULH | Barış | Eski dilde barış
+SAVAŞ | Harp | Muharebe
+HARP | Savaş | Telli bir çalgı
+ZAFER | Utku | Yengi
+UTKU | Zafer | Yengi
+DOĞRU | Yanlış karşıtı | Düz
+YANLIŞ | Hata | Doğru karşıtı
+HATA | Yanlış | Kusur
+KUSUR | Eksik, hata | Ayıp
+AYIP | Utanılacak durum | Kusur
+ŞEREF | Onur | Haysiyet
+ONUR | Şeref | İzzetinefis
+İZZET | Saygınlık, ikram | Onur
+SAYGI | Hürmet | İhtiram
+HÜRMET | Saygı | İhtiram
+ÖDÜL | Mükâfat | Kazanana verilen
+CEZA | Suçun karşılığı | Kabahatin bedeli
+SUÇ | Kabahat | Cürüm
+KABAHAT | Suç | Kusur
+HAK | Adalet | Pay
+ADALET | Hak | Hakkaniyet
+YASA | Kanun | Mevzuat
+KANUN | Yasa | Telli bir çalgı
+KURAL | Kaide | Uyulması gereken ilke
+KAİDE | Kural | Temel, taban
+DEVLET | Bir ülkenin siyasi örgütü | Hükümet
+MİLLET | Ulus | Halk
+ULUS | Millet | Bartın'ın bir ilçesi
+HALK | Ahali | Kamu
+VATAN | Yurt | Anayurt
+YURT | Vatan | Öğrenci barınağı
+BAYRAK | Sancak | Al ...
+SANCAK | Bayrak | Geminin sağ yanı
+ORDU | Askerî güç | Karadeniz ili
+ASKER | Er | Ordu mensubu
+ER | Asker | Erkek, yiğit
+KALE | Hisar | Futbolda gol atılan yer
+HİSAR | Kale | Sur
+SUR | Şehir duvarı | Kale duvarı
+SARAY | Hükümdar konutu | Kasr
+TAHT | Hükümdar koltuğu | Padişah tahtı
+TAÇ | Kral başlığı | Hükümdar başlığı
+KRAL | Hükümdar | Satrançta en önemli taş
+HAKAN | Türk hükümdarı | Kağan
+HAN | Hükümdar unvanı | Kervansaray
+SULTAN | Hükümdar | Padişah
+PADİŞAH | Osmanlı hükümdarı | Sultan
+VEZİR | Padişahın yardımcısı | Satrançta güçlü taş
+PAŞA | Osmanlı'da yüksek rütbe | General
+AĞA | Köy büyüğü | Toprak sahibi
+BEY | Erkeklere saygı sözü | Beylik yöneticisi
+HANIM | Kadınlara saygı sözü | Bayan
+ZENGİN | Varlıklı | Yoksul karşıtı
+FAKİR | Yoksul | Zengin karşıtı
+YOKSUL | Fakir | Varlıksız
+PARA | Nakit | Akçe
+AKÇE | Osmanlı gümüş parası | Para
+ALTIN | Sarı değerli maden | Ziynet
+GÜMÜŞ | Beyaz değerli maden | Simli
+ELMAS | En sert değerli taş | Pırlanta
+İNCİ | İstiridyede oluşan değerli tane | Dürr
+YAKUT | Kırmızı değerli taş | Kırmızı mücevher
+ZÜMRÜT | Yeşil değerli taş | Yeşil mücevher
+FİRUZE | Mavi-yeşil değerli taş | Turkuaz
+KEHRİBAR | Taşlaşmış ağaç reçinesi | Tespih yapılan sarı taş
+MERCAN | Denizde oluşan kırmızı kalker | Deniz dibi resifi
+CEVİZ | Sert kabuklu yemiş | Ağacı mobilyada kullanılan yemiş
+İŞ | Görev | Meslek, uğraş
+GÖREV | Vazife | Yapılması gereken iş
+VAZİFE | Görev | Ödev
+ÖDEV | Görev | Okulda verilen ev çalışması
+EMEK | Çaba | Uğraş
+ÇABA | Gayret | Uğraş
+GAYRET | Çaba | Azim
+AZİM | Kararlılık | Gayret
+HIZ | Sürat | Çabukluk
+SÜRAT | Hız | Çabukluk
+YAVAŞ | Ağır | Hızlı karşıtı
+ÇABUK | Hızlı | Tez
+TEZ | Çabuk | Bilimsel çalışma
+GEÇ | Erken karşıtı | Vakti geçmiş
+ERKEN | Geç karşıtı | Vaktinden önce
+ESKİ | Yeni karşıtı | Kadim
+YENİ | Eski karşıtı | Taze
+TAZE | Bayat karşıtı | Yeni
+BAYAT | Taze karşıtı | Eskimiş
+KADİM | Çok eski | Eski
+BÜYÜK | İri | Küçük karşıtı
+KÜÇÜK | Ufak | Büyük karşıtı
+UFAK | Küçük | Minik
+İRİ | Büyük | Kocaman
+UZUN | Kısa karşıtı | Boylu
+KISA | Uzun karşıtı | Bodur
+GENİŞ | Dar karşıtı | Enli
+DAR | Geniş karşıtı | Sıkışık
+DERİN | Sığ karşıtı | Dipsiz
+SIĞ | Derin karşıtı | Az derin
+YÜKSEK | Alçak karşıtı | Yüce
+ALÇAK | Yüksek karşıtı | Namert
+YÜCE | Yüksek | Ulu
+ULU | Yüce | Büyük
+SICAK | Soğuk karşıtı | Isı veren
+SOĞUK | Sıcak karşıtı | Ayaz
+AYAZ | Kuru soğuk | Bulutsuz soğuk gece
+ILIK | Ne sıcak ne soğuk | Ilıman
+SERİN | Hafif soğuk | Esintili
+ISLAK | Kuru karşıtı | Yaş
+YAŞ | Islak | Ömür süresi
+KURU | Islak karşıtı | Susuz
+AÇ | Tok karşıtı | Karnı boş
+TOK | Aç karşıtı | Doymuş
+AĞIR | Hafif karşıtı | Yavaş
+HAFİF | Ağır karşıtı | Yeğni
+SERT | Yumuşak karşıtı | Katı
+YUMUŞAK | Sert karşıtı | Nazik
+KATI | Sıvı karşıtı | Sert
+SIVI | Akışkan madde | Katı karşıtı
+GAZ | Buhar halindeki madde | Hava gibi madde
+TATLI | Şekerli | Acı karşıtı
+ACI | Tatlı karşıtı | Keder
+EKŞİ | Limon tadı | Mayhoş
+TUZLU | Tuzu çok | Pahalı
+GÜZEL | Hoş | Çirkin karşıtı
+ÇİRKİN | Güzel karşıtı | Hoş olmayan
+TEMİZ | Pak | Kirli karşıtı
+PAK | Temiz | Arı
+KİRLİ | Temiz karşıtı | Pis
+AÇIK | Kapalı karşıtı | Belirgin
+KAPALI | Açık karşıtı | Örtülü
+DOLU | Boş karşıtı | Buz taneleri halinde yağış
+BOŞ | Dolu karşıtı | Anlamsız
+AZ | Çok karşıtı | Biraz
+ÇOK | Az karşıtı | Fazla
+FAZLA | Çok | Artık
+EKSİK | Noksan | Tam karşıtı
+TAM | Eksiksiz | Bütün
+YARIM | Buçuk | Yarısı olan
+ÇİFT | Tek karşıtı | İkili
+TEK | Çift karşıtı | Yalnız
+YALNIZ | Tek başına | Kimsesiz
+BİRLİK | Beraberlik | İttifak
+ORTAK | Paydaş | Hissedar
+İLK | Birinci | Son karşıtı
+SON | Bitiş | İlk karşıtı
+SONUÇ | Netice | Akıbet
+NETİCE | Sonuç | Akıbet
+ÖNCE | Evvel | Sonra karşıtı
+SONRA | Ardından | Önce karşıtı
+EVVEL | Önce | Eski zaman
+ŞİMDİ | Bu anda | Hemen
+HEMEN | Derhal | Şimdi
+DERHAL | Hemen | Vakit kaybetmeden
+DAİMA | Her zaman | Sürekli
+ASLA | Hiçbir zaman | Katiyen
+EVET | Olumlu yanıt | Hayır karşıtı
+HAYIR | Olumsuz yanıt | İyilik
+İYİ | Kötü karşıtı | Hayırlı
+KÖTÜ | İyi karşıtı | Fena
+FENA | Kötü | İyi değil
+NİYET | Maksat | Kast
+AMAÇ | Gaye | Hedef
+GAYE | Amaç | Erek
+HEDEF | Nişan | Amaç
+EREK | Amaç | Hedef
+YÖN | Taraf | İstikamet
+KUZEY | Şimal | Pusulanın gösterdiği yön
+GÜNEY | Cenup | Kuzey karşıtı
+DOĞU | Şark | Güneşin doğduğu yön
+BATI | Garp | Güneşin battığı yön
+ŞARK | Doğu | Doğu ülkeleri
+GARP | Batı | Batı ülkeleri
+SAĞ | Sol karşıtı | Canlı
+SOL | Sağ karşıtı | Bir nota
+ÖN | Arka karşıtı | Ön taraf
+ARKA | Ön karşıtı | Sırt
+ALT | Üst karşıtı | Aşağı
+ÜST | Alt karşıtı | Yukarı
+İÇ | Dış karşıtı | Dahil
+DIŞ | İç karşıtı | Haricî
+ORTA | Merkez | Çankırı'nın bir ilçesi
+MERKEZ | Orta nokta | Bir şeyin tam ortası
+UÇ | Kenar, sivri baş | Son nokta
+KENAR | Kıyı | Uç
+KIYI | Sahil | Deniz kenarı
+SAHİL | Kıyı | Deniz kenarı
+LİMAN | Gemilerin barındığı yer | İskele
+İSKELE | Vapurun yanaştığı yer | Geminin sol yanı
+GEMİ | Büyük deniz taşıtı | Vapur
+VAPUR | Buharlı gemi | İstanbul'un deniz taşıtı
+KAYIK | Küçük tekne | Sandal
+SANDAL | Küreklerle yürütülen küçük tekne | Yazlık ayakkabı
+KÜREK | Tekneyi yürüten araç | Kar ...
+YELKEN | Rüzgârla tekneyi yürüten bez | Yelkenli
+DÜMEN | Gemiyi yönlendiren araç | Kılavuz
+TREN | Raylı taşıt | Lokomotifli taşıt
+RAY | Trenin üzerinde gittiği demir | Tren yolu
+OTOBÜS | Toplu taşıma aracı | Şehirlerarası ...
+ARABA | Otomobil | Taşıt
+TEKER | Dönen yuvarlak parça | Arabanın lastikli parçası
+UÇAK | Hava taşıtı | Tayyare
+TAYYARE | Uçak | Eski dilde uçak
+BALON | Şişirilen oyuncak | Sıcak hava ...
+OYUN | Eğlence | Tiyatro eseri
+OYUNCAK | Çocukların oynadığı eşya | Bebek, top
+TOP | Futbol oynanan yuvarlak | Eski savaş silahı
+ŞAKA | Latife | Takılma
+LATİFE | Şaka | Nükte
+MASAL | Bir varmış bir yokmuş | Hikâye
+HİKÂYE | Öykü | Masal
+ÖYKÜ | Hikâye | Kısa anlatı
+ŞİİR | Manzum eser | Nazım
+RÜYA | Düş | Uykuda görülen
+DÜŞ | Rüya | Hayal
+HAYAL | Düş | Tasarım
+UYKU | Dinlenme hali | Uyumak
+UYANIK | Uyumayan | Açıkgöz
+YORGUN | Bitkin | Dinç karşıtı
+DİNÇ | Zinde | Yorgun karşıtı
+HASTA | Rahatsız | Sağlıklı karşıtı
+İLAÇ | Deva | Hastalığa çare
+DEVA | İlaç | Çare
+AĞRI | Sızı | Acı
+SIZI | Hafif ağrı | Acı
+YARA | Zedelenme | Bere
+ÇARŞI | Pazar yeri | Alışveriş yeri
+PAZAR | Haftanın son günü | Semt pazarı
+DÜKKÂN | Mağaza | Satış yeri
+FİYAT | Paha | Ederi
+PAHA | Değer, fiyat | Eder
+EDER | Fiyat | Değer
+UCUZ | Pahalı karşıtı | Ekonomik
+PAHALI | Ucuz karşıtı | Kıymetli
+KÂR | Kazanç | Zarar karşıtı
+ZARAR | Ziyan | Kâr karşıtı
+ZİYAN | Zarar | Kayıp
+BORÇ | Ödenecek para | Alacak karşıtı
+KİRA | Ev için ödenen aylık bedel | Kiracının ödediği
+VERGİ | Devlete ödenen para | Harç
+@zorluk 2
+ŞEBNEM | Çiy | Sabah çiyi
+NAM | Ün, şöhret | Ad
+ÜN | Şöhret | Nam
+ŞAN | Ün, şöhret | Şöhret
+ŞÖHRET | Ün | Şan
+İTİBAR | Saygınlık | Güven
+NÜKTE | İnce anlamlı söz | Espri
+ESPRİ | Nükte | Şaka
+TEVAZU | Alçakgönüllülük | Kibir karşıtı
+KİBİR | Büyüklenme | Gurur
+GURUR | Kendini beğenme | Övünç
+İHANET | Hainlik | Vefasızlık
+VEFA | Sadakat | Bağlılık
+SADAKAT | Bağlılık | Vefa
+CÖMERT | Eli açık | Cimri karşıtı
+CİMRİ | Eli sıkı | Pinti
+PİNTİ | Cimri | Hasis
+HASİS | Pinti | Cimri
+KADER | Alın yazısı | Yazgı
+YAZGI | Kader | Alın yazısı
+TALİH | Şans | Baht
+BAHT | Talih | Kısmet
+ŞANS | Talih | Uğur
+UĞUR | Şans | Kısmet
+KISMET | Nasip | Kader
+NASİP | Kısmet | Pay
+ARZU | İstek | Dilek
+DİLEK | Arzu | Temenni
+İSTEK | Arzu | Talep
+TALEP | İstek | Dilek
+EMEL | Ülkü, arzu | Hedef
+ÜLKÜ | İdeal | Emel
+ÖZLEM | Hasret | Burukluk
+HASRET | Özlem | Ayrılık acısı
+SILA | Doğup büyünen yer | Gurbet karşıtı
+GURBET | Yaban ellerde yaşama | Sıla karşıtı
+MEMLEKET | Vatan, yurt | Doğup büyünen yer
+DİYAR | Ülke, memleket | Yurt
+YABAN | Issız yer | Yabancı
+ISSIZ | Tenha | Boş
+TENHA | Issız | Kalabalık karşıtı
+ÇOBAN | Sürü güden | Davar güden kimse
+SÜRÜ | Hayvan topluluğu | Kalabalık
+AĞIL | Hayvanların barınağı | Koyun barınağı
+AHIR | Büyükbaş hayvan barınağı | Ahır
+KÜMES | Tavuk barınağı | Kanatlı barınağı
+TARLA | Ekilen toprak | Ekim alanı
+BAĞ | Üzüm bahçesi | İp, düğüm
+BAHÇE | Bostan, çiçeklik | Ağaçlık alan
+BOSTAN | Sebze bahçesi | Kavun karpuz tarlası
+HARMAN | Tahılın ayrıldığı yer | Karışım
+TOHUM | Ekilen tane | Döl
+FİDAN | Genç ağaç | Fide
+FİDE | Fidan | Dikilen küçük bitki
+KÖK | Bitkinin topraktaki kısmı | Soy
+DAL | Ağacın kolu | Branş
+YAPRAK | Ağacın yeşil kısmı | Kitabın sayfası
+TOMURCUK | Gonca | Açılmamış çiçek
+GONCA | Tomurcuk | Açılmamış gül
+DİKEN | Gülün sivri kısmı | Batan sivri uç
+ÇİÇEK | Bitkinin renkli kısmı | Gül, lale...
+MEYVE | Yemiş | Ağaç ürünü
+YEMİŞ | Meyve | Kuru yemiş
+KABUK | Dış örtü | Kılıf
+ÇEKİRDEK | Meyvenin içindeki tohum | Hücre merkezi
+SAP | Bitki gövdesi | Tutamak
+ÇAPA | Toprağı kabartma aleti | Gemi demiri
+TIRPAN | Ekin biçme aracı | Orak gibi uzun alet
+ORAK | Ekin biçme aleti | Yarım ay biçimli alet
+NADAS | Toprağı dinlendirme | Ekilmeden bırakılan tarla
+HASAT | Ürün toplama | Rekolte
+REKOLTE | Hasat miktarı | Ürün
+ÜRÜN | Mahsul | Verim
+MAHSUL | Ürün | Ekin
+EKİN | Tahıl | Mahsul
+TAHIL | Hububat | Buğday, arpa...
+BUĞDAY | Ekmeklik tahıl | Unu yapılan tahıl
+ARPA | Biranın tahılı | Göz kapağındaki şiş
+ÇAVDAR | Kara ekmek tahılı | Tahıl türü
+YULAF | Kahvaltılık gevreği yapılan tahıl | Atların yediği tahıl
+MISIR | Patlamış ... | Afrika ülkesi
+ÇELTİK | Kabuklu pirinç | Pirinç tarlası
+UN | Tahılın öğütülmüşü | Ekmek hamuru malzemesi
+DEĞİRMEN | Tahıl öğüten yer | Yel ...
+ÇARK | Dönen tekerlek | Değirmen ya da saat düzeneğindeki dişli
+ÇEŞME | Su akan yapı | İzmir'in ilçesi
+KUYU | Yeraltı su çukuru | Derin çukur
+KOVA | Su taşıma kabı | Burç
+TESTİ | Su kabı | Toprak kap
+SÜRAHİ | Su kabı | Cam su kabı
+BARDAK | Su içilen kap | Kadeh
+FİNCAN | Kahve kabı | Kulplu küçük kap
+TABAK | Yemek kabı | Servis tabağı
+KAŞIK | Çorba içme aracı | Tatlı ...
+ÇATAL | Yemek aracı | Yol ayrımı
+BIÇAK | Kesici alet | Keskin ağızlı alet
+TENCERE | Yemek pişirme kabı | Düdüklü ...
+TAVA | Kızartma kabı | Sahan
+SAHAN | Yayvan tava | Yumurta pişirilen kap
+KAZAN | Büyük tencere | Tataristan'ın başkenti
+OCAK | Pişirme yeri | Yılın ilk ayı
+FIRIN | Ekmek pişirilen yer | Kızgın ocak
+SOBA | Isıtıcı | Kışın yakılan ısıtıcı
+MANGAL | Kömür yakılan kap | Izgara
+ODUN | Yakacak ağaç | Yakılan kütük
+KÖMÜR | Kara yakacak | Kok ...
+KÜL | Yanmış şeyin kalıntısı | Kül rengi
+DUMAN | Yanan şeyden çıkan gaz | Tütsü
+KIVILCIM | Ateşten sıçrayan parça | Çakım
+ALEV | Ateş dili | Yalaz
+KOR | Ateşin yanan kömürü | Közleme ateşi
+KÖZ | Kor | Közlenmiş
+BACA | Dumanın çıktığı yer | Ocak bacası
+KİLİM | Düz dokuma yaygı | Yer örtüsü
+HALI | İlmekli yer döşemesi | Uşak'ın meşhur dokuması
+YORGAN | Yatakta örtünülen | Pamuklu örtü
+YASTIK | Baş konan yumuşak eşya | Kuştüyü ...
+MİNDER | Oturulan yastık | Yer yastığı
+SEDİR | Divan | Ağaç türü
+DİVAN | Sedir | Şiir kitabı
+SANDIK | Çeyiz kutusu | Oy ...
+ÇEYİZ | Gelinin eşyası | Drahoma
+DÜĞÜN | Evlenme töreni | Nikâh
+NİKÂH | Evlenme akdi | Düğün
+BAYRAM | Kutlama günü | Şeker ...
+TATİL | Dinlenme zamanı | Yaz ...
+YOLCU | Seyyah | Gezgin
+SEYYAH | Gezgin | Turist
+KERVAN | Deve katarı | Yük taşıyan topluluk
+KATAR | Dizi | Körfez ülkesi
+HANE | Ev | Kare
+AHALİ | Halk | Bir yerde yaşayanlar
+NÜFUS | Bir yerde yaşayan insan sayısı | Kimlik
+KİMLİK | Hüviyet | Nüfus cüzdanı
+İMZA | Paraf | Ad soyad atma
+MÜHÜR | Damga | Kaşe
+DAMGA | Mühür | İz
+KAŞE | Mühür | Ağrı kesici hap
+@zorluk 3
+MUALLİM | Öğretmen | Eski dilde öğretmen
+MALUMAT | Bilgi | Haber
+CEZİRE | Ada | Eski dilde ada
+NEVA | Nasip, pay | Bir makam
+GAM | Keder, tasa | Ses dizisi
+MELAL | Usanç, bezginlik | Hüzün
+ELEM | Acı, keder | Elem
+FERAH | Geniş, aydınlık | Bir kız adı
+HAZ | Zevk | Lezzet
+ZEVK | Haz | Keyif
+KEYİF | Zevk | Neşe
+SEFA | Gönül rahatlığı | Hoşnutluk
+CEFA | Eziyet | Sıkıntı
+EZİYET | Cefa | İşkence
+ŞEFKAT | Acıma, sevgi | Merhamet
+MERHAMET | Acıma | Şefkat
+İNSAF | Hakkaniyet | Vicdan
+VİCDAN | İç ses | Ahlak bilinci
+AHLAK | Töre | Huy
+TÖRE | Gelenek | Örf
+ÖRF | Gelenek | Töre
+ADET | Görenek | Alışkanlık
+ALIŞKANLIK | İtiyat | Huy
+HUY | Mizaç | Tabiat
+MİZAÇ | Huy | Karakter
+TABİAT | Doğa | Huy
+DOĞA | Tabiat | Çevre
+EVREN | Kâinat | Ankara'nın bir ilçesi
+KÂİNAT | Evren | Âlem
+ÂLEM | Dünya, evren | Eğlence
+ARZ | Yer, dünya | Sunma
+ZEMİN | Yer | Taban
+TABAN | Ayak altı | Zemin
+TAVAN | Odanın üst yüzü | En üst sınır
+ÇATIK | Asık | Kaşları ... surat
+ASIK | Somurtkan | Çatık
+ŞİŞ | Kebap demiri | Kabarık
+OBA | Göçebe çadırı | Aşiret
+OTAĞ | Hükümdar çadırı | Büyük çadır
+ÇADIR | Geçici barınak | Kamp ...
+AŞİRET | Kabile | Oymak
+OYMAK | Boy | Aşiret
+BOY | Uzunluk | Soy, oymak
+SOY | Nesil, ırk | Kök
+NESİL | Kuşak | Soy
+KUŞAK | Nesil | Bel bağı
+ÖNDER | Lider | Rehber
+LİDER | Önder | Başkan
+REHBER | Kılavuz | Yol gösteren
+KILAVUZ | Rehber | Yol gösteren
+ÜSTAT | Usta | Büyük sanatçı
+USTA | İşini iyi bilen | Kalfanın üstü
+KALFA | Çırakla usta arası | Yamak
+ÇIRAK | Yamak | Usta adayı
+YAMAK | Çırak | Yardımcı
+AMELE | İşçi | Rençper
+RENÇPER | Çiftçi, işçi | Amele
+IRGAT | Tarım işçisi | Amele
+LONCA | Esnaf birliği | Ahilik örgütü
+AHİ | Esnaf örgütü üyesi | Ahilik

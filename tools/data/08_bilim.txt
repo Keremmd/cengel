@@ -1,0 +1,366 @@
+# Bilim, teknoloji, insan vücudu, meslekler, birimler
+@kategori Bilim
+@zorluk 1
+GÜNEŞ | Dünya'ya ışık veren yıldız | Gündüzün ışık kaynağı
+MARS | Kızıl gezegen | Savaş tanrısının adını taşıyan gezegen
+VENÜS | Çoban Yıldızı | Dünya'nın komşu gezegeni
+JÜPİTER | En büyük gezegen | Büyük Kırmızı Leke'nin gezegeni
+SATÜRN | Halkalı gezegen | Güneş'e altıncı yakın gezegen
+MERKÜR | Güneş'e en yakın gezegen | En küçük gezegen
+URANÜS | Yan yatmış gezegen | Yedinci gezegen
+NEPTÜN | Güneş'e en uzak gezegen | Mavi gaz devi
+GEZEGEN | Yıldız çevresinde dönen gök cismi | Seyyare
+UYDU | Gezegen çevresinde dönen gök cismi | Peyk
+ATOM | Maddenin yapı taşı | Çekirdek ve elektronlardan oluşan
+HÜCRE | Canlıların yapı birimi | Hapishane odası
+OKSİJEN | Soluduğumuz gaz | Simgesi O olan element
+KARBON | Simgesi C olan element | Elmasın ve grafitin elementi
+DEMİR | Simgesi Fe olan element | Paslanan metal
+BAKIR | Simgesi Cu olan element | Kırmızımsı metal
+ALTIN | Simgesi Au olan element | Sarı değerli metal
+GÜMÜŞ | Simgesi Ag olan element | Beyaz değerli metal
+KURŞUN | Simgesi Pb olan element | Ağır gri metal
+ÇİNKO | Simgesi Zn olan element | Galvanize metal
+CIVA | Simgesi Hg olan element | Sıvı metal
+AZOT | Simgesi N olan element | Havanın büyük kısmını oluşturan gaz
+HİDROJEN | Simgesi H olan element | En hafif element
+HELYUM | Simgesi He olan element | Balon gazı
+NEON | Simgesi Ne olan element | Tabela ışığı gazı
+@zorluk 2
+FE | Demirin simgesi | Ferrum
+CU | Bakırın simgesi | Cuprum
+AU | Altının simgesi | Aurum
+AG | Gümüşün simgesi | Argentum
+PB | Kurşunun simgesi | Plumbum
+ZN | Çinkonun simgesi | Zinc
+HG | Cıvanın simgesi | Hydrargyrum
+NA | Sodyumun simgesi | Natrium
+KR | Kriptonun simgesi | Kripton
+CA | Kalsiyumun simgesi | Kalsiyum
+AL | Alüminyumun simgesi | Hafif metal
+SN | Kalayın simgesi | Stannum
+NE | Neonun simgesi | Neon
+HE | Helyumun simgesi | Helyum
+@zorluk 3
+Lİ | Lityumun simgesi | Pil metali
+MG | Magnezyumun simgesi | Magnezyum
+CL | Klorun simgesi | Klor
+AR | Argonun simgesi | Asal gaz
+Sİ | Silisyumun simgesi | Çiplerin elementi
+CO | Kobaltın simgesi | Kobalt
+Nİ | Nikelin simgesi | Nikel
+RA | Radyumun simgesi | Curie'nin elementi
+RN | Radonun simgesi | Radyoaktif gaz
+KU | Kurçatovyumun eski simgesi | Kurçatovyum simgesi
+TA | Tantalın simgesi | Tantal
+Tİ | Titanın simgesi | Titan
+BA | Baryumun simgesi | Baryum
+CR | Kromun simgesi | Krom
+MN | Manganezin simgesi | Manganez
+GA | Galyumun simgesi | Galyum
+GE | Germanyumun simgesi | Germanyum
+SE | Selenyumun simgesi | Selenyum
+BR | Bromun simgesi | Brom
+RB | Rubidyumun simgesi | Rubidyum
+SR | Stronsiyumun simgesi | Stronsiyum
+PT | Platinin simgesi | Platin
+İR | İridyumun simgesi | İridyum
+OS | Osmiyumun simgesi | Osmiyum
+Bİ | Bizmutun simgesi | Bizmut
+PO | Polonyumun simgesi | Polonyum
+AM | Amerikyumun simgesi | Amerikyum
+CM | Küriyumun simgesi | Küriyum
+ER | Erbiyumun simgesi | Asker
+SM | Samaryumun simgesi | Samaryum
+TB | Terbiyumun simgesi | Terbiyum
+TE | Tellürün simgesi | Tellür
+SB | Antimonun simgesi | Antimon
+İN | İndiyumun simgesi | İndiyum
+RU | Rutenyumun simgesi | Rutenyum
+RH | Rodyumun simgesi | Rodyum
+PD | Paladyumun simgesi | Paladyum
+CD | Kadmiyumun simgesi | Kadmiyum
+NB | Niyobyumun simgesi | Niyobyum
+ZR | Zirkonyumun simgesi | Zirkonyum
+GD | Gadolinyumun simgesi | Gadolinyum
+LA | Lantanın simgesi | Altıncı nota
+CE | Seryumun simgesi | Seryum
+ND | Neodimyumun simgesi | Neodimyum
+PR | Praseodimyumun simgesi | Praseodimyum
+@zorluk 2
+KALSİYUM | Kemiklerin minerali | Simgesi Ca olan element
+SODYUM | Simgesi Na olan element | Sofra tuzunun metali
+POTASYUM | Simgesi K olan element | Muzda bol bulunan mineral
+FOSFOR | Simgesi P olan element | Kibrit başındaki element
+KÜKÜRT | Simgesi S olan element | Çürük yumurta kokulu element
+KLOR | Simgesi Cl olan element | Havuz suyunu temizleyen gaz
+İYOT | Simgesi I olan element | Yaraya sürülen element
+URANYUM | Simgesi U olan element | Nükleer yakıt
+PLATİN | Simgesi Pt olan element | Değerli beyaz metal
+KALAY | Simgesi Sn olan element | Bakır kapları kaplayan metal
+NİKEL | Simgesi Ni olan element | Paralarda kullanılan metal
+KROM | Simgesi Cr olan element | Parlak kaplama metali
+TİTAN | Simgesi Ti olan element | Hafif ve sağlam metal
+ARGON | Simgesi Ar olan element | Asal gaz
+RADON | Simgesi Rn olan element | Radyoaktif asal gaz
+KRİPTON | Simgesi Kr olan element | Süpermen'in gezegeni
+MOLEKÜL | Atomlardan oluşan yapı | Bileşiğin en küçük birimi
+ELEKTRON | Eksi yüklü parçacık | Atom çekirdeği çevresinde dolanan
+PROTON | Artı yüklü parçacık | Çekirdekteki pozitif parçacık
+NÖTRON | Yüksüz parçacık | Çekirdekteki yüksüz parçacık
+İYON | Yüklü atom | Elektriksel yüklü tanecik
+ASİT | Turnusolü kırmızıya çeviren madde | Baz karşıtı
+BAZ | Asit karşıtı | Turnusolü maviye çeviren madde
+TUZ | Asit ve bazın tepkimesinden oluşan | Sofra ...
+ENERJİ | İş yapabilme yeteneği | Güç
+KUVVET | Newton cinsinden ölçülen | Güç
+HIZ | Yol bölü zaman | Sürat
+IŞIK | Saniyede üç yüz bin kilometre yol alan | Nur
+SES | Havada yayılan titreşim | Seda
+ISI | Sıcaklık enerjisi | Kalori
+MIKNATIS | Demiri çeken | Manyetik taş
+PUSULA | Kuzeyi gösteren alet | Yön bulma aracı
+TERMOMETRE | Sıcaklık ölçer | Derece
+BAROMETRE | Basınç ölçer | Hava basıncı aleti
+MİKROSKOP | Küçük şeyleri büyütür | Lensli inceleme aracı
+TELESKOP | Yıldızları gösteren | Dürbün
+DÜRBÜN | Uzağı yakın gösteren | Çift gözlü ...
+MERCEK | Işığı kıran cam | Lens
+LENS | Mercek | Kontakt ...
+PRİZMA | Işığı renklerine ayıran | Üçgen cam
+GALAKSİ | Gökada | Samanyolu
+GÖKADA | Galaksi | Yıldız sistemi
+SAMANYOLU | İçinde bulunduğumuz galaksi | Gökada
+KUYRUKLU | ... yıldız | Kuyruğu olan
+METEOR | Akan yıldız | Göktaşı
+ASTRONOT | Uzay yolcusu | Kozmonot
+ROKET | Uzaya giden araç | Füze
+YÖRÜNGE | Gök cisminin dolandığı yol | Rota
+TUTULMA | Güneşin ya da Ayın kararması | Ay ...
+DEPREM | Zelzele | Yer sarsıntısı
+ZELZELE | Deprem | Yer sarsıntısı
+YANARDAĞ | Volkan | Lav püskürten dağ
+VOLKAN | Yanardağ | Etna gibi
+LAV | Yanardağdan çıkan erimiş kaya | Magma
+MAGMA | Yer altındaki erimiş kaya | Lav
+FOSİL | Taşlaşmış canlı kalıntısı | Dinozor kemiği
+DİNOZOR | Nesli tükenmiş dev sürüngen | Jura Parkı
+EVRİM | Darwin'in kuramı | Gelişim
+GEN | Kalıtım birimi | DNA parçası
+DNA | Kalıtım molekülü | Sarmal molekül
+VİRÜS | Mikroskobik hastalık etkeni | Bilgisayar zararlısı
+MİKROP | Hastalık yapan canlı | Bakteri
+BAKTERİ | Tek hücreli canlı | Mikrop
+AŞI | Hastalığa karşı bağışıklık | İğne
+@kategori Teknoloji
+@zorluk 1
+BİLGİSAYAR | Kompüter | Elektronik beyin
+EKRAN | Görüntü yüzeyi | Monitör
+KLAVYE | Tuşlu giriş aracı | Bilgisayar tuşları
+FARE | Bilgisayarın imleç aracı | Kemirgen
+İNTERNET | Ağların ağı | Web
+ROBOT | Otomatik makine | Yapay insan
+PİL | Elektrik deposu | Batarya
+KABLO | Elektrik teli | Şarj ...
+UYGULAMA | Telefon programı | Aplikasyon
+OYUN | Bilgisayar ... | Eğlence
+@zorluk 2
+YAZILIM | Bilgisayar programı | Program
+DONANIM | Bilgisayarın fiziksel parçaları | Teçhizat
+İŞLEMCİ | Bilgisayarın beyni | CPU
+BELLEK | Hafıza | RAM
+YAZICI | Kâğıda basan cihaz | Printer
+TARAYICI | Web gezgini | Belge tarayan cihaz
+ŞİFRE | Parola | Kod
+PAROLA | Şifre | Gizli sözcük
+SUNUCU | Server | Ana bilgisayar
+VERİ | Bilgi, data | Data
+DOSYA | Klasördeki belge | Evrak
+KLASÖR | Dosya kabı | Dizin
+MESAJ | İleti | Kısa ...
+İLETİ | Mesaj | Haber
+LAZER | Yoğun ışık demeti | Işın
+RADAR | Uçakları algılayan | Hız ...
+UYDU | Yayın yapan yapay gök cismi | Çanak anten
+ANTEN | Sinyal alıcı | Böcek duyargası
+@kategori İnsan ve Sağlık
+@zorluk 1
+BAŞ | Kafa | Baş ağrısı
+EL | Parmaklı organ | Yabancı
+AYAK | Yürüme organı | Basamak
+KOL | Omuzdan ele uzanan | Kol saati
+BACAK | Kalçadan ayağa uzanan | But
+GÖZ | Görme organı | Pınar
+KULAK | İşitme organı | Duyma organı
+BURUN | Koku alma organı | Çıkıntı
+AĞIZ | Yemek yenen organ | Lehçe
+DİŞ | Çiğneme organı | Azı ...
+DİL | Tat alma organı | Lisan
+KALP | Kan pompalayan organ | Yürek
+YÜREK | Kalp | Cesaret
+KAN | Damarlarda dolaşan | Al
+DAMAR | Kan yolu | Atardamar
+KEMİK | İskeleti oluşturan | Kemik
+KAS | Hareket organı | Adale
+ADALE | Kas | Pazı
+DERİ | Vücudu örten | Cilt
+CİLT | Deri | Kitap kabı
+SAÇ | Başı örten tel | Perçem
+KAŞ | Göz üstündeki kıl | Antalya'nın ilçesi
+KİRPİK | Göz kapağındaki kıl | Göz kılı
+PARMAK | Elin uzantısı | Başparmak
+TIRNAK | Parmak ucundaki sert örtü | Tırnak işareti
+OMUZ | Kolun gövdeye bağlandığı yer | Omuz omuza
+SIRT | Gövdenin arkası | Bayır
+BEL | Gövdenin ortası | Kürek
+DİZ | Bacağın büküldüğü yer | Diz kapağı
+DİRSEK | Kolun büküldüğü yer | Dirsek çürütmek
+BOYUN | Başı gövdeye bağlayan | Gerdan
+KARIN | Mide bölgesi | Göbek
+MİDE | Sindirim organı | Karın
+AKCİĞER | Solunum organı | Ciğer
+BÖBREK | Kanı süzen organ | Böbrek taşı
+KARACİĞER | Safra üreten organ | Ciğer
+BEYİN | Düşünme organı | Kafa
+SİNİR | Duyuları ileten | Öfke
+NABIZ | Kalp atışı | Nabız saymak
+ATEŞ | Yüksek vücut sıcaklığı | Alev
+GRİP | Soğuk algınlığı | Nezle
+NEZLE | Burun akıntılı hastalık | Grip
+ÖKSÜRÜK | Boğaz tahrişi | Hapşırık
+AŞI | Koruyucu iğne | Bağışıklık
+@zorluk 2
+AORT | Ana atardamar | Kalpten çıkan damar
+KORNEA | Saydam tabaka | Gözün ön zarı
+RETİNA | Ağ tabaka | Gözün görüntü katmanı
+İRİS | Gözün renkli kısmı | Göz bebeğini çevreleyen
+DALAK | Kan yapan organ | Karın organı
+PANKREAS | İnsülin üreten organ | Salgı bezi
+SAFRA | Öd | Karaciğer salgısı
+ÖD | Safra | Öd kesesi
+İSKELET | Kemik çatı | Kemikler
+KAFATASI | Beyni koruyan kemik | Baş kemiği
+OMURGA | Bel kemiği | Omur dizisi
+KABURGA | Göğüs kemiği | Pirzola
+LEĞEN | Kalça kemiği | Çamaşır kabı
+DİYABET | Şeker hastalığı | Şeker
+ALERJİ | Aşırı duyarlılık | Bahar ...
+ŞIRINGA | Enjektör | İğne
+ENJEKTÖR | Şırınga | İğne
+NEŞTER | Cerrah bıçağı | Bisturi
+ALÇI | Kırık sarısı | Sıva malzemesi
+SARGI | Bandaj | Yara bezi
+BANDAJ | Sargı | Yara sargısı
+VİTAMİN | Besin öğesi | A, B, C, D...
+PROTEİN | Etteki besin öğesi | Yapı taşı besin
+@kategori Meslekler
+@zorluk 1
+DOKTOR | Hekim | Hastaları iyileştiren
+HEKİM | Doktor | Tabip
+TABİP | Hekim | Doktor
+HEMŞİRE | Hastaya bakan sağlık görevlisi | Sağlık memuru
+POLİS | Güvenlik görevlisi | Emniyet memuru
+ÖĞRETMEN | Ders anlatan | Muallim
+AŞÇI | Yemek pişiren | Şef
+FIRINCI | Ekmek yapan | Ekmekçi
+KASAP | Et satan | Et dükkânı sahibi
+MANAV | Meyve sebze satan | Sebzeci
+BAKKAL | Mahalle dükkânı | Bakkal amca
+BERBER | Saç kesen | Kuaför
+TERZİ | Elbise diken | Dikişçi
+MARANGOZ | Ahşap ustası | Doğramacı
+DEMİRCİ | Demir döven | Nalbant
+ÇİFTÇİ | Toprağı işleyen | Rençper
+ÇOBAN | Sürü güden | Davar güden
+BALIKÇI | Balık tutan | Ağ atan
+PİLOT | Uçak kullanan | Tayyareci
+ŞOFÖR | Sürücü | Araba kullanan
+AVUKAT | Dava vekili | Hukukçu
+HAKİM | Yargıç | Kadı
+YARGIÇ | Hakim | Kadı
+MİMAR | Bina tasarlayan | Mimar Sinan
+MÜHENDİS | Teknik uzman | İnşaat ...
+ECZACI | İlaç satan | Eczane sahibi
+GARSON | Servis yapan | Hizmetli
+KAPTAN | Gemi yöneten | Takım lideri
+ASKER | Er | Mehmetçik
+İTFAİYECİ | Yangın söndüren | Ateş savaşçısı
+POSTACI | Mektup getiren | Dağıtıcı
+RESSAM | Resim yapan | Fırça ustası
+@zorluk 2
+CERRAH | Ameliyat yapan | Operatör
+DİŞÇİ | Diş hekimi | Diş doktoru
+VETERİNER | Hayvan doktoru | Baytar
+BAYTAR | Veteriner | Hayvan hekimi
+EBE | Doğum yaptıran | Saklambaçta sayan
+NALBANT | At nallayan | Nal ustası
+KUNDURACI | Ayakkabı yapan | Ayakkabıcı
+SEMERCİ | Semer yapan | Saraç
+SARAÇ | Deri işi yapan | Semerci
+KUYUMCU | Altın satan | Mücevherci
+SARRAF | Döviz bozan | Kuyumcu
+BAKIRCI | Bakır işleyen | Kalaycı
+KALAYCI | Kap kalaylayan | Bakırcı
+HAMAL | Yük taşıyan | Sırtçı
+SUCU | Su satan | Saka
+BOYACI | Boya yapan | Ayakkabı ...
+SIVACI | Duvar sıvayan | Usta
+DUVARCI | Duvar ören | Taşçı
+ÇİLİNGİR | Kilit açan | Anahtarcı
+BEKÇİ | Gece gözcüsü | Mahalle ...
+KÂTİP | Yazıcı | Sekreter
+MEMUR | Devlet görevlisi | Kamu çalışanı
+ŞEF | Usta aşçı | Bölüm sorumlusu
+GAZETECİ | Haberci | Muhabir
+MUHABİR | Haber toplayan | Gazeteci
+SPİKER | Haber okuyan | Sunucu
+EDİTÖR | Yayın yönetmeni | Redaktör
+ÇEVİRMEN | Tercüman | Mütercim
+TERCÜMAN | Çevirmen | Dilmaç
+DİLMAÇ | Tercüman | Çevirmen
+ARKEOLOG | Kazı bilimci | Antik kalıntı arayan
+JEOLOG | Yer bilimci | Kayaç uzmanı
+@kategori Birimler ve Sayılar
+@zorluk 1
+METRE | Uzunluk birimi | Yüz santimetre
+GRAM | Ağırlık birimi | Kilonun binde biri
+KİLO | Bin gram | Ağırlık
+LİTRE | Sıvı ölçüsü | Bin mililitre
+TON | Bin kilogram | Ses perdesi
+SANİYE | Dakikanın altmışta biri | Zaman birimi
+BİR | İlk sayı | Tek
+İKİ | Bir artı bir | Çift
+ÜÇ | İki artı bir | Üçgenin kenar sayısı
+DÖRT | Kare kenar sayısı | Dört mevsim
+BEŞ | Elin parmak sayısı | Beşlik
+ALTI | Zarın en büyük sayısı | Altı yüz
+YEDİ | Haftanın gün sayısı | Gökkuşağının renk sayısı
+SEKİZ | Örümceğin bacak sayısı | Ahtapotun kol sayısı
+DOKUZ | Sekiz artı bir | Dokuz canlı
+ON | Parmak sayısı | Onluk
+YÜZ | On kere on | Surat
+BİN | On kere yüz | Binlik
+MİLYON | Bin kere bin | Milyonluk
+SIFIR | Hiç | Rakam yok
+@zorluk 2
+OKKA | Eski ağırlık ölçüsü | Dört yüz dirhem
+DİRHEM | Eski ağırlık ölçüsü | Okkanın dört yüzde biri
+ARŞIN | Eski uzunluk ölçüsü | Kumaş ölçüsü
+KARAT | Altın ölçüsü | Elmas ağırlığı
+KALORİ | Isı birimi | Besin enerjisi
+VOLT | Gerilim birimi | Elektrik gerilimi
+AMPER | Akım birimi | Elektrik akımı
+VAT | Güç birimi | Watt
+OHM | Direnç birimi | Elektrik direnci
+JUL | Enerji birimi | Joule
+HERTZ | Frekans birimi | Hz
+BAR | Basınç birimi | Meyhane
+DEKAR | Bin metrekare | Dönüm
+DÖNÜM | Arazi ölçüsü | Bin metrekare
+HEKTAR | On bin metrekare | Arazi ölçüsü
+MİL | Deniz ölçüsü | 1852 metre
+KADEM | Ayak ölçüsü | Uğur
+FERSAH | Eski yol ölçüsü | Saatlik yol
+DÜZİNE | On iki tane | Bir düzine
+DESTE | On tane | Çiçek ...
+GROS | On iki düzine | Yüz kırk dört

@@ -1,0 +1,281 @@
+# Dünya coğrafyası: ülkeler, başkentler, şehirler, doğa
+@kategori Dünya Coğrafyası
+@zorluk 1
+PARİS | Fransa'nın başkenti | Eyfel Kulesi'nin şehri
+FRANSA | Başkenti Paris olan ülke | Şarabı ve peyniriyle ünlü Avrupa ülkesi
+BERLİN | Almanya'nın başkenti | Bir zamanlar duvarla ikiye bölünmüş şehir
+ALMANYA | Başkenti Berlin olan ülke | Bira ve otomobilleriyle ünlü ülke
+ROMA | İtalya'nın başkenti | Kolezyum'un şehri
+İTALYA | Başkenti Roma olan ülke | Çizme biçimli ülke
+MADRİT | İspanya'nın başkenti | Prado Müzesi'nin şehri
+İSPANYA | Başkenti Madrit olan ülke | Flamenko dansının ülkesi
+LONDRA | İngiltere'nin başkenti | Big Ben'in şehri
+İNGİLTERE | Başkenti Londra olan ülke | Çay saatiyle bilinen ada ülkesi
+ATİNA | Yunanistan'ın başkenti | Akropolis'in şehri
+MOSKOVA | Rusya'nın başkenti | Kızıl Meydan'ın şehri
+RUSYA | Başkenti Moskova olan ülke | Yüzölçümü en büyük ülke
+PEKİN | Çin'in başkenti | Yasak Şehir'in bulunduğu başkent
+ÇİN | Başkenti Pekin olan ülke | Seddiyle ünlü, nüfusu çok kalabalık ülke
+TOKYO | Japonya'nın başkenti | Eski adı Edo
+JAPONYA | Başkenti Tokyo olan ülke | "Güneşin doğduğu ülke"
+BAKÜ | Azerbaycan'ın başkenti | Hazar kıyısındaki başkent
+AZERBAYCAN | Başkenti Bakü olan ülke | "İki devlet, tek millet" dediğimiz ülke
+KAHİRE | Mısır'ın başkenti | Nil kıyısındaki büyük başkent
+MISIR | Başkenti Kahire olan ülke | Piramitlerin ülkesi
+ŞAM | Suriye'nin başkenti | Emevi Camisi'nin şehri
+SURİYE | Başkenti Şam olan ülke | Güney komşumuz
+BAĞDAT | Irak'ın başkenti | Binbir Gece Masalları'nın şehri
+IRAK | Başkenti Bağdat olan ülke | Dicle ve Fırat'ın aktığı ülke
+TAHRAN | İran'ın başkenti | Elburz Dağları eteğindeki başkent
+İRAN | Başkenti Tahran olan ülke | Doğu komşumuz
+VİYANA | Avusturya'nın başkenti | Valsin ve operanın şehri
+AVUSTURYA | Başkenti Viyana olan ülke | Mozart'ın ülkesi
+LİZBON | Portekiz'in başkenti | Tramvaylarıyla ünlü başkent
+PORTEKİZ | Başkenti Lizbon olan ülke | Fado müziğinin ülkesi
+OSLO | Norveç'in başkenti | Nobel Barış Ödülü'nün verildiği şehir
+NORVEÇ | Başkenti Oslo olan ülke | Fiyortlarıyla ünlü ülke
+BERN | İsviçre'nin başkenti | Ayısıyla bilinen başkent
+İSVİÇRE | Başkenti Bern olan ülke | Çikolata ve saatleriyle ünlü ülke
+PRAG | Çekya'nın başkenti | "Yüz kuleli şehir"
+KANADA | Başkenti Ottava olan ülke | Akçaağaç yaprağı bayraklı ülke
+MEKSİKA | Başkenti Meksiko olan ülke | Tako ve sombreronun ülkesi
+BREZİLYA | Başkenti Brasilya olan ülke | Sambanın ve Amazonların ülkesi
+ARJANTİN | Başkenti Buenos Aires olan ülke | Tangonun ülkesi
+PERU | Başkenti Lima olan ülke | Machu Picchu'nun ülkesi
+LİMA | Peru'nun başkenti | Pasifik kıyısındaki And başkenti
+KÜBA | Başkenti Havana olan ada ülkesi | Purosuyla ünlü ada
+HAVANA | Küba'nın başkenti | Eski Amerikan arabalarıyla bilinen şehir
+HİNDİSTAN | Başkenti Yeni Delhi olan ülke | Tac Mahal'in ülkesi
+PAKİSTAN | Başkenti İslamabad olan ülke | Kardeş ülke Pakistan
+NİL | Dünyanın en uzun nehirlerinden, Afrika'da | Mısır'dan geçen nehir
+TUNA | Viyana ve Budapeşte'den geçen nehir | Avrupa'nın ikinci uzun nehri
+AMAZON | Güney Amerika'nın dev nehri | En çok su taşıyan nehir
+ALPLER | Avrupa'nın en ünlü sıradağları | Mont Blanc'ın dağları
+SAHRA | Dünyanın en büyük sıcak çölü | Kuzey Afrika çölü
+VENEDİK | Kanallarıyla ünlü İtalyan şehri | Gondolların şehri
+AVRUPA | Türkiye'nin bir bölümünün bulunduğu kıta | Yaşlı Kıta
+ASYA | Dünyanın en büyük kıtası | Anadolu'nun bulunduğu kıta
+AFRİKA | Sahra Çölü'nün kıtası | Kara kıta
+EKVATOR | Dünyayı ikiye bölen hayalî çizgi | Sıfır derece enlem
+@zorluk 2
+BRÜKSEL | Belçika'nın başkenti | Avrupa Birliği'nin merkezi
+BELÇİKA | Başkenti Brüksel olan ülke | Waffle ve çikolatasıyla ünlü ülke
+AMSTERDAM | Hollanda'nın başkenti | Kanalları ve bisikletleriyle ünlü başkent
+HOLLANDA | Başkenti Amsterdam olan ülke | Laleleri ve yel değirmenleriyle ünlü ülke
+VARŞOVA | Polonya'nın başkenti | Chopin'in yetiştiği başkent
+POLONYA | Başkenti Varşova olan ülke | Başkenti Vistül kıyısında olan ülke
+BÜKREŞ | Romanya'nın başkenti | Dev Parlamento Sarayı'nın şehri
+ROMANYA | Başkenti Bükreş olan ülke | Drakula efsanesinin ülkesi
+SOFYA | Bulgaristan'ın başkenti | Vitoşa Dağı eteğindeki başkent
+BELGRAT | Sırbistan'ın başkenti | Tuna ile Sava'nın birleştiği şehir
+ZAGREP | Hırvatistan'ın başkenti | Hırvat başkenti
+TİRAN | Arnavutluk'un başkenti | Arnavut başkenti
+ÜSKÜP | Kuzey Makedonya'nın başkenti | Taş Köprü'nün şehri
+SARAYBOSNA | Bosna-Hersek'in başkenti | Başçarşı'nın şehri
+DUBLİN | İrlanda'nın başkenti | Guinness'in şehri
+İRLANDA | Başkenti Dublin olan ada ülkesi | Yeşil ada
+HELSİNKİ | Finlandiya'nın başkenti | Baltık kıyısındaki İskandinav başkenti
+STOKHOLM | İsveç'in başkenti | Nobel ödüllerinin verildiği şehir
+İSVEÇ | Başkenti Stokholm olan ülke | Volvo ve İKEA'nın ülkesi
+KOPENHAG | Danimarka'nın başkenti | Küçük Denizkızı heykelinin şehri
+DANİMARKA | Başkenti Kopenhag olan ülke | Lego'nun ülkesi
+KİYEV | Ukrayna'nın başkenti | Dinyeper kıyısındaki başkent
+UKRAYNA | Başkenti Kiev olan ülke | Karadeniz'in kuzey kıyısındaki ülke
+MİNSK | Belarus'un başkenti | Beyaz Rusya'nın başkenti
+TİFLİS | Gürcistan'ın başkenti | Kür Nehri kıyısındaki başkent
+GÜRCİSTAN | Başkenti Tiflis olan ülke | Kuzeydoğu komşumuz
+ERİVAN | Ermenistan'ın başkenti | Ağrı Dağı'nı gören başkent
+ASTANA | Kazakistan'ın başkenti | Bozkırdaki modern başkent
+TAŞKENT | Özbekistan'ın başkenti | Orta Asya'nın en kalabalık şehri
+AŞKABAT | Türkmenistan'ın başkenti | Beyaz mermer binalarıyla ünlü başkent
+BİŞKEK | Kırgızistan'ın başkenti | Manas Destanı'nın ülkesinin başkenti
+DUŞANBE | Tacikistan'ın başkenti | Adı "pazartesi" anlamına gelen başkent
+KABİL | Afganistan'ın başkenti | Hindukuş eteklerindeki başkent
+BEYRUT | Lübnan'ın başkenti | "Ortadoğu'nun Paris'i"
+LÜBNAN | Başkenti Beyrut olan ülke | Sedir ağacı bayraklı ülke
+AMMAN | Ürdün'ün başkenti | Yedi tepe üzerine kurulu başkent
+ÜRDÜN | Başkenti Amman olan ülke | Petra'nın ülkesi
+RİYAD | Suudi Arabistan'ın başkenti | Arap Yarımadası'nın ortasındaki başkent
+DOHA | Katar'ın başkenti | 2022 Dünya Kupası'nın şehri
+KATAR | Başkenti Doha olan ülke | 2022 Dünya Kupası'na ev sahipliği yapan ülke
+KUVEYT | Başkentiyle aynı adı taşıyan Körfez ülkesi | Petrol zengini küçük Körfez ülkesi
+YEMEN | Başkenti Sana olan ülke | Mokha kahvesinin anavatanı
+UMMAN | Başkenti Maskat olan ülke | Arap Yarımadası'nın güneydoğusundaki sultanlık
+TUNUS | Başkentiyle aynı adı taşıyan Kuzey Afrika ülkesi | Kartaca'nın ülkesi
+CEZAYİR | Başkentiyle aynı adı taşıyan Kuzey Afrika ülkesi | Afrika'nın yüzölçümü en büyük ülkesi
+FAS | Başkenti Rabat olan ülke | Kazablanka'nın ülkesi
+RABAT | Fas'ın başkenti | Atlas Okyanusu kıyısındaki Kuzey Afrika başkenti
+LİBYA | Başkenti Trablus olan ülke | Kuzey Afrika'da petrol zengini ülke
+SUDAN | Başkenti Hartum olan ülke | Mavi ve Beyaz Nil'in birleştiği ülke
+KENYA | Başkenti Nairobi olan ülke | Safari ve maraton koşucularının ülkesi
+NAİROBİ | Kenya'nın başkenti | Doğu Afrika'nın safari başkenti
+NİJERYA | Başkenti Abuja olan ülke | Afrika'nın en kalabalık ülkesi
+GANA | Başkenti Akra olan ülke | Batı Afrika'da kakao ülkesi
+SENEGAL | Başkenti Dakar olan ülke | Rallisiyle ünlü Dakar'ın ülkesi
+DAKAR | Senegal'in başkenti | Ünlü rallinin bitiş şehri
+MALİ | Başkenti Bamako olan ülke | Timbuktu'nun ülkesi
+ÇAD | Başkenti Encamena olan ülke | Aynı adlı gölüyle bilinen Afrika ülkesi
+SOMALİ | Başkenti Mogadişu olan ülke | Afrika Boynuzu'ndaki ülke
+ANGOLA | Başkenti Luanda olan ülke | Güneybatı Afrika ülkesi
+SEUL | Güney Kore'nin başkenti | K-pop'un merkezi
+KORE | Kuzeyi ve güneyi ayrı devlet olan yarımada | Kimçinin anavatanı
+BANGKOK | Tayland'ın başkenti | Tapınakları ve sokak lezzetleriyle ünlü başkent
+TAYLAND | Başkenti Bangkok olan ülke | "Gülümsemeler ülkesi"
+HANOY | Vietnam'ın başkenti | Kızıl Nehir kıyısındaki başkent
+VİETNAM | Başkenti Hanoy olan ülke | Ha Long Koyu'nun ülkesi
+MANİLA | Filipinler'in başkenti | Luzon Adası'ndaki başkent
+CAKARTA | Endonezya'nın başkenti | Cava Adası'ndaki başkent
+ENDONEZYA | Başkenti Cakarta olan ülke | Binlerce adadan oluşan ülke
+MALEZYA | Başkenti Kuala Lumpur olan ülke | Petronas Kuleleri'nin ülkesi
+SİNGAPUR | Hem şehir hem devlet olan Asya ülkesi | Malakka Boğazı'ndaki şehir devleti
+NEPAL | Başkenti Katmandu olan ülke | Everest'in ülkesi
+KATMANDU | Nepal'in başkenti | Himalayalar'daki başkent
+DAKKA | Bangladeş'in başkenti | Ganj deltasındaki başkent
+KOLOMBO | Sri Lanka'nın ticari başkenti | Seylan çayının limanı
+MALE | Maldivler'in başkenti | Mercan adası üstündeki başkent
+KANBERRA | Avustralya'nın başkenti | Sidney ile Melbourne arasında planlı başkent
+AVUSTRALYA | Başkenti Kanberra olan ülke | Kangurunun ülkesi
+OTTAVA | Kanada'nın başkenti | Kanadalı başkent
+VAŞİNGTON | ABD'nin başkenti | Beyaz Saray'ın şehri
+AMERİKA | Kolomb'un ulaştığı kıta | Yeni Dünya
+MEKSİKO | Meksika'nın başkenti | Aztek başkenti Tenochtitlan'ın yerindeki şehir
+BRASİLYA | Brezilya'nın başkenti | Oscar Niemeyer'in tasarladığı başkent
+ŞİLİ | Başkenti Santiago olan ülke | En uzun ve ince ülke
+SANTİAGO | Şili'nin başkenti | And Dağları eteğindeki başkent
+KOLOMBİYA | Başkenti Bogota olan ülke | Kahvesiyle ünlü Güney Amerika ülkesi
+BOGOTA | Kolombiya'nın başkenti | And Dağları'nda yüksek bir başkent
+VENEZUELA | Başkenti Karakas olan ülke | Angel Şelalesi'nin ülkesi
+KARAKAS | Venezuela'nın başkenti | Venezuela başkenti
+EKVADOR | Başkenti Kito olan ülke | Galapagos Adaları'nın ülkesi
+KİTO | Ekvador'un başkenti | Ekvator çizgisine yakın başkent
+BOLİVYA | Başkenti La Paz olan ülke | Titikaka Gölü'nü Peru ile paylaşan ülke
+URUGUAY | Başkenti Montevideo olan ülke | İlk Dünya Kupası'nı kazanan ülke
+PARAGUAY | Başkenti Asunción olan ülke | Denize kıyısı olmayan Güney Amerika ülkesi
+PANAMA | Kanalıyla ünlü Orta Amerika ülkesi | İki okyanusu birleştiren kanalın ülkesi
+JAMAİKA | Reggae müziğinin ada ülkesi | Usain Bolt'un ülkesi
+İZLANDA | Başkenti Reykjavik olan ada ülkesi | Gayzer ve volkanların ülkesi
+MOLDOVA | Başkenti Kişinev olan ülke | Gagavuz Türklerinin yaşadığı ülke
+LETONYA | Başkenti Riga olan ülke | Baltık ülkelerinden
+RİGA | Letonya'nın başkenti | Baltık kıyısında Art Nouveau başkenti
+ESTONYA | Başkenti Tallinn olan ülke | En kuzeydeki Baltık ülkesi
+LİTVANYA | Başkenti Vilnius olan ülke | Baltık ülkelerinin en güneydeki
+SLOVENYA | Başkenti Lublyana olan ülke | Bled Gölü'nün ülkesi
+MACARİSTAN | Başkenti Budapeşte olan ülke | Gulaş çorbasının ülkesi
+BUDAPEŞTE | Macaristan'ın başkenti | Buda ve Peşte'nin birleşimi
+KARADAĞ | Başkenti Podgoritsa olan Balkan ülkesi | Kotor Körfezi'nin ülkesi
+KOSOVA | Başkenti Priştine olan ülke | Balkanların en genç devletlerinden
+PRİŞTİNE | Kosova'nın başkenti | Kosova başkenti
+MOĞOLİSTAN | Başkenti Ulan Batur olan ülke | Cengiz Han'ın ülkesi
+YUNANİSTAN | Başkenti Atina olan ülke | Batı komşumuz
+BULGARİSTAN | Başkenti Sofya olan ülke | Kuzeybatı komşumuz
+SIRBİSTAN | Başkenti Belgrat olan ülke | Balkan ülkesi
+ARNAVUTLUK | Başkenti Tiran olan ülke | Adriyatik kıyısında Balkan ülkesi
+KIBRIS | Akdeniz'in üçüncü büyük adası | Hellim peynirinin adası
+GİRİT | Yunanistan'ın en büyük adası | Minos uygarlığının adası
+SİCİLYA | Akdeniz'in en büyük adası | Etna'nın adası
+RODOS | Dev heykeliyle ünlü Ege adası | Dünyanın yedi harikasından birinin adası
+MİLANO | Moda başkenti İtalyan şehri | Duomo'nun şehri
+NAPOLİ | Pizzanın doğduğu İtalyan şehri | Vezüv yanardağının şehri
+FLORANSA | Rönesans'ın beşiği İtalyan şehri | Medici ailesinin şehri
+BARSELONA | Gaudí'nin şehri | Katalonya'nın başkenti
+MÜNİH | Bira festivaliyle ünlü Alman şehri | Bavyera'nın başkenti
+HAMBURG | Almanya'nın en büyük limanı | Elbe kıyısındaki liman kenti
+CENEVRE | Gölü ve uluslararası kuruluşlarıyla ünlü İsviçre şehri | Kızılhaç'ın doğduğu şehir
+ZÜRİH | İsviçre'nin en büyük şehri | İsviçre'nin finans merkezi
+MARSİLYA | Fransa'nın en büyük limanı | Akdeniz'de Fransız liman kenti
+SELANİK | Atatürk'ün doğduğu şehir | Yunanistan'ın ikinci büyük şehri
+KUDÜS | Üç dinin kutsal saydığı şehir | Mescid-i Aksa'nın şehri
+MEKKE | Kâbe'nin bulunduğu şehir | Hz. Muhammed'in doğduğu şehir
+MEDİNE | Hz. Muhammed'in hicret ettiği şehir | Mescid-i Nebevi'nin şehri
+DUBAİ | Burj Khalifa'nın şehri | Birleşik Arap Emirlikleri'nin ünlü şehri
+ŞANGAY | Çin'in en kalabalık şehri | Huangpu kıyısındaki dev metropol
+OSAKA | Japonya'nın ikinci büyük kenti | Kansai bölgesinin merkezi
+MUMBAİ | Bollywood'un şehri | Hindistan'ın en kalabalık şehri
+SİDNEY | Opera binasıyla ünlü Avustralya şehri | Avustralya'nın en büyük şehri
+TORONTO | Kanada'nın en büyük şehri | CN Kulesi'nin şehri
+ŞİKAGO | Mişigan Gölü kıyısındaki ABD şehri | Rüzgârlı şehir
+İSKENDERİYE | Antik feneriyle ünlü Mısır şehri | Büyük İskender'in kurduğu şehir
+VOLGA | Avrupa'nın en uzun nehri | Hazar'a dökülen Rus nehri
+REN | Almanya'dan geçip Kuzey Denizi'ne dökülen nehir | Lorelei kayasının nehri
+SEN | Paris'ten geçen nehir | Notre-Dame'ın kıyısındaki nehir
+GANJ | Hindistan'ın kutsal nehri | Varanasi'den geçen nehir
+MEKONG | Güneydoğu Asya'nın büyük nehri | Vietnam deltasıyla biten nehir
+KONGO | Afrika'nın ikinci uzun nehri | Aynı adlı iki ülkeye adını veren nehir
+ZAMBEZİ | Victoria Şelalesi'nin nehri | Güney Afrika'da bir nehir
+EVEREST | Dünyanın en yüksek dağı | Himalayalar'ın zirvesi
+HİMALAYA | Dünyanın en yüksek sıradağları | Everest'in bulunduğu sıradağlar
+ANDLAR | Güney Amerika'nın sıradağları | Dünyanın en uzun sıradağları
+URAL | Avrupa ile Asya'yı ayıran dağlar | Rusya'daki sıradağlar
+KAFKAS | Karadeniz ile Hazar arasındaki dağlar | Elbruz'un sıradağları
+ETNA | Sicilya'daki yanardağ | Avrupa'nın en aktif yanardağı
+VEZÜV | Pompeii'yi yok eden yanardağ | Napoli Körfezi'ndeki yanardağ
+OLİMPOS | Yunan tanrılarının dağı | Yunanistan'ın en yüksek dağı
+GOBİ | Moğolistan'daki çöl | Asya'nın büyük çöllerinden
+PASİFİK | Dünyanın en büyük okyanusu | Büyük Okyanus
+HİNT | Ekvator'un güneyindeki okyanus | ... Okyanusu
+ATLAS | Avrupa ile Amerika arasındaki okyanus | Fas'taki sıradağların da adı
+ARKTİK | Kuzey Kutbu'nu çevreleyen bölge | Kuzey Buz Denizi'nin bölgesi
+ANTARKTİKA | Güney Kutbu'nun kıtası | Penguenlerin kıtası
+OKYANUSYA | Avustralya ve Pasifik adalarının kıtası | Yeni Zelanda'nın da bulunduğu kıta
+@zorluk 3
+KİŞİNEV | Moldova'nın başkenti | Moldova başkenti
+VİLNİUS | Litvanya'nın başkenti | Litvan başkenti
+TALLİNN | Estonya'nın başkenti | Ortaçağ surlarıyla ünlü Baltık başkenti
+REYKJAVİK | İzlanda'nın başkenti | Dünyanın en kuzeydeki başkenti
+HARTUM | Sudan'ın başkenti | İki Nil'in birleştiği başkent
+ABUJA | Nijerya'nın başkenti | Lagos'un yerini alan başkent
+AKRA | Gana'nın başkenti | Gine Körfezi kıyısındaki başkent
+BAMAKO | Mali'nin başkenti | Nijer Nehri kıyısındaki başkent
+NİYAMEY | Nijer'in başkenti | Nijer başkenti
+NİJER | Başkenti Niyamey olan ülke | Batı Afrika'da bir ülke ve nehir
+MOGADİŞU | Somali'nin başkenti | Hint Okyanusu kıyısındaki başkent
+DODOMA | Tanzanya'nın başkenti | Tanzanya başkenti
+TANZANYA | Kilimanjaro'nun ülkesi | Zanzibar'ın bağlı olduğu ülke
+UGANDA | Başkenti Kampala olan ülke | Victoria Gölü kıyısındaki ülke
+KAMPALA | Uganda'nın başkenti | Uganda başkenti
+RUANDA | Başkenti Kigali olan ülke | Bin tepeler ülkesi
+KİGALİ | Ruanda'nın başkenti | Ruanda başkenti
+LUANDA | Angola'nın başkenti | Angola başkenti
+LUSAKA | Zambiya'nın başkenti | Zambiya başkenti
+ZAMBİYA | Başkenti Lusaka olan ülke | Victoria Şelalesi'ni paylaşan ülke
+HARARE | Zimbabve'nin başkenti | Zimbabve başkenti
+ZİMBABVE | Başkenti Harare olan ülke | Büyük Zimbabve harabelerinin ülkesi
+MADAGASKAR | Lemurların ada ülkesi | Afrika'nın doğusundaki büyük ada
+ETİYOPYA | Başkenti Addis Ababa olan ülke | Kahvenin anavatanı sayılan ülke
+LAOS | Başkenti Vientiane olan ülke | Denize kıyısı olmayan Güneydoğu Asya ülkesi
+KAMBOÇYA | Angkor Wat'ın ülkesi | Başkenti Phnom Penh olan ülke
+MYANMAR | Eski adı Burma olan ülke | Başkenti Neypyidaw olan ülke
+BUTAN | Himalayalar'daki küçük krallık | Gayrisafi mutluluk endeksiyle bilinen ülke
+MASKAT | Umman'ın başkenti | Umman başkenti
+SANA | Yemen'in başkenti | Kerpiç kuleli evleriyle ünlü başkent
+MANAMA | Bahreyn'in başkenti | Bahreyn başkenti
+BAHREYN | Başkenti Manama olan ada ülkesi | Basra Körfezi'ndeki ada krallığı
+TRABLUS | Libya'nın başkenti | Lübnan'da da aynı adlı bir şehir var
+ENCAMENA | Çad'ın başkenti | Çad başkenti
+KİNGSTON | Jamaika'nın başkenti | Jamaika başkenti
+MONTEVİDEO | Uruguay'ın başkenti | Uruguay başkenti
+LAPAZ | Bolivya'nın idari başkenti | Dünyanın en yüksek başkentlerinden
+SEVİLLA | Endülüs'ün başkenti | Flamenkonun doğduğu İspanyol şehri
+GRANADA | El Hamra Sarayı'nın şehri | Endülüs'te bir şehir
+TOLEDO | İspanya'nın eski başkenti | Kılıçlarıyla ünlü İspanyol şehri
+TORİNO | Fiat'ın doğduğu İtalyan şehri | Juventus'un şehri
+CENOVA | Kolomb'un doğduğu İtalyan liman kenti | İtalyan liman kenti
+LYON | Fransa'nın gastronomi başkenti | Rhône ile Saône'un birleştiği şehir
+KÖLN | Katedraliyle ünlü Alman şehri | Ren kıyısındaki katedral kenti
+DRESDEN | Elbe'nin Floransası denen Alman şehri | Saksonya'nın başkenti
+KAZAN | Tataristan'ın başkenti | İdil kıyısındaki Tatar şehri
+SEMERKANT | Timur'un başkenti | Registan Meydanı'nın şehri
+BUHARA | İpek Yolu üzerindeki Özbek şehri | İbn-i Sina'nın yetiştiği şehir
+TEBRİZ | İran'daki Azerbaycan Türklerinin şehri | Şehriyar'ın şehri
+HALEP | Suriye'nin kuzeyindeki tarihî şehir | Sabunu ve kalesiyle ünlü şehir
+MUSUL | Irak'ın kuzeyindeki şehir | Dicle kıyısındaki Irak şehri
+KERKÜK | Türkmenlerin yaşadığı Irak şehri | Türkülerimize konu olan Irak şehri
+PETRA | Ürdün'deki kaya kenti | Nebati krallığının başkenti
+KARTACA | Tunus'taki antik kent | Hannibal'in şehri
+ATAKAMA | Dünyanın en kurak çölü | Şili'deki çöl
+KALAHARİ | Güney Afrika'daki çöl | Botsvana'daki çöl
+TİTİKAKA | Peru ile Bolivya arasındaki göl | Dünyanın en yüksek gezilebilir gölü
+BAYKAL | Dünyanın en derin gölü | Sibirya'daki göl
+HAZAR | Dünyanın en büyük gölü | Hem göl hem deniz denen su
+ARAL | Kuruyan Orta Asya gölü | Kazakistan-Özbekistan arasındaki göl
+LUT | İran'daki tuz çölü | Yeryüzünün en sıcak yerlerinden biri

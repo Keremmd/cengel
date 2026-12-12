@@ -1,0 +1,234 @@
+# Yemek, içecek, ev eşyaları, giyim
+@kategori Mutfak
+@zorluk 1
+EKMEK | Fırından çıkan temel gıda | Nimet
+SİMİT | Susamlı halka | Gevrek
+POĞAÇA | Kahvaltılık hamur işi | Peynirli ...
+BÖREK | Yufkadan yapılan hamur işi | Su ...
+PİDE | Ramazan'ın ekmeği | Kıymalı ...
+LAHMACUN | İnce kıymalı hamur | Antep usulü ince pide
+KEBAP | Şişte pişen et | Adana ...
+KÖFTE | Kıymadan yapılan yuvarlak | İnegöl ...
+DÖNER | Dikey şişte pişen et | Yaprak ...
+MANTI | Kayseri'nin yoğurtlu hamur yemeği | Bohça biçimli hamur
+PİLAV | Pirinç yemeği | Bulgur ...
+ÇORBA | Yemeğe başlarken içilen | Mercimek ...
+DOLMA | İçi doldurulmuş sebze | Biber ...
+SARMA | Yaprağa sarılan pirinç | Yaprak ...
+CACIK | Yoğurtlu salatalık | Ayranın yanındaki soğuk meze
+AYRAN | Yoğurtlu içecek | Milli içeceğimiz
+YOĞURT | Mayalanmış süt | Ayranın hammaddesi
+SÜT | İnekten sağılan beyaz içecek | Kalsiyum kaynağı
+PEYNİR | Sütten yapılan kahvaltılık | Beyaz ...
+TEREYAĞI | Sütten yapılan yağ | Kahvaltılık yağ
+ZEYTİNYAĞI | Ege'nin yağı | Zeytinden elde edilen yağ
+BAL | Arının ürünü | Petek içindeki tatlı
+REÇEL | Meyveli kahvaltılık | Marmelat
+YUMURTA | Tavuğun verdiği | Haşlanmış ...
+SUCUK | Baharatlı kuru et | Kangal ...
+PASTIRMA | Kayseri'nin çemenli eti | Çemen kaplı kurutulmuş et
+ÇAY | Tavşan kanı içecek | Rize'nin ürünü
+KAHVE | Kırk yıl hatırı olan içecek | Türk ...
+ŞERBET | Tatlılara dökülen şekerli su | Lohusa ...
+BAKLAVA | Fıstıklı şerbetli tatlı | Antep'in tatlısı
+KÜNEFE | Peynirli kadayıf tatlısı | Hatay'ın tatlısı
+LOKUM | Türk tatlısı | Kahvenin yanındaki tatlı
+HELVA | Tahinli tatlı | İrmik ...
+AŞURE | Muharrem tatlısı | Nuh'un tatlısı
+SÜTLAÇ | Fırında pirinçli tatlı | Pirinçli sütlü tatlı
+TATLI | Yemek sonrası ikram | Şekerli
+DONDURMA | Maraş'ın meşhur soğuk tatlısı | Külahta yenen soğuk tatlı
+ŞEKER | Tatlandırıcı | Bayramın adı
+TUZ | Yemeğe tat veren mineral | Sofra ...
+SALÇA | Domates ezmesi | Yemeğe renk veren
+PİRİNÇ | Pilavlık tahıl | Bir alaşım
+BULGUR | Kırık buğday | Pilavı yapılan tahıl
+MAKARNA | İtalyan hamur işi | Spagetti
+PİZZA | İtalyan yassı hamuru | Napoli'nin yemeği
+HAMBURGER | Köfteli sandviç | Ekmek arası köfte
+TOST | Kaşarlı sıcak sandviç | Ayvalık ...
+KAŞAR | Sarı peynir | Tostun peyniri
+ZEYTİN | Kahvaltının vazgeçilmezi | Siyah ya da yeşil
+LİMONATA | Limonlu serinletici | Yaz içeceği
+MEYVESUYU | Sıkılmış meyve | Taze sıkma
+GAZOZ | Şekerli köpüklü içecek | Kabarcıklı içecek
+BOZA | Kışın içilen ekşimsi içecek | Leblebiyle içilen
+SALEP | Kışın içilen tarçınlı | Orkideden yapılan içecek
+KURABİYE | Kuru pasta | Un kurabiyesi
+PASTA | Doğum günü tatlısı | Kremalı tatlı
+KEK | Fırında kabaran tatlı | Çay saati tatlısı
+GÖZLEME | Sacda pişen hamur | Köy kahvaltısının vazgeçilmezi
+@zorluk 2
+İSKENDER | Tereyağlı yoğurtlu döner | Bursa'nın kebabı
+TANTUNİ | Mersin'in dürümü | Sacda pişen et dürümü
+KOKOREÇ | Bağırsak dürümü | Sokak lezzeti
+MENEMEN | Domatesli yumurta | Soğanlı mı soğansız mı?
+KUMPİR | Doldurulmuş patates | Ortaköy'ün lezzeti
+MÜCVER | Kabak köftesi | Kabaklı kızartma
+KARNIYARIK | Kıymalı patlıcan | Patlıcan yemeği
+İMAMBAYILDI | Zeytinyağlı patlıcan | İmamın bayıldığı yemek
+HÜNKÂRBEĞENDİ | Beğendili et | Saray yemeği
+TARHANA | Kışlık çorba hamuru | Kurutulmuş çorbalık
+İŞKEMBE | Sabaha karşı içilen çorba | Sirke ve sarımsakla içilen çorba
+KEŞKEK | Dövülmüş buğday ve et | Düğün yemeği
+ETLİEKMEK | Konya'nın ince pidesi | Konya pidesi
+ÇİĞKÖFTE | İsotlu bulgur köftesi | Etsiz yapılan köfte
+İÇLİKÖFTE | İçi kıymalı köfte | Oruk
+LAHANA | Sarması yapılan kış sebzesi | Karadeniz'in sebzesi
+TURŞU | Sirkeli sebze | Kışlık
+HUMUS | Nohut ezmesi | Tahinli meze
+EZME | Acılı domates mezesi | Kebapçı mezesi
+HAYDARİ | Süzme yoğurtlu meze | Naneli meze
+PİYAZ | Fasulye salatası | Köftenin yanında
+KADAYIF | Tel tel tatlı | Kuru ... dolması
+REVANİ | İrmikli şerbetli tatlı | Şerbetli tatlı
+TULUMBA | Kızartılmış şerbetli tatlı | Hamur tatlısı
+KAZANDİBİ | Dibi yanık sütlü tatlı | Muhallebi türü
+MUHALLEBİ | Sütlü nişastalı tatlı | Sütlü tatlı
+GÜLLAÇ | Ramazan tatlısı | Sütlü yaprak tatlısı
+PİŞMANİYE | Kocaeli'nin tel tatlısı | Pamuk gibi tatlı
+LEBLEBİ | Kavrulmuş nohut | Çorum'un çerezi
+PEKMEZ | Üzüm şurubu | Tahinle yenen
+TAHİN | Susam ezmesi | Pekmezle karıştırılan
+SUSAM | Simidin üstündeki taneler | Açıl ...
+KİMYON | Köfte baharatı | Baharat
+TARÇIN | Ağaç kabuğu baharat | Sütlacın baharatı
+KARABİBER | Siyah baharat | Tuzun yanındaki baharat
+SUMAK | Ekşi kırmızı baharat | Salata baharatı
+ZENCEFİL | Köklü baharat | Acı kök baharat
+SAFRAN | Pahalı sarı baharat | Safranbolu'ya adını veren
+VANİLYA | Tatlılara koku veren | Kokulu baharat
+SİRKE | Üzümden yapılan ekşi | Turşu suyu
+MAYA | Hamuru kabartan | Yoğurt ...
+HAMUR | Un ve sudan yapılan | Ekmek ...
+YUFKA | İnce açılmış hamur | Börek yaprağı
+NİŞASTA | Mısırdan elde edilen toz | Muhallebi kıvamlandırıcı
+KAYMAK | Sütün üstü | Bal ...
+LOR | Yumuşak taze peynir | Peynir suyundan yapılan
+TULUM | Keçi derisinde olgunlaşan peynir | Gayda benzeri çalgı
+HELLİM | Kıbrıs peyniri | Izgarası yapılan peynir
+@kategori Ev ve Eşya
+@zorluk 1
+MASA | Yemek yenen mobilya | Sofra
+SANDALYE | Oturulan mobilya | İskemle
+KOLTUK | Rahat oturma mobilyası | Berjer
+DOLAP | Eşya konan mobilya | Gardırop
+YATAK | Uyunan yer | Döşek
+HALI | Yere serilen dokuma | Uşak'ın meşhuru
+PERDE | Pencere örtüsü | Tiyatro ...
+LAMBA | Işık veren alet | Abajur
+AYNA | Yansıtan cam | Ayna ayna söyle bana
+SAAT | Zamanı gösteren | Kol ...
+TELEFON | Uzaktan konuşma aracı | Cep ...
+TELEVİZYON | Ekranlı yayın aracı | Kumandayla açılır
+RADYO | Sesli yayın aracı | Frekans ayarlanan
+BUZDOLABI | Yiyecekleri soğuk tutan | Mutfak beyaz eşyası
+FIRIN | Pasta pişirilen | Ekmekçi
+ÜTÜ | Kırışık gideren | Buharlı ...
+SÜPÜRGE | Temizlik aracı | Elektrikli ...
+ŞEMSİYE | Yağmurdan korur | Plaj ...
+ANAHTAR | Kilidi açan | Çözüm yolu
+KİLİT | Kapıyı kapatan düzenek | Asma ...
+ÇANTA | Eşya taşınan | Okul ...
+CÜZDAN | Para kesesi | Para taşınan
+GÖZLÜK | Görmeyi kolaylaştıran camlar | Güneş ...
+MAKAS | Kesme aracı | İki ağızlı kesici
+İĞNE | Dikiş aracı | Aşı yapılan
+İPLİK | Dikiş ipi | Makara
+DÜĞME | Elbise iliği | Açma kapama ...
+FERMUAR | Çekilen kapama | Pantolon ...
+SABUN | Temizlik kalıbı | Köpüren temizleyici
+HAVLU | Kurulanma bezi | Banyo ...
+TARAK | Saç düzeltme aracı | Dişli araç
+FIRÇA | Diş ... | Boya ...
+KOVA | Su taşınan kap | Burçlardan biri
+VAZO | Çiçek konan kap | Seramik kap
+TEPSİ | Servis aracı | Baklava ...
+ÇAYDANLIK | Çay demlenen kap | Demlik
+CEZVE | Türk kahvesi pişirilen kap | Kahve kabı
+SÜRAHİ | Su kabı | Cam kap
+@zorluk 2
+ABAJUR | Masa lambası | Lamba şapkası
+AVİZE | Tavana asılan lamba | Kristal ...
+KOMODİN | Yatak başı dolabı | Gece dolabı
+GARDIROP | Elbise dolabı | Dolap
+KONSOL | Aynalı mobilya | Oyun ...
+VİTRİN | Camlı dolap | Mağaza camı
+PASPAS | Kapı önü bezi | Silme bezi
+KÜLAH | Dondurma ... | Sivri başlık
+TERAZİ | Tartı aracı | Burç
+KANTAR | Büyük tartı | Kamyon tartısı
+MASURA | İplik makarası | Bobin
+DİKİŞ | İğneyle yapılan | Yara ...
+YÜKSÜK | Parmağa takılan dikiş aracı | Dikiş koruyucu
+GERGEF | Nakış çerçevesi | İşleme çerçevesi
+ÇEKİÇ | Çivi çakma aracı | Balyoz küçüğü
+ÇİVİ | Tahtaya çakılan | Mıh
+MIH | Çivi | Eski dilde çivi
+VİDA | Döndürülerek takılan | Tornavidayla sıkılan
+TORNAVİDA | Vida sıkma aracı | Yıldız ...
+PENSE | Kıskaç alet | Kerpeten
+KERPETEN | Pense | Çivi söken
+TESTERE | Kesme aleti | Bıçkı
+MATKAP | Delme aleti | Delgi
+KAZMA | Sivri uçlu kazı aleti | Kürek ile birlikte kullanılan alet
+BALTA | Odun kesme aleti | Nacak
+NACAK | Küçük balta | Balta
+MERDANE | Hamur açma aleti | Silindir
+OKLAVA | Yufka açma çubuğu | Merdane
+ELEK | Un eleme aracı | Kalbur
+KALBUR | İri gözlü elek | Elek
+HAVAN | Dövme kabı | Top türü
+SÜZGEÇ | Süzme kabı | Kevgir
+KEVGİR | Delikli süzgeç | Süzgeç
+RENDE | Havuç ve peynir inceltilen mutfak aleti | Marangoz aleti
+@kategori Giyim
+@zorluk 1
+GÖMLEK | Yakalı üst giysi | Kravatla giyilen
+PANTOLON | Bacakları örten giysi | Kot ...
+ETEK | Kadın giysisi | Mini ...
+ELBİSE | Giysi | Esvap
+CEKET | Takım elbisenin üstü | Blazer
+PALTO | Kışlık üst giysi | Manto
+KAZAK | Yün örgü giysi | Balıkçı yaka ...
+ATKI | Boyna sarılan | Kaşkol
+ŞAPKA | Başa giyilen | Hasır ...
+ÇORAP | Ayağa giyilen | Naylon ...
+AYAKKABI | Yürürken giyilen | Kundura
+TERLİK | Ev ayakkabısı | Hamam ...
+ÇİZME | Uzun konçlu ayakkabı | Lastik ...
+ELDİVEN | Ele giyilen | Kışlık ...
+KEMER | Bele takılan | Antalya'nın ilçesi
+KRAVAT | Boyun bağı | Takım elbiseyle takılan
+YELEK | Kolsuz üst giysi | Can ...
+@zorluk 2
+ŞAL | Omza alınan örtü | Uzun atkı
+YAZMA | Baş örtüsü | El yazısı eser
+FES | Püsküllü kırmızı başlık | Osmanlı başlığı
+KAVUK | Eski sarık başlığı | Meddah başlığı
+SARIK | Başa sarılan kumaş | Kavuk sargısı
+ŞALVAR | Bol paçalı pantolon | Köylü pantolonu
+CÜBBE | Uzun bol giysi | Hoca ...
+KAFTAN | Osmanlı'nın uzun giysisi | Saray giysisi
+YELEK | Kolsuz üst giysi | Can ...
+PELERİN | Kolsuz omuz giysisi | Süpermen'in arkasındaki
+ÖNLÜK | Okul giysisi | Mutfak ...
+PİJAMA | Gece giysisi | Uyku takımı
+MAYO | Deniz giysisi | Yüzme kıyafeti
+BERE | Yün başlık | Bask ...
+KASKET | Siperli şapka | Köylü şapkası
+TOKA | Saç ... | Kemer tokası
+KÜPE | Kulağa takılan | Kulak süsü
+YÜZÜK | Parmağa takılan | Alyans
+BİLEZİK | Bileğe takılan | Altın ...
+KOLYE | Boyna takılan süs | Gerdanlık
+ALYANS | Evlilik yüzüğü | Nişan yüzüğü
+BROŞ | Yakaya takılan süs | İğneli süs
+KUMAŞ | Dokuma | Bez
+İPEK | Böcekten elde edilen kumaş | Bursa'nın kumaşı
+YÜN | Koyundan elde edilen | Örgü ipi
+KETEN | Yazlık kumaş | Bitkisel lif
+KADİFE | Tüylü kumaş | Pelüş
+DENİM | Kot kumaşı | Kot
+BASMA | Desenli pamuklu kumaş | Matbaa işi
+ÇUHA | Yünlü kumaş | Bilardo masası kumaşı

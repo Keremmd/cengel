@@ -1,0 +1,165 @@
+# Türkiye'nin illeri, bölgeleri, doğal güzellikleri
+@kategori Türkiye Coğrafyası
+@zorluk 1
+ADANA | Plaka kodu 01 olan il | Kebabı ve Seyhan Nehri ile ünlü Çukurova ili
+ADIYAMAN | Plaka kodu 02 olan il | Nemrut Dağı'nın bulunduğu il
+AĞRI | Plaka kodu 04 olan il | Türkiye'nin en yüksek dağına adını veren il
+AMASYA | Plaka kodu 05 olan il | Elması ve kaya mezarlarıyla bilinen il
+ANKARA | Türkiye'nin başkenti | Plaka kodu 06
+ANTALYA | Plaka kodu 07 olan il | Turizmin başkenti sayılan Akdeniz ili
+ARTVİN | Plaka kodu 08 olan il | Gürcistan sınırındaki Karadeniz ili
+AYDIN | Plaka kodu 09 olan il | Efeleri ve inciriyle tanınan Ege ili
+BALIKESİR | Plaka kodu 10 olan il | Höşmerimiyle ünlü Marmara ili
+BİLECİK | Plaka kodu 11 olan il | Osmanlı Devleti'nin kurulduğu topraklardaki il
+BİNGÖL | Plaka kodu 12 olan il | Adı "bin göl" anlamına gelen il
+BİTLİS | Plaka kodu 13 olan il | Nemrut Krater Gölü'nün bulunduğu il
+BOLU | Plaka kodu 14 olan il | Abant ve Yedigöller'in ili
+BURDUR | Plaka kodu 15 olan il | Göller Bölgesi'ndeki, aynı adlı gölün ili
+BURSA | Plaka kodu 16 olan il | Osmanlı'nın ilk başkenti, Uludağ'ın ili
+ÇANAKKALE | Plaka kodu 17 olan il | "Geçilmez" denilen boğazın ili
+ÇANKIRI | Plaka kodu 18 olan il | Tuz mağarasıyla bilinen İç Anadolu ili
+ÇORUM | Plaka kodu 19 olan il | Leblebisiyle ünlü il
+DENİZLİ | Plaka kodu 20 olan il | Horozu ve Pamukkale'siyle ünlü il
+EDİRNE | Plaka kodu 22 olan il | Selimiye Camisi'nin ili
+ELAZIĞ | Plaka kodu 23 olan il | Harput'un bulunduğu il
+ERZİNCAN | Plaka kodu 24 olan il | Tulum peyniriyle ünlü Doğu Anadolu ili
+ERZURUM | Plaka kodu 25 olan il | Palandöken'in ve cağ kebabının ili
+ESKİŞEHİR | Plaka kodu 26 olan il | Lületaşıyla ünlü il
+GAZİANTEP | Plaka kodu 27 olan il | Baklavası ve fıstığıyla ünlü il
+GİRESUN | Plaka kodu 28 olan il | Fındığın başkenti sayılan Karadeniz ili
+HAKKARİ | Plaka kodu 30 olan il | Cilo Dağları'nın ili
+HATAY | Plaka kodu 31 olan il | Künefesiyle ünlü il
+ISPARTA | Plaka kodu 32 olan il | Gülleriyle ünlü il
+MERSİN | Plaka kodu 33 olan il | Tantunisiyle ünlü liman kenti
+İSTANBUL | Plaka kodu 34 olan il | İki kıtaya yayılan büyük şehir
+İZMİR | Plaka kodu 35 olan il | Ege'nin incisi
+KARS | Plaka kodu 36 olan il | Ani Harabeleri'nin bulunduğu il
+KASTAMONU | Plaka kodu 37 olan il | Siyez bulguru ve sarımsağıyla bilinen il
+KAYSERİ | Plaka kodu 38 olan il | Mantısı ve pastırmasıyla ünlü il
+KIRŞEHİR | Plaka kodu 40 olan il | Ahi Evran'ın şehri
+KOCAELİ | Plaka kodu 41 olan il | Merkezi İzmit olan il
+KONYA | Plaka kodu 42 olan il | Mevlana'nın şehri
+KÜTAHYA | Plaka kodu 43 olan il | Çinisiyle ünlü il
+MALATYA | Plaka kodu 44 olan il | Kayısısıyla ünlü il
+MANİSA | Plaka kodu 45 olan il | Mesir macunuyla ünlü il
+MARDİN | Plaka kodu 47 olan il | Taş evleriyle ünlü Mezopotamya kenti
+MUĞLA | Plaka kodu 48 olan il | Bodrum ve Marmaris'in ili
+MUŞ | Plaka kodu 49 olan il | Lalesiyle bilinen Doğu Anadolu ili
+NEVŞEHİR | Plaka kodu 50 olan il | Kapadokya'nın kalbi
+NİĞDE | Plaka kodu 51 olan il | Elması ve Aladağlar'ıyla bilinen il
+ORDU | Plaka kodu 52 olan il | Boztepe'nin bulunduğu Karadeniz ili
+RİZE | Plaka kodu 53 olan il | Çayıyla ünlü il
+SAKARYA | Plaka kodu 54 olan il | Merkezi Adapazarı olan il
+SAMSUN | Plaka kodu 55 olan il | Atatürk'ün 19 Mayıs 1919'da ayak bastığı il
+SİİRT | Plaka kodu 56 olan il | Fıstığı ve battaniyesiyle bilinen il
+SİNOP | Plaka kodu 57 olan il | Türkiye'nin en kuzey ucundaki il
+SİVAS | Plaka kodu 58 olan il | Kangal köpeğinin ili
+TEKİRDAĞ | Plaka kodu 59 olan il | Köftesiyle ünlü Trakya ili
+TOKAT | Plaka kodu 60 olan il | Kebabıyla ünlü il
+TRABZON | Plaka kodu 61 olan il | Sümela Manastırı'nın ili
+TUNCELİ | Plaka kodu 62 olan il | Munzur Vadisi'nin ili
+ŞANLIURFA | Plaka kodu 63 olan il | Balıklıgöl'ün ili
+UŞAK | Plaka kodu 64 olan il | Halısıyla ünlü Ege ili
+VAN | Plaka kodu 65 olan il | Kedisi ve kahvaltısıyla ünlü il
+YOZGAT | Plaka kodu 66 olan il | Testi kebabı ve Çamlık Milli Parkı'yla bilinen il
+ZONGULDAK | Plaka kodu 67 olan il | Taş kömürü ocaklarıyla bilinen il
+AKSARAY | Plaka kodu 68 olan il | Ihlara Vadisi'nin ili
+BAYBURT | Plaka kodu 69 olan il | Türkiye'nin en az nüfuslu illerinden
+KARAMAN | Plaka kodu 70 olan il | Türkçenin resmî dil ilan edildiği beyliğin şehri
+KIRIKKALE | Plaka kodu 71 olan il | Silah sanayisiyle bilinen İç Anadolu ili
+BATMAN | Plaka kodu 72 olan il | Petrolüyle bilinen Güneydoğu ili
+ŞIRNAK | Plaka kodu 73 olan il | Cudi Dağı'nın ili
+BARTIN | Plaka kodu 74 olan il | Amasra'nın bağlı olduğu il
+ARDAHAN | Plaka kodu 75 olan il | Çıldır Gölü'nün ili
+IĞDIR | Plaka kodu 76 olan il | Kayısısıyla bilinen, dört ülkeye yakın il
+YALOVA | Plaka kodu 77 olan il | Kaplıcalarıyla ünlü küçük Marmara ili
+KARABÜK | Plaka kodu 78 olan il | Safranbolu'nun bağlı olduğu il
+KİLİS | Plaka kodu 79 olan il | Suriye sınırındaki küçük il
+OSMANİYE | Plaka kodu 80 olan il | Yer fıstığıyla ünlü il
+DÜZCE | Plaka kodu 81 olan il | Akçakoca'nın bağlı olduğu il
+EGE | Türkiye'nin batısındaki deniz | Adalarıyla ünlü deniz
+AKDENİZ | Türkiye'nin güneyindeki deniz | Güney kıyılarımızı yıkayan deniz
+MARMARA | Tamamen Türkiye topraklarında kalan iç deniz | Hem deniz hem bölge hem ada adı
+KARADENİZ | Türkiye'nin kuzeyindeki deniz | Hamsisiyle ünlü deniz
+TOROS | Akdeniz kıyısı boyunca uzanan sıradağlar | Güney Anadolu'nun dağ silsilesi
+ULUDAĞ | Bursa'daki ünlü kayak merkezi | Eski adı Keşiş Dağı
+ERCİYES | Kayseri'deki sönmüş volkan | Kayseri'nin kayak merkezi
+PAMUKKALE | Denizli'deki beyaz traverten alanı | Hierapolis'in yanındaki doğa harikası
+KAPADOKYA | Peribacalarıyla ünlü bölge | Balon turlarıyla bilinen yöre
+EFES | Selçuk'taki antik kent | Celsus Kütüphanesi'nin bulunduğu antik kent
+TRUVA | Tahta atıyla ünlü antik kent | Çanakkale'deki efsanevi antik kent
+VAN | Türkiye'nin en büyük gölü | İnci kefaliyle bilinen göl
+TUZ | Türkiye'nin ikinci büyük gölü | ... Gölü (Aksaray-Konya-Ankara)
+ÇUKUROVA | Adana'nın verimli ovası | Yaşar Kemal romanlarının ovası
+@zorluk 2
+EĞİRDİR | Isparta'daki büyük tatlı su gölü | Aynı adlı ilçesi de vardır
+BEYŞEHİR | Türkiye'nin en büyük tatlı su gölü | Konya'daki göl
+SAPANCA | Sakarya'daki göl | Aynı adlı ilçeye adını veren göl
+ABANT | Bolu'daki ünlü göl | Kızılcık ağaçlarıyla çevrili göl
+SALDA | Burdur'daki "Türkiye'nin Maldivleri" denen göl | Beyaz kumsallı krater gölü
+ULUABAT | Bursa'daki göl | Apolyont Gölü de denir
+HAZAR | Elazığ'daki göl | Sivrice yakınındaki göl
+ÇILDIR | Ardahan'daki göl | Kışın üzerinde atlı kızak yapılan göl
+BAFA | Aydın-Muğla arasındaki göl | Latmos Dağı eteğindeki göl
+KAÇKAR | Rize'deki yüksek dağlar | Doğu Karadeniz'in en yüksek dağları
+PALANDÖKEN | Erzurum'daki kayak merkezi | Erzurum'un dağı
+NEMRUT | Adıyaman'daki dev heykelli dağ | Kommagene Krallığı'nın dağı
+SÜPHAN | Van Gölü'nün kuzeyindeki volkan dağı | Türkiye'nin üçüncü yüksek dağı
+KAZDAĞI | Edremit Körfezi'nin kuzeyindeki dağ | Antik adı İda
+HASANDAĞI | Aksaray'daki sönmüş volkan | Kapadokya'nın oluşumunda payı olan volkan
+ILGAZ | Çankırı-Kastamonu arasındaki dağ | Türkülere konu olan dağ
+BOZCAADA | Çanakkale'nin şarabıyla ünlü adası | Eski adı Tenedos
+GÖKÇEADA | Türkiye'nin en büyük adası | Eski adı İmroz
+BÜYÜKADA | Adalar'ın en büyüğü | İstanbul'daki fayton adası
+HEYBELİADA | Ruhban okuluyla bilinen İstanbul adası | Adalar'ın ikinci büyüğü
+CUNDA | Ayvalık'ın adası | Alibey Adası da denir
+AVŞA | Marmara'daki tatil adası | Türkeli de denen ada
+HALİÇ | İstanbul'daki körfez | Altın Boynuz
+BOĞAZİÇİ | İstanbul'u ikiye ayıran boğaz | İstanbul Boğazı
+SEYHAN | Adana'dan geçen nehir | Adana'nın bir ilçesinin de adı
+CEYHAN | Çukurova'dan geçen nehir | Adana'nın ilçesi de olan nehir
+FIRAT | Keban ve Atatürk barajlarının nehri | Dicle'nin kardeşi sayılan nehir
+DİCLE | Diyarbakır'dan geçen nehir | Fırat'la birleşip Şattülarap'ı oluşturur
+SAKARYA | Yunus Emre'nin türkülerine konu nehir | Sakarya Meydan Muharebesi'nin nehri
+GEDİZ | Manisa'dan geçen nehir | Ege'ye dökülen nehir
+MERİÇ | Yunanistan sınırını çizen nehir | Edirne'den geçen nehir
+ARAS | Iğdır ovasını sulayan nehir | Ermenistan sınırını çizen nehir
+ÇORUH | Rafting yapılan Artvin nehri | Doğu Karadeniz'in hızlı akan nehri
+ASİ | Hatay'dan geçen nehir | Ters akan nehir olarak bilinir
+GÖKSU | Silifke'den geçen nehir | Barbaros'un boğulduğu söylenen nehir
+MUNZUR | Tunceli'deki nehir ve vadi | Pertek yakınlarında Fırat'a karışır
+ZAP | Hakkari'den geçen nehir | Dicle'nin kolu
+FİLYOS | Zonguldak'tan Karadeniz'e dökülen nehir | Yenice Ormanları'ndan geçer
+TRAKYA | Türkiye'nin Avrupa'daki toprakları | Edirne, Kırklareli ve Tekirdağ'ın yöresi
+ANADOLU | Türkiye'nin Asya'daki yarımadası | Küçük Asya
+HARRAN | Şanlıurfa'daki konik kubbeli evleriyle ünlü ova | Kubbe evlerin yöresi
+AMİK | Hatay'daki ova | Antakya'nın kuzeyindeki ova
+ANİ | Kars'taki tarihî ören yeri | "Bin bir kilise kenti"
+ASPENDOS | Antalya'daki antik tiyatro | Serik'teki Roma tiyatrosu
+PERGE | Antalya'daki antik kent | Aksu'daki Pamfilya kenti
+SUMELA | Maçka'daki kayalık manastır | Trabzon'daki tarihî manastır
+HATTUŞA | Hititlerin başkenti | Boğazkale'deki antik kent
+ZEUGMA | Mozaikleriyle ünlü antik kent | Gaziantep'teki "Çingene Kızı"nın kenti
+BERGAMA | Akropolüyle ünlü İzmir ilçesi | Parşömenin icat edildiği antik kent
+SARDES | Lidyalıların başkenti | Salihli'deki antik kent
+GORDİON | Frigyalıların başkenti | Polatlı'daki antik kent
+İMRALI | Bursa açıklarındaki cezaevi adası | Marmara'da küçük bir ada
+@zorluk 3
+ACIGÖL | Denizli'deki sodyum sülfat gölü | Nevşehir'in bir ilçesinin de adı
+BURDUR | Göller Bölgesi'nde tuzlu bir göl | Dikkuyruklu ördeklerin gölü
+YEDİGÖLLER | Bolu'daki milli park | Yedi gölden oluşan milli park
+CİLO | Hakkari'deki buzullu dağ | ... ve Sat Dağları
+SANDRAS | Muğla'daki dağ | Köyceğiz'in yükseltisi
+CUDİ | Nuh'un gemisinin oturduğu söylenen dağ | Şırnak'taki dağ
+MURAT | Fırat'ın kolu olan nehir | Doğu Anadolu'da bir nehir
+KÖROĞLU | Bolu'daki dağ silsilesi | Efsanevi halk kahramanının adını taşıyan dağlar
+IHLARA | Aksaray'daki kanyon | Melendiz Çayı'nın oyduğu vadi
+DALYAN | Kaunos kaya mezarlarıyla ünlü yer | Caretta kaplumbağalarının kumsalı
+ÖLÜDENİZ | Fethiye'deki ünlü koy | Yamaç paraşütüyle ünlü lagün
+KELEBEKLER | Fethiye'deki ünlü vadi | ... Vadisi
+KAPUZBAŞI | Kayseri'deki ünlü şelaleler | Yahyalı'daki şelaleler
+DÜDEN | Antalya'daki şelale | Denize dökülen ünlü şelale
+MANAVGAT | Antalya'daki ünlü şelale | Aynı adlı ilçe ve nehir de var
+GÜLLÜK | Milas'taki körfez | Muğla'da bir körfez
+GÖKOVA | Muğla'daki körfez | Akyaka'nın körfezi
+BEYDAĞLARI | Antalya'nın batısındaki dağlar | Olimpos'un dağları

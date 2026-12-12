@@ -1,0 +1,313 @@
+# Resimli sorular: dördüncü alan, soru hücresinde ve üst panelde gösterilen görseldir
+@kategori Resimli Sorular
+@zorluk 1
+KEDİ | Bu hayvanın adı nedir? | Miyavlayan evcil hayvan | 🐱
+KÖPEK | Bu hayvanın adı nedir? | Havlayan evcil hayvan | 🐶
+AT | Bu hayvanın adı nedir? | Kişneyen binek hayvanı | 🐴
+İNEK | Bu hayvanın adı nedir? | Süt veren büyükbaş | 🐄
+DOMUZ | Bu hayvanın adı nedir? | Toynaklı bir hayvan | 🐖
+KOYUN | Bu hayvanın adı nedir? | Yünü için beslenen | 🐑
+KEÇİ | Bu hayvanın adı nedir? | Dağlarda tırmanan küçükbaş | 🐐
+DEVE | Bu hayvanın adı nedir? | Çöl gemisi | 🐫
+FİL | Bu hayvanın adı nedir? | Hortumlu dev | 🐘
+ZÜRAFA | Bu hayvanın adı nedir? | Boynu en uzun hayvan | 🦒
+ZEBRA | Bu hayvanın adı nedir? | Çizgili at | 🦓
+ASLAN | Bu hayvanın adı nedir? | Ormanlar kralı | 🦁
+KAPLAN | Bu hayvanın adı nedir? | Çizgili büyük kedi | 🐯
+LEOPAR | Bu hayvanın adı nedir? | Benekli büyük kedi | 🐆
+AYI | Bu hayvanın adı nedir? | Kış uykusuna yatan | 🐻
+PANDA | Bu hayvanın adı nedir? | Bambu yiyen ayı | 🐼
+KOALA | Bu hayvanın adı nedir? | Okaliptüs yiyen keseli | 🐨
+MAYMUN | Bu hayvanın adı nedir? | Muz sever | 🐒
+GORİL | Bu hayvanın adı nedir? | En iri maymun | 🦍
+KURT | Bu hayvanın adı nedir? | Uluyan yabani hayvan | 🐺
+TİLKİ | Bu hayvanın adı nedir? | Kurnaz hayvan | 🦊
+TAVŞAN | Bu hayvanın adı nedir? | Uzun kulaklı | 🐰
+FARE | Bu hayvanın adı nedir? | Kemirgen | 🐭
+SİNCAP | Bu hayvanın adı nedir? | Fındık toplayan | 🐿️
+KİRPİ | Bu hayvanın adı nedir? | Dikenli küçük hayvan | 🦔
+YARASA | Bu hayvanın adı nedir? | Uçan memeli | 🦇
+KANGURU | Bu hayvanın adı nedir? | Keseli zıplayan | 🦘
+GERGEDAN | Bu hayvanın adı nedir? | Burnu boynuzlu | 🦏
+SUAYGIRI | Bu hayvanın adı nedir? | Hipopotam | 🦛
+GEYİK | Bu hayvanın adı nedir? | Boynuzlu orman hayvanı | 🦌
+KUNDUZ | Bu hayvanın adı nedir? | Baraj yapan kemirgen | 🦫
+TAVUK | Bu hayvanın adı nedir? | Yumurta veren | 🐔
+HOROZ | Bu hayvanın adı nedir? | Sabah öten | 🐓
+CİVCİV | Bu hayvanın adı nedir? | Tavuk yavrusu | 🐤
+ÖRDEK | Bu hayvanın adı nedir? | Vak vak | 🦆
+HİNDİ | Bu hayvanın adı nedir? | Gurk gurk | 🦃
+KARTAL | Bu kuşun adı nedir? | Kuşların kralı | 🦅
+BAYKUŞ | Bu kuşun adı nedir? | Gece kuşu | 🦉
+PAPAĞAN | Bu kuşun adı nedir? | Konuşan kuş | 🦜
+PENGUEN | Bu kuşun adı nedir? | Uçamayan kutup kuşu | 🐧
+KUĞU | Bu kuşun adı nedir? | Zarif su kuşu | 🦢
+FLAMİNGO | Bu kuşun adı nedir? | Pembe kuş | 🦩
+TAVUS | Bu kuşun adı nedir? | Kuyruk açan kuş | 🦚
+GÜVERCİN | Bu kuşun adı nedir? | Barış kuşu | 🕊️
+DODO | Bu kuşun adı nedir? | Nesli tükenmiş uçamayan kuş | 🦤
+BALIK | Bu hayvanın adı nedir? | Suda yaşar | 🐟
+YUNUS | Bu hayvanın adı nedir? | Zeki deniz memelisi | 🐬
+BALİNA | Bu hayvanın adı nedir? | En büyük memeli | 🐳
+AHTAPOT | Bu hayvanın adı nedir? | Sekiz kollu | 🐙
+YENGEÇ | Bu hayvanın adı nedir? | Yan yürüyen | 🦀
+İSTAKOZ | Bu hayvanın adı nedir? | Kıskaçlı kabuklu | 🦞
+KARİDES | Bu hayvanın adı nedir? | Kabuklu deniz ürünü | 🦐
+KALAMAR | Bu hayvanın adı nedir? | Tavası yapılan deniz canlısı | 🦑
+KAPLUMBAĞA | Bu hayvanın adı nedir? | Kabuklu yavaş hayvan | 🐢
+YILAN | Bu hayvanın adı nedir? | Ayaksız sürüngen | 🐍
+TİMSAH | Bu hayvanın adı nedir? | Nil sürüngeni | 🐊
+KERTENKELE | Bu hayvanın adı nedir? | Küçük sürüngen | 🦎
+KURBAĞA | Bu hayvanın adı nedir? | Vırak vırak | 🐸
+DİNOZOR | Bu canlının adı nedir? | Nesli tükenmiş dev | 🦕
+ARI | Bu böceğin adı nedir? | Bal yapan | 🐝
+KELEBEK | Bu böceğin adı nedir? | Renkli kanatlı | 🦋
+KARINCA | Bu böceğin adı nedir? | Çalışkan böcek | 🐜
+UĞURBÖCEĞİ | Bu böceğin adı nedir? | Kırmızı benekli | 🐞
+ÖRÜMCEK | Bu hayvanın adı nedir? | Ağ ören | 🕷️
+AKREP | Bu hayvanın adı nedir? | Kuyruğu zehirli | 🦂
+SALYANGOZ | Bu hayvanın adı nedir? | Evini taşıyan | 🐌
+SİVRİSİNEK | Bu böceğin adı nedir? | Kan emen | 🦟
+ELMA | Bu meyvenin adı nedir? | Kırmızı ya da yeşil | 🍎
+ARMUT | Bu meyvenin adı nedir? | Ayvaya benzer | 🍐
+PORTAKAL | Bu meyvenin adı nedir? | Turuncu narenciye | 🍊
+LİMON | Bu meyvenin adı nedir? | Ekşi sarı | 🍋
+MUZ | Bu meyvenin adı nedir? | Sarı kabuklu | 🍌
+KARPUZ | Bu meyvenin adı nedir? | Yaz meyvesi | 🍉
+ÜZÜM | Bu meyvenin adı nedir? | Salkım salkım | 🍇
+ÇİLEK | Bu meyvenin adı nedir? | Kırmızı tohumlu | 🍓
+KİRAZ | Bu meyvenin adı nedir? | Çift saplı | 🍒
+ŞEFTALİ | Bu meyvenin adı nedir? | Tüylü yumuşak | 🍑
+ANANAS | Bu meyvenin adı nedir? | Taçlı tropik | 🍍
+KİVİ | Bu meyvenin adı nedir? | Tüylü yeşil | 🥝
+HİNDİSTANCEVİZİ | Bu meyvenin adı nedir? | Tropik sert kabuklu | 🥥
+MANGO | Bu meyvenin adı nedir? | Tropik turuncu meyve | 🥭
+KAVUN | Bu meyvenin adı nedir? | Sarı yaz meyvesi | 🍈
+YABANMERSİNİ | Bu meyvenin adı nedir? | Mavi küçük meyve | 🫐
+ZEYTİN | Bunun adı nedir? | Yağı çıkarılan | 🫒
+DOMATES | Bu sebzenin adı nedir? | Kırmızı sebze | 🍅
+PATLICAN | Bu sebzenin adı nedir? | Mor sebze | 🍆
+HAVUÇ | Bu sebzenin adı nedir? | Turuncu kök | 🥕
+MISIR | Bunun adı nedir? | Patlamış ... | 🌽
+BİBER | Bu sebzenin adı nedir? | Acı ya da tatlı | 🌶️
+SALATALIK | Bu sebzenin adı nedir? | Hıyar | 🥒
+PATATES | Bu sebzenin adı nedir? | Kızartması sevilen | 🥔
+SARIMSAK | Bunun adı nedir? | Kokulu diş diş | 🧄
+SOĞAN | Bunun adı nedir? | Ağlatan sebze | 🧅
+BROKOLİ | Bu sebzenin adı nedir? | Yeşil karnabahar | 🥦
+MANTAR | Bunun adı nedir? | Şapkalı | 🍄
+AVOKADO | Bu meyvenin adı nedir? | Yeşil tereyağı | 🥑
+FISTIK | Bunun adı nedir? | Yer ... | 🥜
+KESTANE | Bunun adı nedir? | Kebabı yapılır | 🌰
+EKMEK | Bu yiyeceğin adı nedir? | Fırından çıkar | 🍞
+PEYNİR | Bu yiyeceğin adı nedir? | Sütten yapılır | 🧀
+YUMURTA | Bunun adı nedir? | Tavuktan | 🥚
+BAL | Bu kavanozda ne var? | Arıların ürünü | 🍯
+SÜT | Bu içeceğin adı nedir? | Beyaz içecek | 🥛
+KAHVE | Bu içeceğin adı nedir? | Fincanda içilen | ☕
+ÇAY | Bu içeceğin adı nedir? | Demlenir | 🍵
+PİZZA | Bu yiyeceğin adı nedir? | İtalyan yemeği | 🍕
+HAMBURGER | Bu yiyeceğin adı nedir? | Köfte ekmek | 🍔
+DONDURMA | Bu tatlının adı nedir? | Soğuk tatlı | 🍦
+PASTA | Bu tatlının adı nedir? | Doğum günü tatlısı | 🎂
+KURABİYE | Bunun adı nedir? | Kuru pasta | 🍪
+ÇİKOLATA | Bunun adı nedir? | Kakaolu tatlı | 🍫
+ŞEKER | Bunun adı nedir? | Ambalajlı tatlı | 🍬
+LOLİPOP | Bunun adı nedir? | Saplı şeker | 🍭
+PİLAV | Bu yemeğin adı nedir? | Pirinçten yapılır | 🍚
+MAKARNA | Bu yemeğin adı nedir? | İtalyan hamur işi | 🍝
+TUZ | Bunun adı nedir? | Sofra ... | 🧂
+KRUVASAN | Bu hamur işinin adı nedir? | Fransız kahvaltılığı | 🥐
+KREP | Bunun adı nedir? | İnce Fransız gözlemesi | 🥞
+DÖNER | Bu yiyeceğin adı nedir? | Dürüm | 🥙
+GÜL | Bu çiçeğin adı nedir? | Dikenli çiçek | 🌹
+LALE | Bu çiçeğin adı nedir? | Osmanlı'nın çiçeği | 🌷
+AYÇİÇEĞİ | Bu çiçeğin adı nedir? | Güneşe dönen | 🌻
+KAKTÜS | Bu bitkinin adı nedir? | Dikenli çöl bitkisi | 🌵
+ÇAM | Bu ağacın adı nedir? | İğne yapraklı | 🌲
+PALMİYE | Bu ağacın adı nedir? | Tropik ağaç | 🌴
+YONCA | Bu bitkinin adı nedir? | Dört yapraklısı uğurlu | 🍀
+AKÇAAĞAÇ | Bu yaprağın ağacı hangisidir? | Kanada bayrağında | 🍁
+GÜNEŞ | Bu gök cisminin adı nedir? | Gündüz ışığı | ☀️
+AY | Bu gök cisminin adı nedir? | Dünya'nın uydusu | 🌙
+YILDIZ | Bu şeklin adı nedir? | Gece parlar | ⭐
+BULUT | Bunun adı nedir? | Gökteki pamuk | ☁️
+ŞİMŞEK | Bunun adı nedir? | Fırtınada çakar | ⚡
+GÖKKUŞAĞI | Bunun adı nedir? | Yedi renk | 🌈
+KARDANADAM | Bunun adı nedir? | Kardan yapılan | ⛄
+KARTANESİ | Bunun adı nedir? | Kış yağışı | ❄️
+ŞEMSİYE | Bunun adı nedir? | Yağmurdan korur | ☂️
+DALGA | Bunun adı nedir? | Denizin kabarması | 🌊
+YANARDAĞ | Bunun adı nedir? | Volkan | 🌋
+ATEŞ | Bunun adı nedir? | Alev | 🔥
+DAMLA | Bunun adı nedir? | Su ... | 💧
+GEZEGEN | Bunun adı nedir? | Halkalı gök cismi | 🪐
+DÜNYA | Bunun adı nedir? | Yaşadığımız gezegen | 🌍
+ARABA | Bu taşıtın adı nedir? | Otomobil | 🚗
+OTOBÜS | Bu taşıtın adı nedir? | Toplu taşıma | 🚌
+TAKSİ | Bu taşıtın adı nedir? | Sarı taşıt | 🚕
+KAMYON | Bu taşıtın adı nedir? | Yük taşıtı | 🚚
+TRAKTÖR | Bu taşıtın adı nedir? | Tarla aracı | 🚜
+BİSİKLET | Bu taşıtın adı nedir? | Pedallı | 🚲
+MOTOSİKLET | Bu taşıtın adı nedir? | İki tekerli motorlu | 🏍️
+TREN | Bu taşıtın adı nedir? | Raylı taşıt | 🚂
+UÇAK | Bu taşıtın adı nedir? | Hava taşıtı | ✈️
+HELİKOPTER | Bu taşıtın adı nedir? | Pervaneli hava taşıtı | 🚁
+ROKET | Bunun adı nedir? | Uzay aracı | 🚀
+GEMİ | Bu taşıtın adı nedir? | Deniz taşıtı | 🚢
+YELKENLİ | Bu taşıtın adı nedir? | Rüzgârla gider | ⛵
+AMBULANS | Bu aracın adı nedir? | Hasta taşır | 🚑
+İTFAİYE | Bu aracın adı nedir? | Yangın aracı | 🚒
+TRAMVAY | Bu taşıtın adı nedir? | Şehir içi raylı | 🚋
+ÇAPA | Bunun adı nedir? | Gemi demiri | ⚓
+BALON | Bunun adı nedir? | Şişirilen oyuncak | 🎈
+HEDİYE | Bunun adı nedir? | Paketli sürpriz | 🎁
+TOP | Bunun adı nedir? | Futbol oynanır | ⚽
+KUPA | Bunun adı nedir? | Şampiyona verilir | 🏆
+MADALYA | Bunun adı nedir? | Dereceye verilir | 🏅
+ZAR | Bunun adı nedir? | Tavlada atılır | 🎲
+GİTAR | Bu çalgının adı nedir? | Telli çalgı | 🎸
+KEMAN | Bu çalgının adı nedir? | Yaylı çalgı | 🎻
+PİYANO | Bu çalgının adı nedir? | Tuşlu çalgı | 🎹
+DAVUL | Bu çalgının adı nedir? | Vurmalı çalgı | 🥁
+TROMPET | Bu çalgının adı nedir? | Pistonlu üflemeli | 🎺
+SAKSAFON | Bu çalgının adı nedir? | Caz çalgısı | 🎷
+AKORDEON | Bu çalgının adı nedir? | Körüklü çalgı | 🪗
+MİKROFON | Bunun adı nedir? | Sesi büyüten | 🎤
+KULAKLIK | Bunun adı nedir? | Müzik dinlenir | 🎧
+TELEFON | Bunun adı nedir? | Cep ... | 📱
+BİLGİSAYAR | Bunun adı nedir? | Dizüstü ... | 💻
+KLAVYE | Bunun adı nedir? | Tuşlar | ⌨️
+SAAT | Bunun adı nedir? | Zamanı gösterir | ⏰
+KAMERA | Bunun adı nedir? | Fotoğraf çeker | 📷
+TELEVİZYON | Bunun adı nedir? | Ekranlı yayın | 📺
+RADYO | Bunun adı nedir? | Sesli yayın | 📻
+PİL | Bunun adı nedir? | Elektrik deposu | 🔋
+AMPUL | Bunun adı nedir? | Işık verir | 💡
+MUM | Bunun adı nedir? | Fitilli ışık | 🕯️
+KİTAP | Bunun adı nedir? | Okunur | 📖
+KALEM | Bunun adı nedir? | Yazı aracı | ✏️
+MAKAS | Bunun adı nedir? | Kesme aracı | ✂️
+ANAHTAR | Bunun adı nedir? | Kilidi açar | 🔑
+KİLİT | Bunun adı nedir? | Kapıyı kapatır | 🔒
+ÇEKİÇ | Bunun adı nedir? | Çivi çakar | 🔨
+BALTA | Bunun adı nedir? | Odun keser | 🪓
+TESTERE | Bunun adı nedir? | Tahta keser | 🪚
+MIKNATIS | Bunun adı nedir? | Demiri çeker | 🧲
+PUSULA | Bunun adı nedir? | Yön gösterir | 🧭
+DÜRBÜN | Bunun adı nedir? | Uzağı gösterir | 🔭
+MİKROSKOP | Bunun adı nedir? | Küçüğü büyütür | 🔬
+BÜYÜTEÇ | Bunun adı nedir? | Merceği olan araç | 🔍
+ZİL | Bunun adı nedir? | Çalınca ses verir | 🔔
+ZARF | Bunun adı nedir? | Mektup konur | ✉️
+GÖZLÜK | Bunun adı nedir? | Görmeyi kolaylaştırır | 👓
+ŞAPKA | Bunun adı nedir? | Başa giyilir | 🎩
+TAÇ | Bunun adı nedir? | Kralın başlığı | 👑
+GÖMLEK | Bu giysinin adı nedir? | Yakalı üst giysi | 👔
+ELBİSE | Bu giysinin adı nedir? | Kadın giysisi | 👗
+ÇORAP | Bunun adı nedir? | Ayağa giyilir | 🧦
+ELDİVEN | Bunun adı nedir? | Ele giyilir | 🧤
+ATKI | Bunun adı nedir? | Boyna sarılır | 🧣
+ÇANTA | Bunun adı nedir? | Eşya taşınır | 👜
+AYAKKABI | Bunun adı nedir? | Ayağa giyilir | 👞
+ÇİZME | Bunun adı nedir? | Uzun konçlu | 👢
+YÜZÜK | Bunun adı nedir? | Parmağa takılır | 💍
+CÜZDAN | Bunun adı nedir? | Para taşınır | 👛
+MAYO | Bunun adı nedir? | Denizde giyilir | 🩱
+ŞORT | Bunun adı nedir? | Kısa pantolon | 🩳
+GÖZ | Bu organın adı nedir? | Görme organı | 👁️
+KULAK | Bu organın adı nedir? | İşitme organı | 👂
+BURUN | Bu organın adı nedir? | Koku alma organı | 👃
+DİŞ | Bunun adı nedir? | Çiğneme organı | 🦷
+KALP | Bunun adı nedir? | Kan pompalar | ❤️
+BEYİN | Bu organın adı nedir? | Düşünme organı | 🧠
+KEMİK | Bunun adı nedir? | İskeleti oluşturur | 🦴
+EL | Bu organın adı nedir? | Beş parmaklı | ✋
+AYAK | Bu organın adı nedir? | Yürüme organı | 🦶
+EV | Bu yapının adı nedir? | Konut | 🏠
+OKUL | Bu yapının adı nedir? | Eğitim yapısı | 🏫
+HASTANE | Bu yapının adı nedir? | Sağlık yapısı | 🏥
+KALE | Bu yapının adı nedir? | Hisar | 🏰
+CAMİ | Bu yapının adı nedir? | Minareli ibadethane | 🕌
+ÇADIR | Bunun adı nedir? | Kamp barınağı | ⛺
+KÖPRÜ | Bunun adı nedir? | İki yakayı birleştirir | 🌉
+FABRİKA | Bu yapının adı nedir? | Üretim yeri | 🏭
+ÇEŞME | Bunun adı nedir? | Su akar | ⛲
+ADA | Bunun adı nedir? | Suyla çevrili | 🏝️
+ÇÖL | Bunun adı nedir? | Kurak bölge | 🏜️
+DAĞ | Bunun adı nedir? | Yüksek yer | ⛰️
+STADYUM | Bunun adı nedir? | Maç yapılan yer | 🏟️
+POLİS | Bu kişinin mesleği nedir? | Güvenlik görevlisi | 👮
+AŞÇI | Bu kişinin mesleği nedir? | Yemek pişirir | 🧑‍🍳
+DOKTOR | Bu kişinin mesleği nedir? | Hekim | 🧑‍⚕️
+ÇİFTÇİ | Bu kişinin mesleği nedir? | Toprağı işler | 🧑‍🌾
+PİLOT | Bu kişinin mesleği nedir? | Uçak kullanır | 🧑‍✈️
+ASTRONOT | Bu kişinin mesleği nedir? | Uzaya gider | 🧑‍🚀
+İTFAİYECİ | Bu kişinin mesleği nedir? | Yangın söndürür | 🧑‍🚒
+ÖĞRETMEN | Bu kişinin mesleği nedir? | Ders anlatır | 🧑‍🏫
+RESSAM | Bu kişinin mesleği nedir? | Resim yapar | 🧑‍🎨
+HAKİM | Bu kişinin mesleği nedir? | Yargıç | 🧑‍⚖️
+DEDEKTİF | Bu kişinin mesleği nedir? | İz süren | 🕵️
+BEBEK | Bu kim? | Yeni doğmuş | 👶
+KRAL | Bu kim? | Taçlı hükümdar | 🤴
+PERİ | Bu kim? | Kanatlı masal varlığı | 🧚
+VAMPİR | Bu kim? | Kan emen masal varlığı | 🧛
+DENİZKIZI | Bu kim? | Yarı balık masal varlığı | 🧜
+CİN | Bu kim? | Lambadan çıkan | 🧞
+ROBOT | Bunun adı nedir? | Otomatik makine | 🤖
+HAYALET | Bunun adı nedir? | Görünmez varlık | 👻
+UZAYLI | Bunun adı nedir? | Başka gezegenden | 👽
+BAYRAK | Bunun adı nedir? | Sancak | 🚩
+@zorluk 2
+KOÇ | Bu burcun adı nedir? | İlk burç | ♈
+BOĞA | Bu burcun adı nedir? | İkinci burç | ♉
+İKİZLER | Bu burcun adı nedir? | Üçüncü burç | ♊
+YENGEÇ | Bu burcun adı nedir? | Dördüncü burç | ♋
+ASLAN | Bu burcun adı nedir? | Beşinci burç | ♌
+BAŞAK | Bu burcun adı nedir? | Altıncı burç | ♍
+TERAZİ | Bu burcun adı nedir? | Yedinci burç | ♎
+AKREP | Bu burcun adı nedir? | Sekizinci burç | ♏
+YAY | Bu burcun adı nedir? | Dokuzuncu burç | ♐
+OĞLAK | Bu burcun adı nedir? | Onuncu burç | ♑
+KOVA | Bu burcun adı nedir? | On birinci burç | ♒
+BALIK | Bu burcun adı nedir? | Son burç | ♓
+SATRANÇ | Bu taş hangi oyunun? | Piyon | ♟️
+KUM | Bu saatin içinde ne akar? | Kum saati | ⏳
+TERAZİ | Bunun adı nedir? | Tartı aracı | ⚖️
+BOMERANG | Bunun adı nedir? | Fırlatınca geri döner | 🪃
+UÇURTMA | Bunun adı nedir? | Rüzgârda uçurulur | 🪁
+YOYO | Bunun adı nedir? | İpli oyuncak | 🪀
+KAYKAY | Bunun adı nedir? | Tekerlekli tahta | 🛹
+KAYAK | Bu sporun adı nedir? | Kar sporu | ⛷️
+SÖRF | Bu sporun adı nedir? | Dalga sporu | 🏄
+GÜREŞ | Bu sporun adı nedir? | Ata sporu | 🤼
+ESKRİM | Bu sporun adı nedir? | Kılıç sporu | 🤺
+BOKS | Bu sporun adı nedir? | Eldivenli dövüş | 🥊
+BASKETBOL | Bu topun sporu hangisidir? | Potalı oyun | 🏀
+VOLEYBOL | Bu topun sporu hangisidir? | Fileli oyun | 🏐
+TENİS | Bu topun sporu hangisidir? | Raketli oyun | 🎾
+BEYZBOL | Bu topun sporu hangisidir? | Sopalı Amerikan oyunu | ⚾
+RAGBİ | Bu topun sporu hangisidir? | Oval top | 🏉
+BOVLİNG | Bu sporun adı nedir? | Labut devirme | 🎳
+BİLARDO | Bu oyunun adı nedir? | Istakalı oyun | 🎱
+OKÇULUK | Bu sporun adı nedir? | Yay ve ok | 🏹
+JUDO | Bu sporun adı nedir? | Kuşaklı dövüş | 🥋
+HALTER | Bu sporun adı nedir? | Ağırlık kaldırma | 🏋️
+NAZARBONCUĞU | Bunun adı nedir? | Kem gözlere karşı | 🧿
+MASKE | Bunun adı nedir? | Tiyatro simgesi | 🎭
+PALET | Bunun adı nedir? | Ressam tablası | 🎨
+KILIÇ | Bunun adı nedir? | Keskin silah | 🗡️
+KALKAN | Bunun adı nedir? | Savunma aracı | 🛡️
+YAY | Bunun adı nedir? | Ok atar | 🏹
+HARİTA | Bunun adı nedir? | Dünya ... | 🗺️
+TAKVİM | Bunun adı nedir? | Günleri gösterir | 📅
+PİYON | Bu satranç taşının adı nedir? | En küçük taş | ♟️
+ŞIRINGA | Bunun adı nedir? | İğne | 💉
+HAP | Bunun adı nedir? | İlaç | 💊
+DNA | Bunun adı nedir? | Kalıtım sarmalı | 🧬
+TÜP | Bunun adı nedir? | Deney ... | 🧪
+@zorluk 3
+ÖZGÜRLÜK | Bu heykelin adı nedir? (... Anıtı) | New York'taki heykel | 🗽
+MOAİ | Paskalya Adası'ndaki bu heykellerin adı nedir? | Dev taş başlar | 🗿
+FUJİ | Bu dağın adı nedir? | Japonya'nın kutsal dağı | 🗻
+KABE | Bu yapının adı nedir? | Mekke'deki kutsal yapı | 🕋

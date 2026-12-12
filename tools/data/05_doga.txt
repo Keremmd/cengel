@@ -1,0 +1,277 @@
+# Doğa: hayvanlar, bitkiler, çiçekler
+@kategori Doğa ve Hayvanlar
+@zorluk 1
+KEDİ | Miyavlayan evcil hayvan | Fare avcısı tüylü dost
+KÖPEK | Havlayan evcil hayvan | İnsanın en sadık dostu
+AT | Binek hayvanı | Kişneyen hayvan
+EŞEK | Anırarak ses çıkaran yük hayvanı | Merkep
+MERKEP | Eşek | Uzun kulaklı yük hayvanı
+İNEK | Süt veren büyükbaş hayvan | Möö diyen hayvan
+BOĞA | Erkek sığır | Matador'un rakibi
+DANA | Sığır yavrusu | Buzağı büyüyünce olur
+BUZAĞI | İnek yavrusu | Dana
+KOYUN | Yünü için beslenen hayvan | Meleyen hayvan
+KUZU | Koyun yavrusu | Bayram ... çevirmesi
+KOÇ | Erkek koyun | Burçlardan biri
+KEÇİ | Kıl veren küçükbaş hayvan | Oğlak annesi
+OĞLAK | Keçi yavrusu | Burçlardan biri
+TAVUK | Yumurta veren kümes hayvanı | Gıdaklayan hayvan
+HOROZ | Sabahları öten kümes hayvanı | Tavuğun erkeği
+CİVCİV | Tavuk yavrusu | Sarı tüylü yavru
+ÖRDEK | Vakvaklayan su kuşu | Paytak yürüyen kuş
+KAZ | Uzun boyunlu kümes kuşu | Tüyü yorganda kullanılan kuş
+HİNDİ | Yılbaşı sofralarının kuşu | Gurk diye öten kuş
+ASLAN | Ormanlar kralı | Yeleli yırtıcı
+KAPLAN | Çizgili büyük kedi | Bengal ...
+FİL | Hortumlu dev hayvan | Kara hayvanlarının en irisi
+ZÜRAFA | Boynu en uzun hayvan | Benekli uzun boylu hayvan
+ZEBRA | Siyah beyaz çizgili at | Afrika'nın çizgili atı
+MAYMUN | Muzu seven hayvan | Şempanze, goril...
+AYI | Kış uykusuna yatan iri hayvan | Bal sever koca hayvan
+KURT | Uluyan yabani hayvan | Bozkurt
+TİLKİ | Kurnazlığıyla bilinen hayvan | Masalların kurnaz hayvanı
+TAVŞAN | Uzun kulaklı hızlı hayvan | Havuç seven hayvan
+SİNCAP | Fındık toplayan kabarık kuyruklu hayvan | Ağaçta yaşayan kemirgen
+FARE | Peynir seven kemirgen | Kedinin avı
+KİRPİ | Dikenli küçük hayvan | Dikenleriyle korunan hayvan
+KAPLUMBAĞA | Kabuklu yavaş hayvan | Caretta caretta
+YILAN | Ayaksız sürüngen | Sürünen zehirli hayvan
+KURBAĞA | Vıraklayan hayvan | Hem karada hem suda yaşayan
+BALIK | Solungaçla soluyan su hayvanı | Sudaki canlı
+KARTAL | Kuşların kralı | Yırtıcı büyük kuş
+GÜVERCİN | Barış simgesi kuş | Posta kuşu
+SERÇE | Küçük kahverengi kuş | Yaygın küçük kuş
+KARGA | Siyah kuş | Gak gak eden kuş
+BAYKUŞ | Gece uyanık kalan kuş | Puhu
+LEYLEK | Uzun bacaklı göçmen kuş | Bebek getirdiğine inanılan kuş
+PAPAĞAN | Konuşabilen renkli kuş | Taklitçi kuş
+KANARYA | Sarı ötücü kuş | Kafes kuşu
+MARTI | Deniz kuşu | Simit kapan kuş
+PENGUEN | Uçamayan kutup kuşu | Frak giymiş gibi görünen kuş
+DEVE | Hörgüçlü hayvan | Çöl gemisi
+ARI | Bal yapan böcek | Vızıldayan böcek
+KARINCA | Çalışkanlığıyla bilinen böcek | Yuvasında kış hazırlığı yapan
+KELEBEK | Rengârenk kanatlı böcek | Tırtıldan dönüşen
+SİNEK | Vızıldayan küçük böcek | Karasinek
+ÖRÜMCEK | Ağ ören hayvan | Sekiz bacaklı
+SALYANGOZ | Sırtında evini taşıyan hayvan | Kabuklu sümüklü böcek
+SOLUCAN | Toprakta yaşayan halkalı hayvan | Yağmur ...
+YUNUS | Zeki deniz memelisi | Akıllı deniz canlısı
+BALİNA | En büyük memeli | Dev deniz memelisi
+KÖPEKBALIĞI | Yırtıcı deniz balığı | Jaws
+AHTAPOT | Sekiz kollu deniz hayvanı | Mürekkep püskürten
+YENGEÇ | Yan yürüyen deniz hayvanı | Kıskaçlı kabuklu
+HAMSİ | Karadeniz'in balığı | Pilavı yapılan balık
+LEVREK | Değerli bir deniz balığı | Akdeniz balığı
+ÇUPRA | Çipura | Değerli bir deniz balığı
+ALABALIK | Akarsu balığı | Kırmızı benekli tatlısu balığı
+SARDALYA | Konservesi yapılan küçük balık | Ege balığı
+PALAMUT | Boğaz'ın göçmen balığı | Torik'in küçüğü
+GÜL | Dikenli güzel çiçek | Isparta'nın çiçeği
+LALE | Osmanlı'nın simgesi çiçek | Hollanda'yla özdeşleşen çiçek
+PAPATYA | Beyaz yapraklı sarı göbekli çiçek | Seviyor, sevmiyor
+MENEKŞE | Mor küçük çiçek | Utangaç çiçek
+KARANFİL | Kokulu çiçek ve baharat | Yaka çiçeği
+SÜMBÜL | Kokulu soğanlı çiçek | Bahar çiçeği
+NERGİS | Narkis | Kokulu bahar çiçeği
+AYÇİÇEĞİ | Güneşe dönen çiçek | Çekirdeği yenen çiçek
+ORKİDE | Saksıda yetişen zarif çiçek | Salep yapılan çiçek
+ÇAM | Her dem yeşil iğne yapraklı ağaç | Yılbaşı ağacı
+MEŞE | Palamut veren ağaç | Sert odunlu ağaç
+ÇINAR | Ulu gölge ağacı | Asırlık ağaç
+SÖĞÜT | Salkım ... | Su kenarında yetişen ağaç
+KAVAK | Uzun boylu ağaç | Yel ...
+SEDİR | Toros'un ağacı | Lübnan bayrağındaki ağaç
+SELVİ | Servi | Mezarlık ağacı
+ZEYTİN | Ege'nin ağacı | Yağı çıkarılan meyve
+DUT | Böğürtlene benzeyen ağaç meyvesi | Pekmezi yapılan meyve
+ELMA | Newton'un başına düşen meyve | Ağaç meyvesi
+ARMUT | Ayvaya benzeyen meyve | Ağaç meyvesi
+KİRAZ | Haziranın kırmızı meyvesi | Çift saplı meyve
+VİŞNE | Ekşi kiraz | Reçeli yapılan meyve
+ÇİLEK | Kırmızı tohumlu meyve | Reçeli sevilen meyve
+KARPUZ | Yazın serinleten meyve | İçi kırmızı iri meyve
+KAVUN | Sarı yaz meyvesi | Karpuzun yanında yenen
+ÜZÜM | Bağın meyvesi | Salkım salkım meyve
+İNCİR | Aydın'ın meyvesi | Ballı yaz meyvesi
+NAR | Taneli kırmızı meyve | Ekşisi yapılan meyve
+AYVA | Tüylü sarı meyve | Tatlısı yapılan meyve
+ŞEFTALİ | Tüylü yumuşak meyve | Bursa'nın meyvesi
+KAYISI | Malatya'nın meyvesi | Zerdali
+MUZ | Sarı kabuklu tropik meyve | Maymunun sevdiği meyve
+PORTAKAL | Turuncu narenciye | C vitamini deposu
+MANDALİNA | Kolay soyulan narenciye | Küçük portakal
+LİMON | Ekşi narenciye | Sarı ekşi meyve
+ERİK | Can ... | Yeşil ya da mor meyve
+FINDIK | Karadeniz'in yemişi | Giresun'un ürünü
+FISTIK | Antep'in yemişi | Yer ...
+BADEM | Ezmesi yapılan yemiş | Ağacı erken çiçek açan
+DOMATES | Salatanın kırmızısı | Salçası yapılan sebze
+BİBER | Acısı da tatlısı da olan sebze | Dolması yapılan sebze
+PATLICAN | Karnıyarığın sebzesi | Mor sebze
+SALATALIK | Hıyar | Cacığın sebzesi
+HIYAR | Salatalık | Turşusu kurulan sebze
+HAVUÇ | Turuncu kök sebze | Tavşanın sevdiği sebze
+PATATES | Kızartması sevilen yumru | Anavatanı And Dağları olan yumru
+SOĞAN | Doğrarken ağlatan sebze | Sarımsağın akrabası
+SARIMSAK | Kokulu baharat sebze | Cacığa katılan
+LAHANA | Sarması yapılan yaprak sebze | Karnabaharın akrabası
+ISPANAK | Temel Reis'in sevdiği sebze | Yeşil yapraklı sebze
+MARUL | Salata yeşili | Göbek ...
+FASULYE | Kuru ya da taze yenen baklagil | Barbunya
+NOHUT | Leblebisi yapılan baklagil | Humusun malzemesi
+MERCİMEK | Çorbası yapılan baklagil | Kırmızı ...
+BEZELYE | Yeşil taneli baklagil | Konservesi yapılan baklagil
+BAKLA | Zeytinyağlısı yapılan iri yeşil kabuklu sebze | İri baklagil
+KABAK | Mücveri yapılan sebze | Kel kafa
+PIRASA | Uzun yeşil sebze | Zeytinyağlısı yapılan uzun sebze
+MANTAR | Ormanda yetişen şapkalı | Şişe tıpası malzemesi
+NANE | Ferahlatıcı yeşillik | Cacığa katılan ot
+MAYDANOZ | Yeşil süs otu | Tabulenin yeşilliği
+@zorluk 2
+CEYLAN | Ahu | Ürkek, güzel gözlü hayvan
+AHU | Ceylan | Güzel gözlü
+GEYİK | Boynuzlu orman hayvanı | Karaca
+KARACA | Küçük geyik | Orman hayvanı
+DOMUZ | Yaban ... | Toynaklı hayvan
+SU AYGIRI | Hipopotam | Nil'in iri hayvanı
+GERGEDAN | Burnu boynuzlu hayvan | Rinoseros
+KANGURU | Keseli Avustralya hayvanı | Zıplayarak yürüyen
+KOALA | Okaliptüs yiyen keseli | Avustralya ayısı
+PANDA | Bambu yiyen siyah beyaz ayı | Çin'in sembol hayvanı
+LEOPAR | Benekli büyük kedi | Pars
+PARS | Leopar | Anadolu ...
+ÇİTA | En hızlı kara hayvanı | Benekli koşucu
+JAGUAR | Amerika'nın benekli büyük kedisi | Bir otomobil markası
+PUMA | Dağ aslanı | Amerika kaplanı
+VAŞAK | Püskül kulaklı yaban kedisi | Karakulak
+SIRTLAN | Gülen yırtıcı | Leş yiyen
+ÇAKAL | Uluyan yaban köpeği | Kurt benzeri
+GORİL | En iri maymun | Kral Kong
+ŞEMPANZE | İnsana en yakın maymun | Zeki maymun
+ORANGUTAN | Kızıl tüylü maymun | Borneo maymunu
+KUNDUZ | Baraj yapan kemirgen | Su samuru
+SAMUR | Kürkü değerli hayvan | Kürk hayvanı
+GELİNCİK | Kırmızı tarla çiçeği | Küçük yırtıcı memeli
+KÖSTEBEK | Toprak altında yaşayan hayvan | Gizli muhbir
+YARASA | Uçabilen memeli | Ters asılı uyuyan
+ŞAHİN | Yırtıcı kuş | Doğan
+DOĞAN | Avcı kuş | Şahin
+ATMACA | Küçük yırtıcı kuş | Avcı kuş
+AKBABA | Leş yiyen kuş | Kel başlı kuş
+KUMRU | Güvercine benzer kuş | Ordu'nun bir ilçesi
+SAKA | Ötücü kuş | Sucu
+İSPİNOZ | Ötücü kuş | Şakrak kuş
+BÜLBÜL | Gülün âşığı kuş | Hoş öten kuş
+KIRLANGIÇ | Baharın müjdecisi kuş | Çatal kuyruklu göçmen kuş
+TURNA | Türkülere konu olan göçmen kuş | Uzun bacaklı kuş
+FLAMİNGO | Pembe tüylü kuş | Tek ayak üstünde duran
+PELİKAN | Gagası keseli su kuşu | Büyük gagalı kuş
+KUĞU | Beyaz zarif su kuşu | Bale eserinin kuşu
+TAVUS | Kuyruk açan süslü kuş | ... kuşu
+DEVEKUŞU | En büyük kuş | Başını kuma gömdüğü sanılan
+KEKLİK | Seken kuş | Dağ kuşu
+BILDIRCIN | Küçük av kuşu | Yumurtası küçük kuş
+SÜLÜN | Renkli av kuşu | Uzun kuyruklu av kuşu
+TİMSAH | Nil'in sürüngeni | Gözyaşı ünlü sürüngen
+KERTENKELE | Kuyruğunu bırakıp kaçan sürüngen | Küçük sürüngen
+BUKALEMUN | Renk değiştiren sürüngen | Dönek
+ENGEREK | Zehirli yılan | Kara yılan
+ÇEKİRGE | Zıplayan böcek | Sıçrayan böcek
+ATEŞBÖCEĞİ | Işık saçan böcek | Gece parlayan böcek
+UĞURBÖCEĞİ | Kırmızı benekli böcek | Hanım böceği
+SİVRİSİNEK | Kan emen böcek | Vızıldayan sinek
+AKREP | Kuyruğu zehirli hayvan | Saatin kısa kolu
+KENE | Kan emen parazit | Kırım Kongo'yu taşıyan
+PİRE | Zıplayan parazit | Deveyi ... yapmak
+TIRTIL | Kelebek larvası | İpekböceği kurdu
+İSTAKOZ | Kıskaçlı değerli kabuklu | Pahalı deniz ürünü
+KARİDES | Kabuklu deniz ürünü | Güveci yapılan deniz ürünü
+MİDYE | Dolması yapılan kabuklu | Siyah kabuklu deniz canlısı
+İSTİRİDYE | İnci yapan kabuklu | Kabuklu deniz canlısı
+DENİZYILDIZI | Beş kollu deniz canlısı | Yıldız biçimli
+DENİZANASI | Yakan deniz canlısı | Jelatinimsi deniz canlısı
+LÜFER | Boğaz'ın ünlü balığı | Çinekop büyüyünce olur
+İSTAVRİT | Ucuz ve lezzetli küçük balık | Karagöz değil
+KALKAN | Yassı değerli balık | Siper
+MEZGİT | Kızartması yapılan balık | Beyaz etli balık
+TORİK | Palamudun büyüğü | Boğaz balığı
+KEFAL | Göllerde de yaşayan balık | Van'daki inci ...
+SAZAN | Tatlısu balığı | Göl balığı
+YAYIN | Bıyıklı tatlısu balığı | Yayımlama
+TON | Büyük deniz balığı | Ağırlık birimi
+ORKİNOS | Ton balığı | Mavi yüzgeçli ton
+MANOLYA | Büyük beyaz çiçekli ağaç | Kokulu çiçek
+LEYLAK | Mor salkım çiçekli çalı | Bahar çiçeği
+YASEMİN | Beyaz kokulu çiçek | Kokulu sarmaşık çiçeği
+ZAMBAK | Beyaz soğanlı çiçek | Masumiyet çiçeği
+KASIMPATI | Sonbahar çiçeği | Krizantem
+HERCAİ | Kır menekşesi | Hercai menekşe
+SARDUNYA | Pencere önü çiçeği | Saksı çiçeği
+BEGONVİL | Ege'nin mor sarmaşığı | Duvarlara tırmanan çiçek
+KAKTÜS | Dikenli çöl bitkisi | Az su isteyen bitki
+SARMAŞIK | Duvara tırmanan bitki | Akasma
+ISIRGAN | Yakan ot | Çorbası yapılan ot
+EĞRELTİ | Gölgede yetişen bitki | Eğrelti otu
+YOSUN | Islak yerlerde biten bitki | Deniz ...
+LAVANTA | Mor kokulu bitki | Kokusu güveyi kaçıran
+KEKİK | Kokulu dağ otu | Baharat otu
+ADAÇAYI | Çayı yapılan ot | Şifalı bitki
+IHLAMUR | Kış çayı yapılan ağaç | Kış çayı
+OKALİPTÜS | Koalanın ağacı | Bataklık kurutan ağaç
+KESTANE | Kebabı yapılan yemiş | Bursa'nın şekerlemesi
+ARDIÇ | İğne yapraklı bir ağaç | Cin içkisine tat veren
+KAYIN | Kerestesi değerli ağaç | Eşin kardeşi
+GÜRGEN | Sert odunlu ağaç | Kayına benzer ağaç
+LADİN | Noel ağacı olarak kullanılan | İğne yapraklı ağaç
+AKASYA | Sarı çiçekli ağaç | Salkım çiçekli ağaç
+PALMİYE | Tropik ağaç | Hurma ağacı
+HURMA | Palmiye meyvesi | Çöl meyvesi
+ŞEKERKAMIŞI | Şekeri çıkarılan bitki | Tatlı kamış
+PAMUK | Beyaz lifli bitki | Çukurova'nın beyaz altını
+TÜTÜN | Sigara yaprağı | Kuru yaprak
+GREYFURT | Acımsı narenciye | Altıntop
+KİVİ | Tüylü yeşil meyve | Yeni Zelanda kuşu
+ANANAS | Taçlı tropik meyve | Sarı tropik meyve
+AVOKADO | Yeşil tereyağı meyvesi | Guakamolenin meyvesi
+MUŞMULA | Kışın yenen kahverengi meyve | Döngel
+KIZILCIK | Ekşi kırmızı meyve | Şerbeti yapılan meyve
+BÖĞÜRTLEN | Dikenli çalı meyvesi | Siyah orman meyvesi
+AHUDUDU | Frambuaz | Kırmızı orman meyvesi
+ZERDALİ | Yabani kayısı | Küçük kayısı
+TURP | Kök sebze | ... gibi
+PANCAR | Şeker ... | Kırmızı kök sebze
+KEREVİZ | Kökü yenen sebze | Kök sebze
+ENGİNAR | Zeytinyağlısı yapılan sebze | Ege'nin sebzesi
+BAMYA | Çorbası yapılan sebze | Yapışkan sebze
+BROKOLİ | Yeşil karnabahar | Yeşil sebze
+ROKA | Acı salata yeşili | Salata yeşili
+TERE | Salata yeşili | Su teresi
+DEREOTU | Kokulu yeşillik | Cacık yeşili
+REYHAN | Fesleğen | Kokulu ot
+@zorluk 3
+ALAGEYİK | Benekli geyik | Antalya'da korunan geyik
+YABAN | Issız yer | Yabani
+TOY | Büyük bir step kuşu | Düğün şenliği
+ÇALIKUŞU | Ötücü kuş | Reşat Nuri'nin romanı
+SAKSAĞAN | Uzun kuyruklu karga | Alakarga
+İBİBİK | Tepeli kuş | Hüthüt
+HÜTHÜT | İbibik | Tepeli kuş
+EBABİL | Kırlangıç | Masalsı kuş
+ANKA | Efsanevi kuş | Zümrüdüanka
+HÜMA | Efsanevi devlet kuşu | Cennet kuşu
+SIĞIRCIK | Sürüler halinde uçan kuş | Ötücü kuş
+TAHTAKURUSU | Yatak böceği | Kan emen böcek
+GÜVE | Yünlüleri yiyen böcek | Elbise kurdu
+ÇIYAN | Kırkayak | Çok bacaklı
+ÇAKIR | Mavi gözlü | Doğan türü
+ZARGANA | Uzun gagalı balık | Sivri burunlu balık
+İSKORPİT | Zehirli dikenli balık | Çorbası yapılan balık
+BARBUNYA | Fasulye türü | Kırmızı balık
+FANGRİ | Değerli bir mercan balığı | Mercangil balık
+SİNARİT | Değerli bir deniz balığı | Mercangil
+DÜLGER | Bir balık | Marangoz
+ÇİNEKOP | Lüferin küçüğü | Küçük lüfer
+KOLYOZ | Uskumruya benzer balık | Ege balığı
+USKUMRU | Çizgili deniz balığı | Balık ekmek balığı
+ÇAPARİ | Çok iğneli olta | Olta takımı

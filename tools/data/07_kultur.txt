@@ -1,0 +1,336 @@
+# Edebiyat, tarih, sanat, müzik, sinema, spor
+@kategori Edebiyat
+@zorluk 1
+NASREDDİN | Göle maya çalan hoca | Akşehir'de türbesi bulunan mizah ustası
+KELOĞLAN | Masalların kel kahramanı | Anadolu masallarının şanslı genci
+KARAGÖZ | Hacivat'ın ortağı | Gölge oyunu kahramanı
+HACİVAT | Karagöz'ün ortağı | Gölge oyununun bilgiç kahramanı
+DEDEKORKUT | Oğuz Türklerinin destan kitabı | Dede ... Hikâyeleri
+YUNUS | Tasavvuf şairi ... Emre | Risaletü'n-Nushiyye'nin şairi
+MEVLANA | Mesnevi'nin yazarı | Konya'da türbesi olan büyük mutasavvıf
+ROMAN | Uzun anlatı türü | Çok sayfalı edebî eser
+DESTAN | Kahramanlık anlatısı | Oğuz Kağan ...
+ŞAİR | Şiir yazan kişi | Ozan
+OZAN | Halk şairi | Saz şairi
+YAZAR | Eser kaleme alan | Muharrir
+MANİ | Dört dizelik halk şiiri | Mani okumak
+TÜRKÜ | Halk şarkısı | Bağlamayla söylenen
+NİNNİ | Bebeklere söylenen ezgi | Dandini dandini
+BİLMECE | Çözülen soru | Bil bakalım ...
+ATASÖZÜ | Atalarımızın öğüt veren sözü | Damlaya damlaya göl olur
+DİZE | Şiirde bir satır | Mısra
+MISRA | Dize | Şiir satırı
+KAFİYE | Uyak | Dize sonlarındaki ses benzerliği
+UYAK | Kafiye | Dize sonu ses benzerliği
+@zorluk 2
+ÇALIKUŞU | Reşat Nuri Güntekin'in romanı | Feride'nin romanı
+SİNEKLİBAKKAL | Halide Edib'in romanı | Rabia'nın romanı
+İNCEMEMED | Yaşar Kemal'in romanı | Çukurova eşkıyasının romanı
+KÜÇÜKAĞA | Tarık Buğra'nın romanı | Kurtuluş Savaşı romanı
+YABAN | Yakup Kadri'nin romanı | Ahmet Celal'in romanı
+KİRALIKKONAK | Yakup Kadri'nin romanı | Konak romanı
+SAFAHAT | Mehmet Akif'in şiir kitabı | İstiklal Marşı şairinin eseri
+ÇANKAYA | Falih Rıfkı Atay'ın anı kitabı | Ankara'nın ilçesi
+NUTUK | Atatürk'ün büyük söylevi | Söylev
+GÜNTEKİN | Çalıkuşu yazarının soyadı | Reşat Nuri ...
+ORHAN | Pamuk ya da Veli'nin adı | Kemal ...
+NAZIM | Hikmet'in adı | Memleketimden İnsan Manzaraları şairi
+ATTİLA | Şair İlhan'ın adı | Hun hükümdarı
+CAHİT | Sıtkı Tarancı'nın adı | Otuz Beş Yaş şairi
+FUZULİ | Leyla ile Mecnun şairi | Divan şairi
+BAKİ | Sultanü'ş-şuara | Kanuni döneminin şairi
+NEDİM | Lale Devri şairi | Şarkı türünün ustası
+NEFİ | Hicivleriyle ünlü divan şairi | Kaside ustası
+ŞİNASİ | Şair Evlenmesi'nin yazarı | İlk Türk tiyatro yazarı
+NAMIK | Vatan Şairi Kemal'in adı | Vatan yahut Silistre yazarı
+ZİYA | Gökalp'in adı | Türkçülüğün Esasları yazarı
+ÖMER | Seyfettin'in adı | Kaşağı yazarı
+SAİT | Faik Abasıyanık'ın adı | Semaver yazarı
+SAİTFAİK | Semaver'in yazarı | Burgazada'nın yazarı
+SABAHATTİN | Ali'nin adı | Kürk Mantolu Madonna yazarı
+AZİZ | Nesin'in adı | Mizah ustası yazar
+NESİN | Mizahçı Aziz'in soyadı | Zübük'ün yazarı
+KEMAL | Vatan Şairi Namık ... | İnce Memed'in yazarı Yaşar ...
+ORHANVELİ | Garip akımının şairi | İstanbul'u Dinliyorum şairi
+ÇAĞDAŞ | Muasır | Günümüze ait
+AŞIKVEYSEL | Kara Toprak'ın ozanı | Sivaslı kör ozan
+KÖROĞLU | Bolu Beyi'ne kafa tutan kahraman | Halk kahramanı
+KARACAOĞLAN | Aşk şiirleriyle ünlü halk ozanı | 17. yüzyıl âşığı
+PİRSULTAN | Abdal mahlaslı ozan | Sivaslı halk ozanı
+DİVAN | Şairin şiirlerinin toplandığı kitap | Sedir
+GAZEL | Divan şiirinde aşk şiiri | Divan nazım biçimi
+KASİDE | Övgü şiiri | Divan nazım biçimi
+MESNEVİ | Mevlana'nın eseri | Her beyti kendi içinde kafiyeli nazım biçimi
+RUBAİ | Dört dizelik şiir | Hayyam'ın türü
+KOŞMA | Halk şiiri nazım biçimi | Aşık edebiyatı türü
+MASAL | Bir varmış bir yokmuş | Hayal ürünü anlatı
+FABL | Hayvanların konuştuğu öykü | La Fontaine'in türü
+DENEME | Düşünce yazısı | Montaigne'in türü
+ANI | Hatıra | Yaşanmış olayların yazısı
+GEZİ | Seyahat yazısı | Seyahatname türü
+TİYATRO | Sahne sanatı | Tiyatro oyunu
+ROMANCI | Roman yazarı | Romancı
+HAMLET | Shakespeare'in Danimarka prensi | Olmak ya da olmamak
+OTELLO | Shakespeare'in kıskanç kahramanı | Desdemona'nın kocası
+FAUST | Goethe'nin eseri | Şeytanla anlaşan bilgin
+DONKİŞOT | Cervantes'in şövalyesi | Yel değirmenleriyle savaşan
+TOLSTOY | Savaş ve Barış'ın yazarı | Anna Karenina'nın yazarı
+DOSTOYEVSKİ | Suç ve Ceza'nın yazarı | Karamazov Kardeşler yazarı
+ÇEHOV | Martı'nın yazarı | Rus öykücü
+KAFKA | Dönüşüm'ün yazarı | Gregor Samsa'nın yaratıcısı
+HUGO | Sefiller'in yazarı | Victor ...
+@zorluk 3
+TANPINAR | Saatleri Ayarlama Enstitüsü yazarı | Huzur'un yazarı
+HUZUR | Tanpınar'ın romanı | Rahat, sükûn
+AYLAK | Yusuf Atılgan'ın ... Adam'ı | İşsiz güçsüz
+ANAYURT | Yusuf Atılgan'ın ... Oteli | Vatan
+MAİ | Halit Ziya'nın '... ve Siyah' romanı | Mavi
+EYLÜL | Mehmet Rauf'un romanı | Yılın dokuzuncu ayı
+ARABA | Recaizade'nin "... Sevdası" | Otomobil
+İNTİBAH | Namık Kemal'in romanı | Uyanış
+CEZMİ | Namık Kemal'in tarihî romanı | Namık Kemal romanı
+VATAN | Namık Kemal'in "... yahut Silistre" | Yurt
+@kategori Tarih
+@zorluk 1
+ATATÜRK | Türkiye Cumhuriyeti'nin kurucusu | Ulu Önder
+İNÖNÜ | İkinci Cumhurbaşkanı İsmet'in soyadı | Milli Şef
+OSMANLI | Altı yüz yıllık imparatorluk | Söğüt'te kurulan devlet
+SELÇUKLU | Anadolu'nun kapılarını açan Türk devleti | Malazgirt'i kazanan devlet
+FATİH | İstanbul'u fetheden padişah | II. Mehmet
+KANUNİ | Muhteşem Süleyman | En uzun süre tahtta kalan padişah
+YAVUZ | Sultan Selim'in lakabı | Halifeliği getiren padişah
+CUMHURİYET | 29 Ekim 1923'te ilan edilen yönetim | Halkın kendini yönettiği rejim
+MECLİS | TBMM | Millet ...
+SAKARYA | Melhame-i Kübra | Büyük meydan muharebesi
+MALAZGİRT | 1071 zaferi | Anadolu'nun kapılarını açan savaş
+FETİH | İstanbul'un alınışı | 1453
+KURTULUŞ | Milli mücadelenin adı | ... Savaşı
+ZAFER | Utku | 30 Ağustos ... Bayramı
+@zorluk 2
+ORHAN | Osman Gazi'nin oğlu padişah | Bursa'yı fetheden padişah
+OSMAN | Ertuğrul Gazi'nin oğlu | Söğüt'te devleti kuran bey
+ERTUĞRUL | Osman Gazi'nin babası | Kayı Boyu'nun beyi
+ALPARSLAN | Malazgirt'in galibi | Selçuklu sultanı
+TUĞRUL | Büyük Selçuklu'nun kurucusu | Tuğrul Bey
+BAYEZİT | Yıldırım lakaplı padişah | Ankara Savaşı'nı kaybeden padişah
+MURAT | Kosova'da şehit düşen padişah | I. ...
+TİMUR | Ankara Savaşı'nın galibi | Aksak ...
+BARBAROS | Ünlü Osmanlı denizcisi | Hayreddin Paşa
+PİRİREİS | Ünlü dünya haritasının çizeri | Kitab-ı Bahriye yazarı
+MİMARSİNAN | Selimiye'nin mimarı | Osmanlı'nın baş mimarı
+EVLİYA | Seyahatname yazarı Çelebi'nin adı | Ünlü gezgin
+HEZARFEN | Galata'dan uçan Ahmet Çelebi | Uçan Türk
+KAYI | Osmanlı'yı kuran boy | Oğuz boylarından
+OĞUZ | Türk boylarının atası | ... Kağan
+GÖKTÜRK | Orhun Yazıtları'nı diken devlet | İlk Türk adını taşıyan devlet
+UYGUR | Yerleşik hayata geçen Türk devleti | Bir Türk boyu
+HUN | Mete Han'ın devleti | Asya ... Devleti
+METE | Asya Hun hükümdarı | Onlu sistemi kuran hükümdar
+BİLGE | Kağan unvanı olan Göktürk hükümdarı | Bilgin
+KÜLTİGİN | Orhun Yazıtları'nda adı geçen kahraman | Bilge Kağan'ın kardeşi
+TONYUKUK | Göktürk veziri | Orhun Yazıtları'ndan birinin sahibi
+ORHUN | Göktürk yazıtlarının bulunduğu vadi | ... Abideleri
+LALE | Devrine adını veren çiçek | ... Devri
+TANZİMAT | 1839 fermanı | Gülhane Hatt-ı Hümayunu
+MEŞRUTİYET | Anayasal monarşi | 1876 ve 1908'de ilan edilen
+SAKARYA | Gazilik unvanının alındığı savaş | 1921 meydan muharebesi
+DUMLUPINAR | Başkomutan Meydan Muharebesi'nin yeri | 30 Ağustos'un yeri
+ANZAK | Çanakkale'deki Avustralya-Yeni Zelanda kolordusu | Gelibolu'da savaşan birlik
+SEYİT | Mermiyi sırtlayan onbaşı | Koca ...
+HALİFE | Peygamberin vekili | Halifelik
+VEZİR | Padişahın yardımcısı | Sadrazam
+SADRAZAM | Veziriazam | Başvezir
+YENİÇERİ | Osmanlı piyade askeri | Ocak askeri
+SİPAHİ | Atlı Osmanlı askeri | Tımarlı ...
+TIMAR | Osmanlı'da dirlik | Dirlik
+BEYLİK | Anadolu'daki küçük Türk devleti | Bey'in toprağı
+AHİLİK | Esnaf teşkilatı | Ahi Evran'ın örgütü
+HİTİT | Hattuşa'yı kuran uygarlık | Anadolu'nun ilk büyük uygarlığı
+FRİG | Gordion'u başkent yapan uygarlık | Midas'ın uygarlığı
+LİDYA | Parayı icat eden uygarlık | Sardes başkentli krallık
+URARTU | Van'daki uygarlık | Tuşpa başkentli krallık
+İYON | Ege kıyısındaki antik uygarlık | Efes'i kuranlar
+SÜMER | Yazıyı icat eden uygarlık | Mezopotamya uygarlığı
+FENİKE | Alfabeyi geliştiren uygarlık | Akdeniz tüccarları
+PERS | İran'ın eski uygarlığı | Ahameniş
+ROMA | Sezar'ın imparatorluğu | İtalya'nın başkenti
+BİZANS | Doğu Roma | Konstantinopolis'in imparatorluğu
+@kategori Müzik ve Sanat
+@zorluk 1
+BAĞLAMA | Türk halk müziğinin telli sazı | Saz
+SAZ | Bağlama | Telli çalgı
+DAVUL | Zurnayla çalınan | Ramazan'da sahura kaldıran
+ZURNA | Davulun eşi | Üflemeli çalgı
+KEMAN | Yaylı çalgı | Vivaldi'nin çalgısı
+PİYANO | Tuşlu çalgı | Kuyruklu ...
+GİTAR | Telli çalgı | Elektro ...
+FLÜT | Üflemeli çalgı | Yan ...
+NEY | Mevlevi çalgısı | Kamıştan üflemeli çalgı
+UD | Armut biçimli telli çalgı | Mızrapla çalınan
+KANUN | Telli çalgı | Yasa
+DEF | Zilli vurmalı çalgı | Tef
+TEF | Zilli çalgı | Def
+ZİL | Vurmalı çalgı | Kapı ...
+KAVAL | Çoban çalgısı | Üflemeli çalgı
+NOTA | Müziğin yazısı | Do, re, mi...
+DO | İlk nota | Gamın ilk sesi
+RE | İkinci nota | Do'dan sonraki nota
+Mİ | Üçüncü nota | Re'den sonraki nota
+FA | Dördüncü nota | Mi'den sonraki nota
+SOL | Beşinci nota | Sağ karşıtı
+LA | Altıncı nota | Sol'den sonraki nota
+Sİ | Yedinci nota | La'dan sonraki nota
+ŞARKI | Bestelenmiş söz | Türkü
+KORO | Toplu şarkı söyleyenler | Koro şefi
+ORKESTRA | Çalgıcılar topluluğu | Senfoni ...
+RESİM | Tablo | Tuval üstüne yapılan sanat
+TABLO | Çerçeveli resim | Görünüm
+HEYKEL | Yontu | Mermer ...
+YONTU | Heykel | Yontulmuş
+EBRU | Su üstüne boyayla yapılan sanat | Kâğıt süsleme sanatı
+HAT | Güzel yazı sanatı | Çizgi
+ÇİNİ | Kütahya ve İznik'in sanatı | Sırlı seramik
+@zorluk 2
+TAMBUR | Uzun saplı telli çalgı | Türk müziği çalgısı
+KABAK | Kemane türü | Mücveri yapılan sebze
+KEMENÇE | Karadeniz'in yaylı çalgısı | Horonun çalgısı
+TULUM | Karadeniz'in gayda benzeri çalgısı | Peynir türü
+ARP | Telli büyük çalgı | Harp
+OBUA | Çift kamışlı üflemeli | Tahta nefesli
+TROMPET | Pistonlu üflemeli | Boru
+SAKSAFON | Caz çalgısı | Saksafon
+AKORDEON | Körüklü çalgı | Akordeon
+BATERİ | Davul seti | Bateri
+MAKAM | Türk müziğinde ezgi düzeni | Rast, hicaz...
+USUL | Ritim kalıbı | Yöntem
+RAST | Bir makam | Türk müziği makamı
+HİCAZ | Bir makam | Arabistan'ın bölgesi
+NİHAVENT | Bir makam | Türk müziği makamı
+UŞŞAK | Bir makam | Türk müziği makamı
+SEGAH | Bir makam | Türk müziği makamı
+FASIL | Türk müziği konseri | Meyhane müziği
+SEMA | Mevlevi dönüşü | Gök
+ZEYBEK | Ege'nin efe dansı | Efe oyunu
+HORON | Karadeniz'in dansı | Kemençeyle oynanan
+HALAY | El ele oynanan | Doğu'nun dansı
+BAR | Erzurum'un halk dansı | İçki içilen yer
+TANGO | Arjantin dansı | Çiftlerin dansı
+VALS | Üç zamanlı dans | Viyana dansı
+BALE | Klasik dans | Kuğu Gölü
+OPERA | Şarkılı tiyatro | Opera binası
+SENFONİ | Orkestra eseri | Beethoven'ın dokuzuncusu
+BESTE | Müzik eseri | Kompozisyon
+BESTECİ | Müzik yazan | Kompozitör
+SOLİST | Tek başına söyleyen | Şarkıcı
+TENOR | Yüksek erkek sesi | Opera sesi
+SOPRANO | En yüksek kadın sesi | Opera sesi
+BAS | En kalın erkek sesi | Gitarın kalını
+TUVAL | Resim bezi | Ressamın bezi
+FIRÇA | Ressamın aracı | Diş ...
+PALET | Boya karıştırılan tabla | Ressam tablası
+ŞÖVALE | Resim sehpası | Ressam sehpası
+MOZAİK | Taş parçalarından resim | Zeugma'nın sanatı
+MİNYATÜR | Küçük resim sanatı | Osmanlı resim sanatı
+TEZHİP | Altın süsleme sanatı | Kitap süsleme
+KAKMA | Malzeme işleme sanatı | Sedef ...
+SEDEF | Kabuk içindeki parlak tabaka | Kakma malzemesi
+DALİ | Sürrealist ressam | Erimiş saatlerin ressamı
+PİCASSO | Guernica'nın ressamı | Kübizmin öncüsü
+MONET | Nilüferler'in ressamı | İzlenimcilik öncüsü
+MOZART | Sihirli Flüt'ün bestecisi | Salzburglu dahi
+BACH | Barok bestecisi | Johann Sebastian ...
+DEDE | Efendi lakaplı besteci İsmail ... | Büyükbaba
+ITRİ | Tekbir'in bestecisi | Buhurizade Mustafa ...
+@kategori Sinema ve Televizyon
+@zorluk 1
+FİLM | Sinemada izlenen | Sinema eseri
+SİNEMA | Yedinci sanat | Beyazperde
+DİZİ | Bölüm bölüm yayınlanan | Televizyon ...
+OYUNCU | Aktör | Rol yapan kişi
+AKTÖR | Erkek oyuncu | Rol yapan
+AKTRİS | Kadın oyuncu | Rol yapan kadın
+ROL | Oyuncunun canlandırdığı | Görev
+SAHNE | Tiyatronun oynandığı yer | Bölüm
+SENARYO | Film metni | Senaryo yazarı
+YÖNETMEN | Filmi yöneten | Rejisör
+KAMERA | Çekim aracı | Kamera
+ÇEKİM | Film kaydı | Cazibe
+ÖDÜL | Festivalde verilen | Mükâfat
+YEŞİLÇAM | Türk sinemasının simgesi | Eski Türk filmleri
+@zorluk 2
+KEMAL | Sunal'ın adı | Şaban'ı canlandıran oyuncu Kemal ...
+ŞABAN | Kemal Sunal'ın ünlü karakteri | İnek ...
+TÜRKAN | Şoray'ın adı | Sultan lakaplı oyuncu
+ŞORAY | Sultan Türkan'ın soyadı | Türkan ...
+CÜNEYT | Arkın'ın adı | Dünyayı Kurtaran Adam'ın oyuncusu
+ARKIN | Cüneyt'in soyadı | Malkoçoğlu'nun oyuncusu
+TARIK | Akan'ın adı | Yol filmi oyuncusu Tarık ...
+FATMA | Girik'in adı | Fatma ...
+HÜLYA | Koçyiğit'in adı | Yeşilçam yıldızı Hülya ...
+MÜNİR | Özkul'un adı | Yeşilçam'ın babası
+ADİLE | Naşit'in adı | Hababam Sınıfı'nın Hafize Ana'sı
+HABABAM | Mahmut Hoca'nın sınıfı | ... Sınıfı
+TOSUN | Kemal Sunal'ın ... Paşa filmi | Genç boğa
+BEYAZPERDE | Sinema perdesi | Sinema
+ALTINPORTAKAL | Antalya'nın film ödülü | ... Film Festivali
+OSKAR | Hollywood'un ödülü | Akademi Ödülü
+CANNES | Altın Palmiye'nin festivali | Fransız Rivierası'ndaki festival kenti
+ÇİZGİ | ... film | Hat
+FRAGMAN | Film tanıtımı | Kesit
+@kategori Spor
+@zorluk 1
+FUTBOL | En sevilen top oyunu | On bir kişilik takım oyunu
+GOL | Futbolda sayı | Ağları sarsan vuruş
+KALE | Gol atılan yer | Hisar
+TOP | Futbolun yuvarlağı | Eski savaş silahı
+TAKIM | Ekip | Çatal kaşık ...
+HAKEM | Maçı yöneten | Yargıç
+MAÇ | Karşılaşma | Müsabaka
+KUPA | Şampiyona verilen | Kâse
+VOLEYBOL | Fileli top oyunu | Altı kişilik oyun
+BASKETBOL | Potalı oyun | Beş kişilik takım oyunu
+POTA | Basketbolda çember | Çember
+FİLE | Voleybol ağı | Ağ
+TENİS | Raketli oyun | Wimbledon'ın sporu
+RAKET | Tenis aracı | Masa tenisinde de kullanılır
+GÜREŞ | Ata sporumuz | Kırkpınar'ın sporu
+YÜZME | Suda yapılan spor | Havuz sporu
+KOŞU | Atletizm dalı | Maraton
+SATRANÇ | Şah mat oyunu | Altmış dört kareli oyun
+ŞAH | Satrançta korunan taş | Hükümdar
+MAT | Satrançta bitiş | Parlak olmayan
+TAVLA | Zarla oynanan | Pul oyunu
+ZAR | Altı yüzlü küp | Tavla zarı
+OKEY | Taşla oynanan masa oyunu | Kahvehane oyunu
+@zorluk 2
+KIRKPINAR | Yağlı güreşin yeri | Edirne'deki güreş
+PEHLİVAN | Yağlı güreşçi | Başpehlivan
+CİRİT | Atlı mızrak oyunu | Ata sporu
+OKÇULUK | Ok atma sporu | Ata sporu
+ESKRİM | Kılıç sporu | Flöre, epe, kılıç
+JUDO | Japon dövüş sporu | Kuşaklı dövüş
+KARATE | Japon dövüş sanatı | Siyah kuşak
+TEKVANDO | Kore dövüş sporu | Ayak tekmeli dövüş
+BOKS | Yumruk sporu | Ring sporu
+RİNG | Boks alanı | Halka
+HALTER | Ağırlık kaldırma | Naim Süleymanoğlu'nun sporu
+KAYAK | Kar sporu | Uludağ sporu
+SÖRF | Dalga sporu | Rüzgâr ...
+GOLF | Delikli çim oyunu | Sopalı top oyunu
+POLO | Atlı sopa oyunu | Su ...
+RAGBİ | Oval toplu oyun | Amerikan futbolu benzeri
+HENTBOL | Elle oynanan kale oyunu | Yedi kişilik takım oyunu
+MARATON | Kırk iki kilometrelik koşu | Uzun koşu
+OLİMPİYAT | Dört yılda bir yapılan oyunlar | Olimpik oyunlar
+MADALYA | Dereceye giren sporcuya verilen | Altın, gümüş, bronz
+REKOR | En iyi derece | Dünya ...
+ŞAMPİYON | Birinci olan | Galip
+FORVET | Hücum oyuncusu | Golcü
+DEFANS | Savunma | Bek
+KALECİ | Kaleyi koruyan oyuncu | File bekçisi
+ANTRENÖR | Çalıştırıcı | Koç
+PENALTI | On bir adımdan atış | Ceza vuruşu
+KORNER | Köşe vuruşu | Köşe
+OFSAYT | Topsuz oyuncunun yasak pozisyonu | Bayrak kalkar
+DERBİ | Ezeli rakiplerin maçı | Büyük maç
+STADYUM | Maç yapılan yer | Arena

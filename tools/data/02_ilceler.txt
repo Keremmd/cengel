@@ -1,0 +1,147 @@
+# Türkiye'nin ilçeleri (çengel bulmacaların vazgeçilmezi)
+@kategori Türkiye'nin İlçeleri
+@zorluk 1
+@liste Antalya ilçesi: ALANYA, MANAVGAT, KEMER, KAŞ, SERİK, KUMLUCA, FİNİKE, DEMRE, GAZİPAŞA, KONYAALTI, KEPEZ
+@liste Muğla ilçesi: BODRUM, MARMARİS, FETHİYE, DATÇA, MİLAS, KÖYCEĞİZ, DALAMAN, ORTACA
+@liste İzmir ilçesi: ÇEŞME, URLA, FOÇA, DİKİLİ, ÖDEMİŞ, TİRE, BORNOVA, BUCA, KARŞIYAKA, SELÇUK, MENEMEN, KONAK
+@liste Aydın ilçesi: KUŞADASI, DİDİM, SÖKE, NAZİLLİ, ÇİNE
+@liste Balıkesir ilçesi: AYVALIK, EDREMİT, BANDIRMA, GÖNEN, BURHANİYE, ERDEK, SUSURLUK
+@liste Çanakkale ilçesi: GELİBOLU, BİGA, ÇAN, EZİNE, LAPSEKİ, ECEABAT, AYVACIK
+@liste Bursa ilçesi: İNEGÖL, GEMLİK, MUDANYA, İZNİK, ORHANGAZİ, NİLÜFER, OSMANGAZİ
+@liste İstanbul ilçesi: KADIKÖY, BEŞİKTAŞ, ÜSKÜDAR, BEYOĞLU, FATİH, ŞİŞLİ, SARIYER, BAKIRKÖY, BEYKOZ, ŞİLE, KARTAL, PENDİK, TUZLA, MALTEPE, ADALAR, SİLİVRİ, ÇATALCA, AVCILAR
+@liste Ankara ilçesi: ÇANKAYA, KEÇİÖREN, MAMAK, SİNCAN, POLATLI, BEYPAZARI, GÖLBAŞI, ÇUBUK
+@liste Konya ilçesi: AKŞEHİR, BEYŞEHİR, MERAM, SELÇUKLU, KARATAY, ILGIN, KULU
+@liste Hatay ilçesi: İSKENDERUN, ANTAKYA, DÖRTYOL, SAMANDAĞ, REYHANLI
+@liste Mersin ilçesi: TARSUS, SİLİFKE, ANAMUR, ERDEMLİ, MUT
+@liste Adana ilçesi: CEYHAN, KOZAN, POZANTI, KARATAŞ
+@liste Trabzon ilçesi: AKÇAABAT, OF, SÜRMENE, MAÇKA, ARAKLI, YOMRA
+@liste Rize ilçesi: ÇAYELİ, ARDEŞEN, PAZAR, FINDIKLI
+@liste Artvin ilçesi: HOPA, ARHAVİ, BORÇKA, YUSUFELİ
+@liste Samsun ilçesi: BAFRA, ÇARŞAMBA, TERME, HAVZA, ATAKUM
+@liste Ordu ilçesi: ÜNYE, FATSA, PERŞEMBE
+@liste Giresun ilçesi: BULANCAK, TİREBOLU, GÖRELE, ESPİYE
+@liste Sinop ilçesi: BOYABAT, GERZE, AYANCIK
+@liste Kastamonu ilçesi: TOSYA, İNEBOLU, CİDE, ABANA
+@liste Zonguldak ilçesi: EREĞLİ, DEVREK, ÇAYCUMA, ALAPLI
+@liste Bartın ilçesi: AMASRA, ULUS
+@liste Karabük ilçesi: SAFRANBOLU, YENİCE
+@liste Bolu ilçesi: MUDURNU, GEREDE, GÖYNÜK, MENGEN
+@liste Düzce ilçesi: AKÇAKOCA, KAYNAŞLI
+@liste Sakarya ilçesi: ADAPAZARI, HENDEK, AKYAZI, GEYVE, KARASU, SAPANCA
+@liste Kocaeli ilçesi: GEBZE, İZMİT, GÖLCÜK, KÖRFEZ, DARICA, KANDIRA
+@liste Yalova ilçesi: ÇINARCIK, ARMUTLU, TERMAL
+@liste Edirne ilçesi: KEŞAN, UZUNKÖPRÜ, İPSALA, ENEZ
+@liste Kırklareli ilçesi: LÜLEBURGAZ, BABAESKİ, VİZE
+@liste Tekirdağ ilçesi: ÇORLU, ÇERKEZKÖY, MALKARA, ŞARKÖY
+@liste Eskişehir ilçesi: SİVRİHİSAR, ODUNPAZARI, TEPEBAŞI
+@liste Bilecik ilçesi: BOZÜYÜK, SÖĞÜT, OSMANELİ
+@liste Kütahya ilçesi: TAVŞANLI, SİMAV, GEDİZ
+@liste Afyonkarahisar ilçesi: SANDIKLI, DİNAR, BOLVADİN, EMİRDAĞ
+@liste Manisa ilçesi: AKHİSAR, SALİHLİ, TURGUTLU, ALAŞEHİR, SOMA, KULA
+@liste Denizli ilçesi: PAMUKKALE, ÇİVRİL, TAVAS, BULDAN
+@liste Isparta ilçesi: EĞİRDİR, YALVAÇ
+@liste Kayseri ilçesi: TALAS, DEVELİ, MELİKGAZİ, KOCASİNAN
+@liste Nevşehir ilçesi: ÜRGÜP, AVANOS, DERİNKUYU, HACIBEKTAŞ
+@liste Niğde ilçesi: BOR, ULUKIŞLA
+@liste Sivas ilçesi: ŞARKIŞLA, ZARA, DİVRİĞİ, KANGAL
+@liste Tokat ilçesi: TURHAL, ERBAA, NİKSAR, ZİLE
+@liste Amasya ilçesi: MERZİFON, SULUOVA
+@liste Çorum ilçesi: SUNGURLU, OSMANCIK, İSKİLİP, ALACA
+@liste Malatya ilçesi: DARENDE, AKÇADAĞ, BATTALGAZİ
+@liste Erzurum ilçesi: OLTU, HORASAN, İSPİR, PASİNLER
+@liste Kars ilçesi: SARIKAMIŞ, KAĞIZMAN
+@liste Ağrı ilçesi: PATNOS, DOĞUBAYAZIT
+@liste Van ilçesi: ERCİŞ, GEVAŞ, TUŞBA
+@liste Bitlis ilçesi: TATVAN, AHLAT
+@liste Diyarbakır ilçesi: BİSMİL, ERGANİ, SİLVAN
+@liste Mardin ilçesi: KIZILTEPE, MİDYAT, NUSAYBİN
+@liste Batman ilçesi: HASANKEYF, KOZLUK
+@liste Şırnak ilçesi: CİZRE, SİLOPİ
+@liste Hakkari ilçesi: YÜKSEKOVA, ŞEMDİNLİ
+@liste Şanlıurfa ilçesi: SİVEREK, BİRECİK, HARRAN, HALFETİ
+@liste Gaziantep ilçesi: NİZİP, İSLAHİYE, ŞAHİNBEY
+@liste Adıyaman ilçesi: KAHTA, BESNİ
+@liste Kahramanmaraş ilçesi: ELBİSTAN, AFŞİN, GÖKSUN
+@liste Osmaniye ilçesi: KADİRLİ, DÜZİÇİ
+@zorluk 2
+@liste Antalya ilçesi: ELMALI, AKSEKİ, KORKUTELİ, AKSU, MURATPAŞA, DÖŞEMEALTI, İBRADI
+@liste Muğla ilçesi: ULA, YATAĞAN, MENTEŞE, KAVAKLIDERE
+@liste İzmir ilçesi: BERGAMA, TORBALI, SEFERİHİSAR, ALİAĞA, KİRAZ, BAYINDIR, KEMALPAŞA, KARABURUN, BEYDAĞ, MENDERES, GAZİEMİR, ÇİĞLİ, NARLIDERE, BALÇOVA, KINIK
+@liste Aydın ilçesi: GERMENCİK, İNCİRLİOVA, KARACASU, BOZDOĞAN, KOÇARLI, EFELER, KÖŞK, KUYUCAK
+@liste Balıkesir ilçesi: SINDIRGI, BİGADİÇ, MANYAS, MARMARA, DURSUNBEY, İVRİNDİ, HAVRAN, KEPSUT, BALYA, GÖMEÇ, KARESİ
+@liste Çanakkale ilçesi: YENİCE, BAYRAMİÇ, GÖKÇEADA, BOZCAADA
+@liste Bursa ilçesi: KARACABEY, YENİŞEHİR, ORHANELİ, KELES, YILDIRIM, GÜRSU, KESTEL
+@liste İstanbul ilçesi: ATAŞEHİR, ZEYTİNBURNU, BAĞCILAR, ESENLER, BEYLİKDÜZÜ, ESENYURT, KAĞITHANE, ÇEKMEKÖY, ÜMRANİYE, BAYRAMPAŞA, GÜNGÖREN, ARNAVUTKÖY, BAŞAKŞEHİR, SULTANGAZİ
+@liste Ankara ilçesi: YENİMAHALLE, ETİMESGUT, NALLIHAN, HAYMANA, ELMADAĞ, KALECİK, AYAŞ, GÜDÜL, AKYURT, BALA, EVREN, PURSAKLAR
+@liste Konya ilçesi: EREĞLİ, SEYDİŞEHİR, CİHANBEYLİ, KARAPINAR, ÇUMRA, KADINHANI, SARAYÖNÜ, HADİM, BOZKIR, YUNAK, TAŞKENT, DERBENT, HÜYÜK, AHIRLI
+@liste Hatay ilçesi: KIRIKHAN, ERZİN, ALTINÖZÜ, YAYLADAĞI, HASSA, BELEN, ARSUZ, PAYAS, KUMLU, DEFNE
+@liste Mersin ilçesi: GÜLNAR, AYDINCIK, BOZYAZI, MEZİTLİ, YENİŞEHİR, TOROSLAR, AKDENİZ
+@liste Adana ilçesi: SEYHAN, YÜREĞİR, ÇUKUROVA, SARIÇAM, İMAMOĞLU, FEKE, SAİMBEYLİ, ALADAĞ, KARAİSALI, YUMURTALIK
+@liste Trabzon ilçesi: VAKFIKEBİR, ARSİN, BEŞİKDÜZÜ, TONYA, ÇAYKARA, HAYRAT, DÜZKÖY, ORTAHİSAR
+@liste Rize ilçesi: ÇAMLIHEMŞİN, İKİZDERE, KALKANDERE, GÜNEYSU, HEMŞİN, İYİDERE
+@liste Artvin ilçesi: ŞAVŞAT, ARDANUÇ, MURGUL, KEMALPAŞA
+@liste Samsun ilçesi: VEZİRKÖPRÜ, LADİK, ALAÇAM, KAVAK, TEKKEKÖY, İLKADIM, CANİK, AYVACIK
+@liste Ordu ilçesi: GÖLKÖY, KORGAN, MESUDİYE, AYBASTI, KUMRU, ULUBEY, ÇAMAŞ, ALTINORDU, KABATAŞ
+@liste Giresun ilçesi: KEŞAP, DERELİ, ALUCRA, PİRAZİZ, GÜCE
+@liste Sinop ilçesi: TÜRKELİ, DURAĞAN, ERFELEK, DİKMEN
+@liste Kastamonu ilçesi: TAŞKÖPRÜ, DADAY, ARAÇ, AZDAVAY, BOZKURT, KÜRE, AĞLI, PINARBAŞI
+@liste Zonguldak ilçesi: GÖKÇEBEY, KİLİMLİ, KOZLU
+@liste Bartın ilçesi: KURUCAŞİLE
+@liste Karabük ilçesi: ESKİPAZAR, EFLANİ, OVACIK
+@liste Bolu ilçesi: DÖRTDİVAN, SEBEN, YENİÇAĞA
+@liste Düzce ilçesi: YIĞILCA, GÖLYAKA, CUMAYERİ, ÇİLİMLİ
+@liste Sakarya ilçesi: PAMUKOVA, KOCAALİ, KAYNARCA, FERİZLİ, TARAKLI, SERDİVAN, ARİFİYE, ERENLER
+@liste Kocaeli ilçesi: KARAMÜRSEL, DERİNCE, DİLOVASI, ÇAYIROVA, KARTEPE
+@liste Yalova ilçesi: ALTINOVA
+@liste Edirne ilçesi: HAVSA, MERİÇ, LALAPAŞA
+@liste Kırklareli ilçesi: PINARHİSAR, DEMİRKÖY, KOFÇAZ
+@liste Tekirdağ ilçesi: HAYRABOLU, SARAY, MURATLI, ERGENE, KAPAKLI
+@liste Eskişehir ilçesi: SEYİTGAZİ, ÇİFTELER, ALPU, İNÖNÜ, MAHMUDİYE, HAN
+@liste Bilecik ilçesi: PAZARYERİ, GÖLPAZARI, İNHİSAR
+@liste Kütahya ilçesi: EMET, DOMANİÇ, ALTINTAŞ, ASLANAPA, HİSARCIK, ŞAPHANE, PAZARLAR
+@liste Afyonkarahisar ilçesi: ŞUHUT, ÇAY, İSCEHİSAR, SİNANPAŞA, BAYAT, HOCALAR
+@liste Uşak ilçesi: BANAZ, EŞME, SİVASLI, KARAHALLI
+@liste Manisa ilçesi: KIRKAĞAÇ, DEMİRCİ, GÖRDES, SARIGÖL, SARUHANLI, SELENDİ, AHMETLİ
+@liste Denizli ilçesi: ACIPAYAM, SARAYKÖY, ÇAL, HONAZ, KALE, ÇARDAK, ÇAMELİ, GÜNEY, BABADAĞ
+@liste Burdur ilçesi: BUCAK, GÖLHİSAR, YEŞİLOVA, TEFENNİ, AĞLASUN
+@liste Isparta ilçesi: GELENDOST, KEÇİBORLU, SENİRKENT, SÜTÇÜLER, ULUBORLU, ATABEY
+@liste Kayseri ilçesi: BÜNYAN, YAHYALI, TOMARZA, SARIZ, İNCESU, HACILAR
+@liste Nevşehir ilçesi: GÜLŞEHİR, KOZAKLI, ACIGÖL
+@liste Niğde ilçesi: ÇİFTLİK, ALTUNHİSAR, ÇAMARDI
+@liste Aksaray ilçesi: ORTAKÖY, ESKİL, GÜLAĞAÇ, GÜZELYURT, SULTANHANI
+@liste Kırşehir ilçesi: KAMAN, MUCUR, AKPINAR, BOZTEPE
+@liste Yozgat ilçesi: SORGUN, BOĞAZLIYAN, YERKÖY, SARIKAYA, ŞEFAATLİ, ÇEKEREK, ÇANDIR
+@liste Sivas ilçesi: SUŞEHRİ, GEMEREK, YILDIZELİ, GÜRÜN, HAFİK, İMRANLI, ULAŞ, GÖLOVA
+@liste Tokat ilçesi: REŞADİYE, ALMUS, ARTOVA, SULUSARAY
+@liste Amasya ilçesi: TAŞOVA, GÖYNÜCEK, HAMAMÖZÜ
+@liste Çorum ilçesi: KARGI, MECİTÖZÜ, LAÇİN, OĞUZLAR, BOĞAZKALE, DODURGA
+@liste Çankırı ilçesi: ILGAZ, ÇERKEŞ, KURŞUNLU, ŞABANÖZÜ, ORTA, ELDİVAN, YAPRAKLI, KORGUN
+@liste Malatya ilçesi: DOĞANŞEHİR, HEKİMHAN, PÜTÜRGE, ARGUVAN, YAZIHAN, ARAPGİR, YEŞİLYURT, DOĞANYOL
+@liste Elazığ ilçesi: KARAKOÇAN, KOVANCILAR, PALU, BASKİL, SİVRİCE, MADEN, KEBAN, AĞIN, ARICAK
+@liste Erzurum ilçesi: AŞKALE, TORTUM, HINIS, TEKMAN, KARAYAZI, ŞENKAYA, NARMAN, ÇAT, OLUR, UZUNDERE, AZİZİYE, YAKUTİYE
+@liste Erzincan ilçesi: TERCAN, ÜZÜMLÜ, KEMAH, REFAHİYE, İLİÇ, ÇAYIRLI, KEMALİYE
+@liste Kars ilçesi: SELİM, DİGOR, ARPAÇAY, AKYAKA, SUSUZ
+@liste Ardahan ilçesi: GÖLE, POSOF, HANAK, ÇILDIR, DAMAL
+@liste Iğdır ilçesi: TUZLUCA, ARALIK
+@liste Ağrı ilçesi: DİYADİN, ELEŞKİRT, TAŞLIÇAY, HAMUR, TUTAK
+@liste Van ilçesi: EDREMİT, MURADİYE, ÖZALP, BAŞKALE, ÇALDIRAN, GÜRPINAR, ÇATAK, SARAY, İPEKYOLU
+@liste Bitlis ilçesi: ADİLCEVAZ, HİZAN, MUTKİ, GÜROYMAK
+@liste Muş ilçesi: BULANIK, MALAZGİRT, VARTO, HASKÖY, KORKUT
+@liste Bingöl ilçesi: GENÇ, SOLHAN, KARLIOVA, KİĞI, ADAKLI, YEDİSU
+@liste Tunceli ilçesi: PERTEK, OVACIK, HOZAT, MAZGİRT, PÜLÜMÜR, NAZIMİYE
+@liste Diyarbakır ilçesi: ÇERMİK, ÇINAR, LİCE, HANİ, HAZRO, KULP, DİCLE, EĞİL, ÇÜNGÜŞ, KOCAKÖY
+@liste Mardin ilçesi: DERİK, SAVUR, ÖMERLİ, MAZIDAĞI, DARGEÇİT, YEŞİLLİ, ARTUKLU
+@liste Batman ilçesi: SASON, BEŞİRİ, GERCÜŞ
+@liste Siirt ilçesi: KURTALAN, BAYKAN, PERVARİ, ERUH, ŞİRVAN, TİLLO
+@liste Şırnak ilçesi: İDİL, ULUDERE, GÜÇLÜKONAK
+@liste Hakkari ilçesi: ÇUKURCA, DERECİK
+@liste Şanlıurfa ilçesi: VİRANŞEHİR, SURUÇ, AKÇAKALE, BOZOVA, HİLVAN, EYYÜBİYE, HALİLİYE
+@liste Gaziantep ilçesi: NURDAĞI, ARABAN, OĞUZELİ, YAVUZELİ, KARKAMIŞ
+@liste Kilis ilçesi: ELBEYLİ, MUSABEYLİ, POLATELİ
+@liste Adıyaman ilçesi: GÖLBAŞI, GERGER, SİNCİK, ÇELİKHAN, SAMSAT, TUT
+@liste Kahramanmaraş ilçesi: PAZARCIK, TÜRKOĞLU, ANDIRIN, EKİNÖZÜ, NURHAK
+@liste Osmaniye ilçesi: BAHÇE, TOPRAKKALE, SUMBAS, HASANBEYLİ
+@liste Karaman ilçesi: ERMENEK, AYRANCI, BAŞYAYLA
+@liste Kırıkkale ilçesi: KESKİN, DELİCE, SULAKYURT, YAHŞİHAN, BAHŞILI, BALIŞEYH, ÇELEBİ
+@liste Bayburt ilçesi: AYDINTEPE, DEMİRÖZÜ
+@liste Gümüşhane ilçesi: KELKİT, ŞİRAN, TORUL, KÜRTÜN, KÖSE
