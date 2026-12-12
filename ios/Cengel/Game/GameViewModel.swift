@@ -16,6 +16,9 @@ enum LetterStyle {
 final class GameViewModel: ObservableObject {
     static let maxHints = 3
     static let maxLetters = 3
+    /// Rastgele harf ipucu: bölüm başına 1 hak, ızgaranın rastgele yerlerinde bu kadar harf açar.
+    static let maxScatter = 1
+    static let scatterCount = 4
 
     let ref: PuzzleRef
     let level: Level
@@ -34,6 +37,7 @@ final class GameViewModel: ObservableObject {
     @Published private(set) var cursor: Pos
     @Published private(set) var hintsUsed = 0
     @Published private(set) var lettersUsed = 0
+    @Published private(set) var scatterUsed = 0
     @Published private(set) var elapsed: Double = 0
     @Published private(set) var toast: Toast?
     @Published private(set) var isComplete = false
@@ -71,6 +75,7 @@ final class GameViewModel: ObservableObject {
     var currentWord: Word { words[selected] }
     var hintsLeft: Int { Self.maxHints - hintsUsed }
     var lettersLeft: Int { Self.maxLetters - lettersUsed }
+    var scatterLeft: Int { Self.maxScatter - scatterUsed }
     var solvedCount: Int { solved.count }
     var currentIsSolved: Bool { solved.contains(selected) }
 
@@ -354,6 +359,46 @@ final class GameViewModel: ObservableObject {
         persist()
     }
 
+    /// Izgaranın rastgele yerlerinde birkaç harf açar (bölüm başına 1 kez).
+    func revealRandomLetters() {
+        guard !readOnly, !isComplete, !isPaused else { return }
+        guard scatterLeft > 0 else {
+            showToast("Bu bölümde rastgele harf hakkınız kalmadı", .warning)
+            return
+        }
+        let candidates = grid.answerAt.filter { p, answer in !isLocked(p) && letters[p] != answer }.map(\.key)
+        guard !candidates.isEmpty else {
+            showToast("Açılacak harf kalmadı", .info)
+            return
+        }
+        let picks = Array(candidates.shuffled().prefix(Self.scatterCount))
+        for p in picks {
+            letters[p] = grid.answerAt[p]
+            revealed.insert(p)
+            wrongCells.remove(p)
+        }
+        wrongWord = nil
+        scatterUsed += 1
+        Feedback.shared.tap()
+
+        // Açılan harfler bazı soruları doğru biçimde tamamlamış olabilir.
+        let affected = Set(picks.flatMap { grid.wordsAt[$0] ?? [] })
+        for w in affected where !solved.contains(w) && isCorrectlyFilled(w) {
+            markSolved(w, silent: true)
+        }
+        if solved.count == words.count {
+            finish()
+        } else {
+            if solved.contains(selected), let next = firstUnsolved(after: selected) {
+                select(word: next)
+            } else if isLocked(cursor) {
+                cursor = firstEmpty(in: selected) ?? cursor
+            }
+            showToast("\(picks.count) harf açıldı", .info)
+        }
+        persist()
+    }
+
     // MARK: Bildirim
 
     func showToast(_ text: String, _ style: Toast.Style) {
@@ -404,6 +449,7 @@ final class GameViewModel: ObservableObject {
         wrongWord = nil
         hintsUsed = 0
         lettersUsed = 0
+        scatterUsed = 0
         elapsed = 0
         isPaused = false
         select(word: 0)
@@ -419,6 +465,7 @@ final class GameViewModel: ObservableObject {
         s.hinted = Array(hinted)
         s.hintsUsed = hintsUsed
         s.lettersUsed = lettersUsed
+        s.scatterUsed = scatterUsed > 0
         s.elapsed = elapsed
         s.selected = selected
         store.saveState(s, for: ref)
@@ -441,6 +488,7 @@ final class GameViewModel: ObservableObject {
         hinted = Set(s.hinted)
         hintsUsed = min(s.hintsUsed, Self.maxHints)
         lettersUsed = min(s.lettersUsed, Self.maxLetters)
+        scatterUsed = s.scatterUsed == true ? 1 : 0
         elapsed = s.elapsed
         if words.indices.contains(s.selected) { selected = s.selected }
     }

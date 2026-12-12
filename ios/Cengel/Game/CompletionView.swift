@@ -36,6 +36,7 @@ struct CompletionView: View {
                     row("Süre", formatDuration(vm.elapsed))
                     row("Kullanılan ipucu", "\(vm.hintsUsed)/\(GameViewModel.maxHints)")
                     row("Açılan harf", "\(vm.lettersUsed)/\(GameViewModel.maxLetters)")
+                    row("Rastgele harf", "\(vm.scatterUsed)/\(GameViewModel.maxScatter)")
                 }
                 .padding(.vertical, 4)
                 ThinRule()

@@ -4,9 +4,9 @@ Eski gazete ve bulmaca dergilerindeki **çengel bulmacayı** iPhone'a taşıyan,
 **çevrimdışı**, **reklamsız** ve **ücretsiz** bir SwiftUI oyunu.
 
 - Sorular ızgaranın içindeki gri hücrelerde, yön okları (→ ↓ ↳ ↴) ile; bir hücrede iki soru olabilir
-- Üstte büyük soru paneli (yön, harf sayısı, ilerleme, ipucu), altta oyun içi Türkçe klavye
+- Soru paneli (yön, harf sayısı, ilerleme, ipucu) ekranın üstünde ya da klavyenin üstünde (Ayarlar'dan seçilir), altta Q-W-X'li Türkçe Q klavye
 - Doğru cevap yeşil; **tek harf yanlışsa yalnızca o harf** işaretlenir, daha fazlasında “Yanlış cevap!”
-- Her bölümde **3 ipucu + 3 harf açma** hakkı (mağaza yok, satın alma yok)
+- Her bölümde **3 ipucu + 3 harf açma + 1 rastgele** (ızgaranın farklı yerlerinde 4 harf) hakkı (mağaza yok, satın alma yok)
 - 1000 bölüm (6 zorluk kademesi), 366 günlük bulmaca, emoji ve bayrak görselli resimli sorular (çevrimdışı)
 - Otomatik kayıt, kaldığın yerden devam, istatistikler, çözülen bulmacalar arşivi, ses/titreşim/yazı boyutu ayarları, “Nasıl Oynanır?” rehberi
 

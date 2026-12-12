@@ -6,15 +6,15 @@ struct TurkishKeyboard: View {
     @ObservedObject var vm: GameViewModel
 
     private let rows: [[Character]] = [
-        ["E", "R", "T", "Y", "U", "I", "O", "P", "Ğ", "Ü"],
+        ["Q", "W", "E", "R", "T", "Y", "U", "I", "O", "P", "Ğ", "Ü"],
         ["A", "S", "D", "F", "G", "H", "J", "K", "L", "Ş", "İ"],
-        ["Z", "C", "V", "B", "N", "M", "Ö", "Ç"],
+        ["Z", "X", "C", "V", "B", "N", "M", "Ö", "Ç"],
     ]
 
     var body: some View {
         GeometryReader { geo in
             let spacing: CGFloat = 4
-            let keyWidth = floor((geo.size.width - 8 - spacing * 10) / 11)
+            let keyWidth = floor((geo.size.width - 8 - spacing * 11) / 12)
             VStack(spacing: 5) {
                 ForEach(0..<2, id: \.self) { i in
                     HStack(spacing: spacing) {
@@ -34,7 +34,14 @@ struct TurkishKeyboard: View {
                 HStack(spacing: 6) {
                     actionKey("İpucu", count: vm.hintsLeft, icon: "lightbulb", spot: true, action: vm.useHint)
                     actionKey("Harf Aç", count: vm.lettersLeft, icon: "character.cursor.ibeam", spot: false, action: vm.revealLetter)
-                    actionKey("Temizle", count: nil, icon: "eraser", spot: false, action: vm.clearWord)
+                    actionKey("Rastgele", count: vm.scatterLeft, icon: "die.face.5", spot: false, action: vm.revealRandomLetters)
+                    Button(action: vm.clearWord) {
+                        Image(systemName: "eraser")
+                            .font(.system(size: 16, weight: .semibold))
+                            .frame(width: 46, height: 38)
+                    }
+                    .buttonStyle(CellKeyStyle(fill: Theme.ivory))
+                    .accessibilityLabel("Temizle")
                 }
                 .padding(.top, 2)
             }
@@ -61,14 +68,16 @@ struct TurkishKeyboard: View {
     private func actionKey(_ title: String, count: Int?, icon: String, spot: Bool,
                            action: @escaping () -> Void) -> some View {
         Button(action: action) {
-            HStack(spacing: 6) {
-                Image(systemName: icon).font(.system(size: 14, weight: .semibold))
-                Text(title).font(Theme.labelFixed(18, bold: true))
+            HStack(spacing: 4) {
+                Image(systemName: icon).font(.system(size: 13, weight: .semibold))
+                Text(title).font(Theme.labelFixed(16, bold: true))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.8)
                 if let count {
                     Text("\(count)")
-                        .font(Theme.labelFixed(15, bold: true))
+                        .font(Theme.labelFixed(14, bold: true))
                         .foregroundStyle(spot ? Theme.spot : Theme.paper)
-                        .frame(width: 20, height: 20)
+                        .frame(width: 18, height: 18)
                         .background(Circle().fill(spot ? Theme.onSpot : Theme.ink))
                 }
             }

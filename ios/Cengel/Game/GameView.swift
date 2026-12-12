@@ -7,6 +7,8 @@ struct GameView: View {
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.dismiss) private var dismiss
     @State private var confirmRestart = false
+    /// Soru paneli: "top" ekranın üstünde, "keyboard" klavyenin hemen üstünde
+    @AppStorage("panelPosition") private var panelPosition = "top"
 
     init(ref: PuzzleRef, level: Level, store: ProgressStore, review: Bool) {
         _vm = StateObject(wrappedValue: GameViewModel(ref: ref, level: level, store: store, readOnly: review))
@@ -19,7 +21,7 @@ struct GameView: View {
                 SectionBand(title: "ÇÖZÜM", trailing: "\(vm.words.count) soru")
                     .padding(.horizontal, 10)
                     .padding(.top, 6)
-            } else {
+            } else if panelPosition != "keyboard" {
                 QuestionPanel(vm: vm)
                     .padding(.horizontal, 10)
                     .padding(.top, 6)
@@ -28,6 +30,11 @@ struct GameView: View {
                 .padding(.top, 6)
                 .blur(radius: vm.isPaused ? 14 : 0)
             if !vm.readOnly {
+                if panelPosition == "keyboard" {
+                    QuestionPanel(vm: vm)
+                        .padding(.horizontal, 10)
+                        .padding(.bottom, 6)
+                }
                 TurkishKeyboard(vm: vm)
             }
         }
@@ -164,6 +171,10 @@ struct GameView: View {
         let args = ProcessInfo.processInfo.arguments
         guard let i = args.firstIndex(of: "-senaryo"), i + 1 < args.count, !vm.readOnly else { return }
         vm.restart()
+        if args[i + 1] == "rastgele" {
+            vm.revealRandomLetters()
+            return
+        }
         if args[i + 1] == "bitir" {
             for index in vm.words.indices where !vm.solved.contains(index) {
                 vm.tapClue(index)

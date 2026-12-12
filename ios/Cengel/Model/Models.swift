@@ -175,6 +175,8 @@ struct PuzzleState: Codable {
     var hinted: [Int] = []
     var hintsUsed: Int = 0
     var lettersUsed: Int = 0
+    /// Rastgele harf ipucu kullanıldı mı (eski kayıtlarda yok → nil)
+    var scatterUsed: Bool?
     var elapsed: Double = 0
     var selected: Int = 0
 }

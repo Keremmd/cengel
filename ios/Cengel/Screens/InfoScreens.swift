@@ -90,6 +90,7 @@ struct SettingsView: View {
     @AppStorage("hapticsOn") private var hapticsOn = true
     @AppStorage("textScale") private var textScale = 1.0
     @AppStorage("appearance") private var appearance = "system"
+    @AppStorage("panelPosition") private var panelPosition = "top"
     @State private var confirmReset = false
 
     var body: some View {
@@ -105,6 +106,17 @@ struct SettingsView: View {
                     }
                     .pickerStyle(.segmented)
                     Text("Gece baskısında kâğıt koyulaşır, mürekkep açılır; karanlıkta göz yormaz.")
+                        .font(Theme.serifItalic(13))
+                        .foregroundStyle(Theme.inkSoft)
+                        .fixedSize(horizontal: false, vertical: true)
+
+                    YellowBand(title: "SORU PANELİ")
+                    Picker("Soru paneli", selection: $panelPosition) {
+                        Text("Ekranın üstünde").tag("top")
+                        Text("Klavyenin üstünde").tag("keyboard")
+                    }
+                    .pickerStyle(.segmented)
+                    Text("Seçili sorunun yazdığı panel. Klavyenin üstünde olursa soruyu okurken gözünüz yazdığınız yere yakın kalır.")
                         .font(Theme.serifItalic(13))
                         .foregroundStyle(Theme.inkSoft)
                         .fixedSize(horizontal: false, vertical: true)
@@ -250,7 +262,7 @@ struct TutorialView: View {
         ("checkmark.seal", "Doğru mu, yanlış mı?",
          "Bir cevabı doldurduğunuzda kontrol edilir. Doğruysa kutular yeşile döner. Tek harf yanlışsa yalnızca o harf kırmızıyla işaretlenir. Daha fazla yanlış varsa cevabın tamamı işaretlenir."),
         ("lightbulb", "Yardım hakları",
-         "Her bölümde 3 ipucu ve 3 harf hakkınız var. İpucu soruyla ilgili ek bir açıklama gösterir, Harf ise seçili cevaptan bir harfi açar. Haklar her yeni bölümde yenilenir. Satın alma yoktur."),
+         "Her bölümde 3 ipucu, 3 harf ve 1 rastgele hakkınız var. İpucu soruyla ilgili ek bir açıklama gösterir, Harf Aç seçili cevaptan bir harfi açar, Rastgele ise ızgaranın farklı yerlerinde 4 harf birden açar. Haklar her yeni bölümde yenilenir. Satın alma yoktur."),
     ]
 
     var body: some View {
@@ -331,17 +343,21 @@ private struct TutorialDemo: View {
                     row([.letter("E", .normal), .letter("K", .normal), .letter("Ş", .normal), .letter("A", .wrong)])
                 }
             default:
-                HStack(spacing: 10) {
+                HStack(spacing: 8) {
                     Label("İpucu 3", systemImage: "lightbulb")
-                        .padding(.horizontal, 12).frame(height: 44)
+                        .padding(.horizontal, 10).frame(height: 44)
                         .background(Theme.spot).foregroundStyle(Theme.onSpot)
                         .overlay(Rectangle().stroke(Theme.onSpot, lineWidth: 1))
                     Label("Harf Aç 3", systemImage: "character.cursor.ibeam")
-                        .padding(.horizontal, 12).frame(height: 44)
+                        .padding(.horizontal, 10).frame(height: 44)
+                        .background(Theme.ivory)
+                        .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1))
+                    Label("Rastgele 1", systemImage: "die.face.5")
+                        .padding(.horizontal, 10).frame(height: 44)
                         .background(Theme.ivory)
                         .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1))
                 }
-                .font(Theme.labelFixed(18, bold: true))
+                .font(Theme.labelFixed(16, bold: true))
             }
         }
         .accessibilityHidden(true)
