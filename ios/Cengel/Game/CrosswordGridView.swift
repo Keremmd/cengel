@@ -12,18 +12,27 @@ struct CrosswordGridView: View {
 
     var body: some View {
         GeometryReader { geo in
-            let columns = CGFloat(vm.grid.width)
-            let fit = floor((geo.size.width - 14) / columns)
-            let base = max(fit, 38)
+            // Bulmacanın tamamı ekrana sığsın: hücre boyu hem genişlikten hem yükseklikten hesaplanır.
+            // Çok küçük ekranlarda okunurluk için alt sınır var; o zaman (ya da yakınlaştırınca) kaydırılır.
+            let inset: CGFloat = 10
+            let byWidth = (geo.size.width - inset) / CGFloat(vm.grid.width)
+            let byHeight = (geo.size.height - inset) / CGFloat(vm.grid.height)
+            let base = max(floor(min(byWidth, byHeight)), 28)
             let scale = min(max(zoom * pinch, 1), 2.4)
             let size = floor(base * scale)
+            let overflows = size * CGFloat(vm.grid.width) + inset > geo.size.width + 0.5
+                || size * CGFloat(vm.grid.height) + inset > geo.size.height + 0.5
             ScrollViewReader { proxy in
                 ScrollView([.horizontal, .vertical], showsIndicators: false) {
                     grid(cell: size)
-                        .padding(7)
-                        .frame(minWidth: geo.size.width, minHeight: geo.size.height, alignment: .top)
+                        .padding(inset / 2)
+                        .frame(minWidth: geo.size.width, minHeight: geo.size.height, alignment: .center)
                 }
+                .scrollBounceBehavior(.basedOnSize, axes: [.horizontal, .vertical])
+                .scrollDisabled(!overflows)
                 .onChange(of: vm.cursor) { _, p in
+                    // Izgara zaten tamamen görünüyorsa ekranı oynatma
+                    guard overflows else { return }
                     withAnimation(.easeOut(duration: 0.2)) { proxy.scrollTo(p.key) }
                 }
             }
@@ -150,10 +159,10 @@ private struct ClueCell: View {
                 SpotScreen(coverage: 0.3, spacing: max(3, size * 0.075))
             }
             if let emoji = word.emoji {
-                PrintedEmoji(emoji: emoji, size: size * (compact ? 0.36 : 0.62), dot: max(1.5, size * 0.042))
+                PrintedEmoji(emoji: emoji, size: size * (compact ? 0.36 : 0.62), dot: max(1.1, size * 0.042))
             } else {
                 Text(word.clue)
-                    .font(Theme.labelFixed(size * (compact ? 0.17 : 0.19) * textScale))
+                    .font(Theme.labelFixed(max(size * (compact ? 0.17 : 0.2), compact ? 6.5 : 7.5) * textScale))
                     .multilineTextAlignment(.center)
                     .lineLimit(compact ? 3 : 5)
                     .minimumScaleFactor(0.45)

@@ -15,7 +15,7 @@ struct TurkishKeyboard: View {
         GeometryReader { geo in
             let spacing: CGFloat = 4
             let keyWidth = floor((geo.size.width - 8 - spacing * 10) / 11)
-            VStack(spacing: 6) {
+            VStack(spacing: 5) {
                 ForEach(0..<2, id: \.self) { i in
                     HStack(spacing: spacing) {
                         ForEach(rows[i], id: \.self) { ch in letterKey(ch, width: keyWidth) }
@@ -26,7 +26,7 @@ struct TurkishKeyboard: View {
                     Button(action: vm.backspace) {
                         Image(systemName: "delete.left")
                             .font(.system(size: 18, weight: .semibold))
-                            .frame(width: keyWidth * 2 + spacing, height: 44)
+                            .frame(width: keyWidth * 2 + spacing, height: 42)
                     }
                     .buttonStyle(CellKeyStyle(fill: Theme.paperDeep))
                     .accessibilityLabel("Sil")
@@ -36,14 +36,14 @@ struct TurkishKeyboard: View {
                     actionKey("Harf Aç", count: vm.lettersLeft, icon: "character.cursor.ibeam", spot: false, action: vm.revealLetter)
                     actionKey("Temizle", count: nil, icon: "eraser", spot: false, action: vm.clearWord)
                 }
-                .padding(.top, 4)
+                .padding(.top, 2)
             }
             .padding(.horizontal, 4)
             .frame(width: geo.size.width)
         }
-        .frame(height: 3 * 44 + 44 + 3 * 6 + 4)
-        .padding(.top, 9)
-        .padding(.bottom, 6)
+        .frame(height: 3 * 42 + 38 + 3 * 5 + 2)
+        .padding(.top, 8)
+        .padding(.bottom, 4)
         .background(Theme.paperDeep)
         .overlay(alignment: .top) { DoubleRule() }
     }
@@ -52,7 +52,7 @@ struct TurkishKeyboard: View {
         Button { vm.type(ch) } label: {
             Text(String(ch))
                 .font(Theme.labelFixed(min(width * 0.72, 24), bold: true))
-                .frame(width: width, height: 44)
+                .frame(width: width, height: 42)
         }
         .buttonStyle(CellKeyStyle(fill: Theme.ivory))
         .accessibilityLabel(String(ch))
@@ -73,7 +73,7 @@ struct TurkishKeyboard: View {
                 }
             }
             .frame(maxWidth: .infinity)
-            .frame(height: 44)
+            .frame(height: 38)
         }
         .buttonStyle(CellKeyStyle(fill: spot ? Theme.spot : Theme.ivory, foreground: spot ? Theme.onSpot : Theme.ink))
         .disabled(count == 0)

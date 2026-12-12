@@ -8,7 +8,7 @@ struct QuestionPanel: View {
     var body: some View {
         let word = vm.currentWord
         let index = vm.selected
-        VStack(alignment: .leading, spacing: 7) {
+        VStack(alignment: .leading, spacing: 4) {
             HStack(spacing: 7) {
                 SpotTag(text: "SORU \(vm.questionNumber)/\(vm.words.count)")
                 Image(systemName: word.isHorizontal ? "arrow.right" : "arrow.down")
@@ -31,35 +31,33 @@ struct QuestionPanel: View {
             HStack(alignment: .center, spacing: 10) {
                 Button { vm.nextQuestion(-1) } label: {
                     Image(systemName: "chevron.left").font(.system(size: 15, weight: .bold))
-                        .frame(width: 30, height: 44)
+                        .frame(width: 28, height: 44)
                         .contentShape(Rectangle())
                 }
                 .accessibilityLabel("Önceki soru")
 
                 if let emoji = word.emoji {
-                    PrintedEmoji(emoji: emoji, size: 52, dot: 2.2)
-                        .frame(width: 72, height: 72)
+                    PrintedEmoji(emoji: emoji, size: 40, dot: 1.9)
+                        .frame(width: 56, height: 56)
                         .background(Theme.ivory)
                         .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1.2))
                 }
                 Text(word.clue)
-                    .font(Theme.serif(21 * textScale, .bold))
+                    .font(Theme.serif(19 * textScale, .bold))
                     .foregroundStyle(Theme.ink)
-                    .lineLimit(3)
+                    .lineLimit(2)
                     .minimumScaleFactor(0.6)
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .fixedSize(horizontal: false, vertical: true)
 
                 Button { vm.nextQuestion(1) } label: {
                     Image(systemName: "chevron.right").font(.system(size: 15, weight: .bold))
-                        .frame(width: 30, height: 44)
+                        .frame(width: 28, height: 44)
                         .contentShape(Rectangle())
                 }
                 .accessibilityLabel("Sonraki soru")
             }
             .foregroundStyle(Theme.ink)
-
-            AnswerProgress(vm: vm, index: index)
 
             if vm.hinted.contains(index) && !vm.solved.contains(index) {
                 HStack(alignment: .firstTextBaseline, spacing: 6) {
@@ -68,16 +66,18 @@ struct QuestionPanel: View {
                         .foregroundStyle(Theme.spot)
                         .accessibilityLabel("İpucu")
                     Text(word.hint)
-                        .font(Theme.serifItalic(15 * textScale))
+                        .font(Theme.serifItalic(14 * textScale))
+                        .lineLimit(2)
                         .foregroundStyle(Theme.inkSoft)
                         .fixedSize(horizontal: false, vertical: true)
                 }
                 .transition(.opacity)
             }
         }
-        .padding(.horizontal, 12)
-        .padding(.vertical, 10)
-        .frame(maxWidth: .infinity, minHeight: 112, alignment: .topLeading)
+        .padding(.horizontal, 10)
+        .padding(.top, 7)
+        .padding(.bottom, 5)
+        .frame(maxWidth: .infinity, minHeight: 84, alignment: .topLeading)
         .background(Theme.ivory)
         .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1.4))
         .overlay(alignment: .bottomTrailing) {
@@ -89,34 +89,6 @@ struct QuestionPanel: View {
         }
         .animation(.easeOut(duration: 0.2), value: vm.hinted)
         .accessibilityElement(children: .contain)
-    }
-}
-
-/// Seçili cevabın harf kutucukları.
-private struct AnswerProgress: View {
-    @ObservedObject var vm: GameViewModel
-    let index: Int
-
-    var body: some View {
-        let cells = vm.grid.wordCells[index]
-        HStack(spacing: 3) {
-            ForEach(Array(cells.enumerated()), id: \.offset) { _, p in
-                let ch = vm.letters[p].map(String.init) ?? ""
-                Text(ch)
-                    .font(vm.revealed.contains(p) ? Theme.textFixed(14, bold: true) : Theme.penFixed(17))
-                    .foregroundStyle(color(for: p))
-                    .frame(width: 22, height: 24)
-                    .background(p == vm.cursor && !vm.solved.contains(index) ? Theme.cursor : Theme.paper)
-                    .overlay(Rectangle().stroke(Theme.rule.opacity(0.8), lineWidth: 0.75))
-            }
-        }
-    }
-
-    private func color(for p: Pos) -> Color {
-        if vm.wrongCells.contains(p) { return Theme.wrongInk }
-        if vm.solvedCells.contains(p) { return Theme.solvedInk }
-        if vm.revealed.contains(p) { return Theme.reveal }
-        return Theme.pen
     }
 }
 
