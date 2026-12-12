@@ -37,7 +37,7 @@ struct QuestionPanel: View {
                 .accessibilityLabel("Önceki soru")
 
                 if let emoji = word.emoji {
-                    PrintedEmoji(emoji: emoji, size: 40, dot: 1.9)
+                    PrintedEmoji(emoji: emoji, size: 44, dot: 1.9)
                         .frame(width: 56, height: 56)
                         .background(Theme.ivory)
                         .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1.2))

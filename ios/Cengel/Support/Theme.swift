@@ -331,8 +331,8 @@ struct ClippingShape: Shape {
 
 // MARK: - Resimli sorular: gazete baskısı gibi
 
-/// Emoji görselini iki renkli (siyah + spot sarı) tram baskı olarak çizer.
-/// Emoji bir kez bit eşleme çevrilir, pikselleri örneklenir; noktalar önbellekte tutulur.
+/// Resimli soru görseli: orijinal renkler korunur (bayraklar, organlar tanınsın diye),
+/// üstüne yalnızca görselin içine düşen çok hafif bir baskı tramı eklenir.
 struct PrintedEmoji: View {
     let emoji: String
     let size: CGFloat
@@ -340,112 +340,17 @@ struct PrintedEmoji: View {
     @Environment(\.colorScheme) private var scheme
 
     var body: some View {
-        let plates = HalftonePlates.make(emoji: emoji, size: size, dot: dot, night: scheme == .dark)
-        Canvas { ctx, canvasSize in
-            let ox = (canvasSize.width - plates.size) / 2
-            let oy = (canvasSize.height - plates.size) / 2
-            ctx.translateBy(x: ox, y: oy)
-            var yellow = Path()
-            for d in plates.yellow { yellow.addEllipse(in: CGRect(x: d.x - d.r, y: d.y - d.r, width: d.r * 2, height: d.r * 2)) }
-            ctx.fill(yellow, with: .color(Color(red: 0.94, green: 0.745, blue: 0.17)))
-            var black = Path()
-            for d in plates.black { black.addEllipse(in: CGRect(x: d.x - d.r, y: d.y - d.r, width: d.r * 2, height: d.r * 2)) }
-            ctx.fill(black, with: .color(scheme == .dark ? Color(white: 0.93) : Color(red: 0.11, green: 0.105, blue: 0.098)))
-        }
-        .frame(width: plates.size, height: plates.size)
-        .accessibilityLabel("Resimli soru")
-    }
-}
-
-private struct HalftoneDot { let x: CGFloat; let y: CGFloat; let r: CGFloat }
-
-private final class HalftonePlates {
-    let size: CGFloat
-    let black: [HalftoneDot]
-    let yellow: [HalftoneDot]
-
-    private init(size: CGFloat, black: [HalftoneDot], yellow: [HalftoneDot]) {
-        self.size = size; self.black = black; self.yellow = yellow
-    }
-
-    private static let cache = NSCache<NSString, HalftonePlates>()
-
-    static func make(emoji: String, size: CGFloat, dot: CGFloat, night: Bool) -> HalftonePlates {
-        let key = "\(emoji)|\(Int(size * 10))|\(Int(dot * 100))|\(night)" as NSString
-        if let hit = cache.object(forKey: key) { return hit }
-        let plates = render(emoji: emoji, size: size, dot: dot, night: night)
-        cache.setObject(plates, forKey: key)
-        return plates
-    }
-
-    private static func render(emoji: String, size: CGFloat, dot: CGFloat, night: Bool) -> HalftonePlates {
-        let box = ceil(size * 1.2)
-        let scale: CGFloat = 2
-        let px = Int(box * scale)
-        var pixels = [UInt8](repeating: 0, count: px * px * 4)
-        let space = CGColorSpaceCreateDeviceRGB()
-        let drawn: Bool = pixels.withUnsafeMutableBytes { buf in
-            guard let ctx = CGContext(data: buf.baseAddress, width: px, height: px, bitsPerComponent: 8,
-                                      bytesPerRow: px * 4, space: space,
-                                      bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue) else { return false }
-            ctx.scaleBy(x: scale, y: -scale)
-            ctx.translateBy(x: 0, y: -box)
-            UIGraphicsPushContext(ctx)
-            let font = UIFont.systemFont(ofSize: size)
-            let text = NSAttributedString(string: emoji, attributes: [.font: font])
-            let b = text.size()
-            text.draw(at: CGPoint(x: (box - b.width) / 2, y: (box - b.height) / 2))
-            UIGraphicsPopContext()
-            return true
-        }
-        guard drawn else { return HalftonePlates(size: box, black: [], yellow: []) }
-
-        // (x, y) noktasındaki ortalama renk (önceden çarpılmış alfa çözülür)
-        func sample(_ x: CGFloat, _ y: CGFloat) -> (r: CGFloat, g: CGFloat, b: CGFloat, a: CGFloat) {
-            let ix = Int(x * scale), iy = Int(y * scale)
-            guard ix >= 0, iy >= 0, ix < px, iy < px else { return (1, 1, 1, 0) }
-            let o = (iy * px + ix) * 4
-            let a = CGFloat(pixels[o + 3]) / 255
-            guard a > 0.01 else { return (1, 1, 1, 0) }
-            return (CGFloat(pixels[o]) / 255 / a, CGFloat(pixels[o + 1]) / 255 / a, CGFloat(pixels[o + 2]) / 255 / a, a)
-        }
-
-        func plate(cell: CGFloat, angle: CGFloat, amount: (CGFloat, CGFloat, CGFloat, CGFloat) -> CGFloat) -> [HalftoneDot] {
-            var dots: [HalftoneDot] = []
-            let c = cos(angle), s = sin(angle)
-            let half = box / 2
-            let reach = box * 0.75
-            var v = -reach
-            while v <= reach {
-                var u = -reach
-                while u <= reach {
-                    let x = half + u * c - v * s
-                    let y = half + u * s + v * c
-                    if x >= 0, y >= 0, x < box, y < box {
-                        let p = sample(x, y)
-                        let amt = min(max(amount(p.r, p.g, p.b, p.a), 0), 1)
-                        if amt > 0.02 {
-                            dots.append(HalftoneDot(x: x, y: y, r: sqrt(amt) * cell * 0.7))
-                        }
-                    }
-                    u += cell
-                }
-                v += cell
+        let glyph = Text(emoji).font(.system(size: size))
+        glyph
+            .saturation(0.9)
+            .contrast(1.05)
+            .overlay {
+                Halftone(color: Theme.block.opacity(scheme == .dark ? 0.16 : 0.12),
+                         coverage: 0.16, spacing: max(2.2, dot * 1.15))
+                    .mask(glyph)
             }
-            return dots
-        }
-
-        let black = plate(cell: dot, angle: .pi / 4) { r, g, b, a in
-            let lum = 0.299 * r + 0.587 * g + 0.114 * b
-            // Gece baskısında mürekkep açık renkli: tonlar ters çevrilmesin diye açık alanlar yoğunlaşır
-            let tone = night ? pow(lum, 1.1) : pow(1 - lum, 0.85)
-            return max(tone * a, a * 0.14)
-        }
-        let yellow = plate(cell: dot * 0.92, angle: 0) { r, g, b, a in
-            let chroma = max(r, g, b) - min(r, g, b)
-            return (0.25 + chroma * 0.75) * a * 0.85
-        }
-        return HalftonePlates(size: box, black: black, yellow: yellow)
+            .frame(width: size * 1.2, height: size * 1.2)
+            .accessibilityLabel("Resimli soru")
     }
 }
 

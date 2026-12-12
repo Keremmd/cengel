@@ -24,7 +24,7 @@ Kırmızı süs değildir; yalnızca yanlış harf ve "ÇÖZÜLDÜ" damgasında 
 
 ## Baskı dili
 - Soru kutuları: düz, açık sarı zemin (`#F6E7B4`, gece `#3A3322`); okunurluk için tram yok.
-- Resimli sorular: emoji, siyah + sarı iki kalıp tram baskıya çevrilir (`PrintedEmoji`).
+- Resimli sorular: emoji orijinal renkleriyle (bayraklar tanınsın), üstünde yalnızca hafif bir baskı tramı (`PrintedEmoji`).
 - Çift çizgi (kalın + ince) bölüm ayırıcıdır; kayık gölge, ikon kutusu ızgarası, başlık üstü etiketi yok.
 
 ## Hareket

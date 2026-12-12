@@ -159,7 +159,7 @@ private struct ClueCell: View {
                 SpotScreen(coverage: 0.3, spacing: max(3, size * 0.075))
             }
             if let emoji = word.emoji {
-                PrintedEmoji(emoji: emoji, size: size * (compact ? 0.36 : 0.62), dot: max(1.1, size * 0.042))
+                PrintedEmoji(emoji: emoji, size: size * (compact ? 0.4 : 0.7), dot: max(1.1, size * 0.042))
             } else {
                 Text(word.clue)
                     .font(Theme.labelFixed(max(size * (compact ? 0.17 : 0.2), compact ? 6.5 : 7.5) * textScale))
